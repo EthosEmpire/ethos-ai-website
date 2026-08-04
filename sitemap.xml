@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ethosai.dev/</loc>                       <changefreq>weekly</changefreq>  <priority>1.0</priority></url>
+  <url><loc>https://ethosai.dev/overview.html</loc>          <changefreq>monthly</changefreq> <priority>0.9</priority></url>
+  <url><loc>https://ethosai.dev/why-local-ai.html</loc>      <changefreq>monthly</changefreq> <priority>0.9</priority></url>
+  <url><loc>https://ethosai.dev/how-it-works.html</loc>      <changefreq>monthly</changefreq> <priority>0.9</priority></url>
+  <url><loc>https://ethosai.dev/offline-private.html</loc>   <changefreq>monthly</changefreq> <priority>0.9</priority></url>
+  <url><loc>https://ethosai.dev/coming-soon.html</loc>       <changefreq>weekly</changefreq>  <priority>0.8</priority></url>
+  <url><loc>https://ethosai.dev/business.html</loc>          <changefreq>monthly</changefreq> <priority>0.8</priority></url>
+  <url><loc>https://ethosai.dev/students.html</loc>          <changefreq>monthly</changefreq> <priority>0.8</priority></url>
+  <url><loc>https://ethosai.dev/teachers.html</loc>          <changefreq>monthly</changefreq> <priority>0.8</priority></url>
+  <url><loc>https://ethosai.dev/developers.html</loc>        <changefreq>monthly</changefreq> <priority>0.8</priority></url>
+  <url><loc>https://ethosai.dev/everyday.html</loc>          <changefreq>monthly</changefreq> <priority>0.8</priority></url>
+  <url><loc>https://ethosai.dev/privacy.html</loc>           <changefreq>monthly</changefreq> <priority>0.7</priority></url>
+  <url><loc>https://ethosai.dev/terms.html</loc>             <changefreq>monthly</changefreq> <priority>0.7</priority></url>
+  <url><loc>https://ethosai.dev/acceptable-use.html</loc>    <changefreq>monthly</changefreq> <priority>0.7</priority></url>
+  <url><loc>https://ethosai.dev/responsible-ai.html</loc>    <changefreq>monthly</changefreq> <priority>0.7</priority></url>
+  <url><loc>https://ethosai.dev/ai-disclaimer.html</loc>     <changefreq>monthly</changefreq> <priority>0.7</priority></url>
+  <url><loc>https://ethosai.dev/faq.html</loc>               <changefreq>monthly</changefreq> <priority>0.7</priority></url>
+  <url><loc>https://ethosai.dev/contact.html</loc>           <changefreq>monthly</changefreq> <priority>0.6</priority></url>
+  <url><loc>https://ethosai.dev/about.html</loc>             <changefreq>monthly</changefreq> <priority>0.6</priority></url>
+</urlset>

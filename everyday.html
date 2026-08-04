@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#F7F3ED" />
+
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta name="color-scheme" content="light" />
+
+  <title>Ethos A.I for Everyday Use — A Private Local Helper</title>
+  <meta name="description" content="Ethos A.I is being designed as a private local assistant for regular daily tasks like writing, planning, brainstorming, and organizing personal notes." />
+  <link rel="canonical" href="https://ethosai.dev/everyday.html" />
+  <meta name="robots" content="index,follow" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Ethos A.I" />
+  <meta property="og:title" content="Ethos A.I for Everyday Use" />
+  <meta property="og:description" content="A private local helper for daily tasks. Currently in development." />
+  <meta property="og:url" content="https://ethosai.dev/everyday.html" />
+  <meta property="og:image" content="https://ethosai.dev/images/social/ethos-ai-social.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ethos A.I for Everyday Use" />
+  <meta name="twitter:description" content="A private local helper for daily tasks." />
+  <meta name="twitter:image" content="https://ethosai.dev/images/social/ethos-ai-social.jpg" />
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-everyday">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="bg" aria-hidden="true">
+    <div class="orb orb--peach"></div>
+    <div class="orb orb--teal"></div>
+    <div class="orb orb--gold"></div>
+    <div class="orb orb--cyan"></div>
+    <div class="grid"></div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Ethos A.I — home">
+        <img src="images/brand/ethos-ai-logo-wordmark.webp" alt="" width="44" height="44" class="brand__mark" decoding="async" />
+        <span class="brand__wordmark">ETHOS<span class="brand__dot"> </span>A.I</span>
+      </a>
+
+      <nav class="nav__menu" id="nav-menu" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" data-nav="home">Home</a></li>
+
+          <li class="nav__has-menu">
+            <button class="nav__submenu-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="nav-audiences" data-nav-group="audiences">
+              Who It Helps
+              <svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="nav__submenu" id="nav-audiences" role="menu">
+              <li role="none"><a role="menuitem" href="business.html" data-nav="business">Business</a></li>
+              <li role="none"><a role="menuitem" href="students.html" data-nav="students">Students</a></li>
+              <li role="none"><a role="menuitem" href="teachers.html" data-nav="teachers">Teachers</a></li>
+              <li role="none"><a role="menuitem" href="developers.html" data-nav="developers">Developers</a></li>
+              <li role="none"><a role="menuitem" href="everyday.html" data-nav="everyday">Everyday Use</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__has-menu">
+            <button class="nav__submenu-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="nav-product" data-nav-group="product">
+              Product
+              <svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="nav__submenu" id="nav-product" role="menu">
+              <li role="none"><a role="menuitem" href="overview.html" data-nav="overview">Overview</a></li>
+              <li role="none"><a role="menuitem" href="why-local-ai.html" data-nav="why-local-ai">Why Local AI</a></li>
+              <li role="none"><a role="menuitem" href="how-it-works.html" data-nav="how-it-works">How It Works</a></li>
+              <li role="none"><a role="menuitem" href="offline-private.html" data-nav="offline">Offline &amp; Private</a></li>
+              <li role="none"><a role="menuitem" href="coming-soon.html" data-nav="coming-soon">Coming Soon</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__has-menu">
+            <button class="nav__submenu-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="nav-trust" data-nav-group="trust">
+              Trust
+              <svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="nav__submenu" id="nav-trust" role="menu">
+              <li role="none"><a role="menuitem" href="privacy.html" data-nav="privacy">Privacy</a></li>
+              <li role="none"><a role="menuitem" href="faq.html" data-nav="faq">FAQ</a></li>
+              <li role="none"><a role="menuitem" href="contact.html" data-nav="contact">Contact</a></li>
+            </ul>
+          </li>
+
+          <li><a href="about.html" data-nav="about">About</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta" href="index.html#coming-soon">Get Launch Updates</a>
+      </nav>
+
+      <button class="nav__toggle" id="nav-toggle" aria-controls="nav-menu" aria-expanded="false" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="p-hero" aria-labelledby="ph-heading">
+      <div class="container p-hero__inner">
+        <div class="reveal">
+          <span class="p-hero__eyebrow">For Everyday Use</span>
+          <h1 id="ph-heading">A calm helper <span class="accent">for the little things.</span></h1>
+          <p class="p-hero__lede">
+            Ethos A.I is being designed to help with the small daily tasks — writing a
+            better message, planning a trip, organizing a household, understanding an
+            unfamiliar topic — without another monthly subscription.
+          </p>
+          <div class="p-hero__actions">
+            <a class="btn btn--accent" href="index.html#coming-soon">Get Launch Updates</a>
+            <a class="btn btn--ghost" href="offline-private.html">Local &amp; private</a>
+          </div>
+        </div>
+        <div class="p-hero__art reveal" aria-hidden="true">
+          <img class="illus" src="images/who-it-helps/everyday-hero.webp" alt="Illustration: everyday tasks on a personal computer with a local AI assistant" width="500" height="500" loading="eager" decoding="async" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="e-uses">
+      <div class="container section__inner">
+        <div class="section__head reveal">
+          <span class="eyebrow">Everyday Use Cases</span>
+          <h2 id="e-uses">Small tasks, less friction.</h2>
+          <p class="lede">
+            A private helper for the everyday things that add up over a week.
+          </p>
+        </div>
+
+        <ul class="uc-grid" role="list">
+          <li class="uc reveal"><span class="uc__dot" aria-hidden="true"></span><div class="uc__body"><h3>Write and improve messages</h3><p>Draft, rephrase, or shorten anything from a quick reply to a long email.</p></div></li>
+          <li class="uc reveal"><span class="uc__dot" aria-hidden="true"></span><div class="uc__body"><h3>Organize notes</h3><p>Turn a jumble of thoughts into a clean, structured note.</p></div></li>
+          <li class="uc reveal"><span class="uc__dot" aria-hidden="true"></span><div class="uc__body"><h3>Plan personal projects</h3><p>Break a "someday" project into steps you can actually start on.</p></div></li>
+          <li class="uc reveal"><span class="uc__dot" aria-hidden="true"></span><div class="uc__body"><h3>Create checklists</h3><p>Trip packing, event prep, shopping — draft the checklist in seconds.</p></div></li>
+          <li class="uc reveal"><span class="uc__dot" aria-hidden="true"></span><div class="uc__body"><h3>Brainstorm ideas</h3><p>Get a few starting angles when you're stuck at a blank page.</p></div></li>
+          <li class="uc reveal"><span class="uc__dot" aria-hidden="true"></span><div class="uc__body"><h3>Understand documents</h3><p>Get a plain-language summary of long or dense text.</p></div></li>
+          <li class="uc reveal"><span class="uc__dot" aria-hidden="true"></span><div class="uc__body"><h3>Meal-plan drafts</h3><p>Draft a week of ideas that fit your preferences and pantry.</p></div></li>
+          <li class="uc reveal"><span class="uc__dot" aria-hidden="true"></span><div class="uc__body"><h3>Schedules and routines</h3><p>Sketch a morning, workout, or study routine and iterate on it.</p></div></li>
+          <li class="uc reveal"><span class="uc__dot" aria-hidden="true"></span><div class="uc__body"><h3>Explain unfamiliar topics</h3><p>Ask "what is this and why does it matter" in plain language.</p></div></li>
+          <li class="uc reveal"><span class="uc__dot" aria-hidden="true"></span><div class="uc__body"><h3>Hobby support</h3><p>Notes on a recipe, a knitting pattern, a chord progression — locally.</p></div></li>
+          <li class="uc reveal"><span class="uc__dot" aria-hidden="true"></span><div class="uc__body"><h3>Social-media drafts</h3><p>Draft a post you can review before publishing.</p></div></li>
+          <li class="uc reveal"><span class="uc__dot" aria-hidden="true"></span><div class="uc__body"><h3>Household info</h3><p>Keep approved personal documents indexed and easy to search.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-labelledby="e-scenario">
+      <div class="container section__inner">
+        <div class="section__head reveal">
+          <span class="eyebrow">A Sunday Afternoon</span>
+          <h2 id="e-scenario">Home planning, without cloud sprawl.</h2>
+        </div>
+
+        <div class="split reveal">
+          <div class="split__media" aria-hidden="true">
+            <img class="split__illus" src="images/who-it-helps/everyday-home-planning.webp" alt="Illustration: everyday home planning with a local AI assistant" width="500" height="500" loading="lazy" decoding="async" />
+          </div>
+          <div class="split__body">
+            <h3>Notes, plans, and drafts on your own laptop</h3>
+            <p>
+              Ethos A.I is being designed to work on the same device you already use for
+              your personal documents — indexing only the folders you've approved.
+            </p>
+            <ul>
+              <li>Private drafts stay on the machine they were written on</li>
+              <li>Core local tasks are designed to work without an internet connection</li>
+              <li>One-time purchase intended for the core software — not a monthly fee</li>
+              <li>You choose what to keep, what to delete, and what to back up</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="e-callout">
+      <div class="container section__inner">
+        <div class="callout reveal">
+          <div class="callout__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></svg>
+          </div>
+          <div>
+            <h3>Not a substitute for professional advice</h3>
+            <p>
+              Ethos A.I is a general-purpose assistant. It is not a replacement for
+              medical, legal, financial, or emergency advice. Please consult qualified
+              professionals for any decision that affects your health, safety, or finances.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="e-cta">
+      <div class="container section__inner">
+        <div class="cta-card reveal">
+          <h2 id="e-cta">Ethos A.I for everyday use is coming soon.</h2>
+          <p>Sign up to be notified when the platform is ready.</p>
+          <div class="cta-card__actions">
+            <a class="btn btn--accent" href="index.html#coming-soon">Get Launch Updates</a>
+            <a class="btn btn--ghost" href="offline-private.html">Why local AI?</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="brand" href="index.html" aria-label="Ethos A.I — home">
+          <img src="images/brand/ethos-ai-logo-wordmark.webp" alt="" width="40" height="40" class="brand__mark" decoding="async" />
+          <span class="brand__wordmark">ETHOS<span class="brand__dot"> </span>A.I</span>
+        </a>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer">
+        <div>
+          <h4>Who It Helps</h4>
+          <ul>
+            <li><a href="business.html">Business</a></li>
+            <li><a href="students.html">Students</a></li>
+            <li><a href="teachers.html">Teachers</a></li>
+            <li><a href="developers.html">Developers</a></li>
+            <li><a href="everyday.html">Everyday Use</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <ul>
+            <li><a href="overview.html">Overview</a></li>
+            <li><a href="why-local-ai.html">Why Local AI</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="coming-soon.html">Coming Soon</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Trust</h4>
+          <ul>
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="responsible-ai.html">Responsible AI</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="terms.html">Terms of Use</a></li>
+            <li><a href="acceptable-use.html">Acceptable Use</a></li>
+            <li><a href="ai-disclaimer.html">AI Disclaimer</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><span>Ethos A.I LLC</span></li><li><span>United States</span></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="container footer__legal">
+      <p class="disclaimer">
+        Ethos A.I is currently under development. Product capabilities, compatibility,
+        licensing, pricing, and availability may change before release.
+      </p>
+      <p class="copyright">
+        &copy; <span id="year">2026</span> Ethos A.I LLC. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
