@@ -1,0 +1,52 @@
+<!--
+  meta: {"description": "How AI assistants like ChatGPT, Claude and Gemini work: language models, training, tokens, the context window, why answers vary and why assistants sometimes make things up."}
+-->
+<p class="lesson__lede">You do not need to understand the maths to use AI well, but a simple mental model of what happens behind the chat box will make you a much better user. This lesson gives you that model in plain English.</p>
+
+<h2 id="the-model-behind-the-chat">The model behind the chat</h2>
+<p>Every AI assistant has a <strong>large language model</strong> at its core. During training, the model reads an enormous amount of text and repeatedly practises one task: predicting what comes next. To get good at that, it has to pick up grammar, facts, styles of writing, and patterns of reasoning.</p>
+<p>After this first stage, companies train the model further so that it follows instructions, holds a helpful conversation and declines harmful requests. That is what turns a text predictor into an assistant.</p>
+
+<h2 id="tokens">Tokens: how AI reads and writes</h2>
+<p>Models do not see words the way you do. They break text into <strong>tokens</strong>, small pieces that are often a whole short word or part of a longer one. A reply is generated one token at a time, each chosen based on everything that came before it.</p>
+<p>This explains two things you will notice. First, AI can be surprisingly bad at tasks like counting letters in a word, because it sees chunks, not letters. Second, usage limits and prices for AI services are usually measured in tokens.</p>
+
+<h2 id="the-context-window">The context window: its working memory</h2>
+<p>When you send a message, the assistant does not just read that message. It reads the whole conversation so far, plus any files you uploaded and background instructions from the app. All of this has to fit in the model's <strong>context window</strong>.</p>
+<ul>
+  <li>In a long conversation, details from the start can get lost or summarised.</li>
+  <li>Starting a fresh chat for a new topic often gives cleaner answers.</li>
+  <li>Some assistants also have a separate <strong>memory</strong> feature that saves facts about you between chats. You can usually view and delete it in settings.</li>
+</ul>
+
+<h2 id="why-answers-vary">Why the same question gets different answers</h2>
+<p>When choosing the next token, the model usually has several good options and picks among them with a little randomness. That is why asking the same question twice can produce different wording, or even different conclusions. It is a feature for creative work, and a reminder to double-check facts.</p>
+
+<h2 id="why-ai-makes-things-up">Why AI sometimes makes things up</h2>
+<p>A language model is built to produce <em>plausible</em> text. Most of the time plausible and true line up. But when the model lacks the right information, it can still produce a fluent, confident answer that is wrong. This is called a <strong>hallucination</strong>.</p>
+<div class="lesson__compare">
+  <div>
+    <h3>Lower risk</h3>
+    <ul><li>Rewriting text you provided</li><li>Explaining well-known concepts</li><li>Brainstorming ideas</li><li>Summarising a document you uploaded</li></ul>
+  </div>
+  <div>
+    <h3>Higher risk</h3>
+    <ul><li>Exact numbers, dates and quotes</li><li>Niche or very recent topics</li><li>Citations and links</li><li>Details about specific people</li></ul>
+  </div>
+</div>
+
+<h2 id="tools-and-search">Tools, search and files</h2>
+<p>Modern assistants are more than a model. They can be connected to <strong>tools</strong>: web search, code execution for calculations, image generation, and access to files or apps you allow. When an assistant searches the web, it can bring in recent information and show sources, which you can then open and check.</p>
+
+<h2 id="try-it-yourself">Try it yourself</h2>
+<pre class="prompt">Explain how you generated your last answer in simple terms. Which parts came from general knowledge, which from what I told you, and which parts should I double-check?</pre>
+<p>Then try asking the same factual question in two separate new chats and compare the answers.</p>
+
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul class="lesson__takeaways">
+  <li>Assistants are powered by language models that generate text one token at a time.</li>
+  <li>The context window is the model's working memory for your conversation and files.</li>
+  <li>Answers vary because generation includes some randomness.</li>
+  <li>Plausible is not the same as true: verify facts that matter.</li>
+  <li>Search and other tools can make answers more current, but sources still need checking.</li>
+</ul>

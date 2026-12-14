@@ -1,0 +1,37 @@
+<!--
+  meta: {"description": "A meeting notes template for AI: turn rough notes or a transcript into a summary, decisions, action items with owners and deadlines, open questions and a follow-up email draft."}
+-->
+<p class="lesson__lede">Paste rough notes or a meeting transcript, get a clean record everyone can act on. Always check names, numbers and dates against what was actually said.</p>
+
+<h2 id="before-you-paste">Before you paste</h2>
+<ul>
+  <li>Make sure you are allowed to share the content with an AI tool. Follow your organisation's policy.</li>
+  <li>Remove sensitive personal or client details you do not need.</li>
+  <li>If you record meetings, tell participants and follow local consent rules.</li>
+</ul>
+
+<h2 id="the-template">The template prompt</h2>
+<pre class="prompt">Turn the notes below into meeting minutes using exactly this structure:
+
+1. Summary (3 sentences)
+2. Decisions made
+3. Action items: table with Task | Owner | Deadline (write "not stated" if missing)
+4. Open questions
+5. Risks or blockers mentioned
+
+Only use information from the notes. Do not invent owners or dates.
+
+NOTES:
+[PASTE]</pre>
+
+<h2 id="follow-up-email">Follow-up email</h2>
+<pre class="prompt">Using the minutes above, draft a short follow-up email to the attendees. Thank them, list the decisions and action items with owners, and ask them to reply with corrections by [DATE]. Friendly and professional, under 180 words.</pre>
+
+<h2 id="blank-template">Blank template to keep</h2>
+<pre class="prompt">Meeting: [NAME]   Date: [DATE]   Attendees: [NAMES]
+Goal of the meeting:
+Summary:
+Decisions:
+Action items (task / owner / deadline):
+Open questions:
+Next meeting:</pre>

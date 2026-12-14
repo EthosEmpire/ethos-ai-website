@@ -36,7 +36,8 @@ for (const f of files) {
 }
 
 function resolveTarget(fromPage, url) {
-  const [pathPart, hash] = url.split("#");
+  const [beforeHash, hash] = url.split("#");
+  const pathPart = beforeHash.split("?")[0];
   let path = pathPart;
   if (!path) path = fromPage;
   else if (!path.startsWith("/")) path = join(dirname(fromPage), path).replace(/\\/g, "/");

@@ -1,0 +1,34 @@
+<!--
+  meta: {"description": "An automation idea canvas for planning AI workflows in n8n, Zapier or Make: trigger, inputs, steps, the AI step, the human check, outputs and failure handling."}
+-->
+<p class="lesson__lede">Most automations fail because they were built before they were understood. Fill in this canvas first. If you cannot describe a step in plain words, it is not ready to automate.</p>
+
+<h2 id="the-canvas">The canvas</h2>
+<table>
+  <thead><tr><th>Box</th><th>Question</th><th>Example: new enquiry from website form</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Trigger</strong></td><td>What starts it?</td><td>A new form submission</td></tr>
+    <tr><td><strong>Inputs</strong></td><td>What data arrives?</td><td>Name, email, message, service chosen</td></tr>
+    <tr><td><strong>Steps</strong></td><td>What happens, in order?</td><td>Save to spreadsheet, classify enquiry, draft reply</td></tr>
+    <tr><td><strong>AI step</strong></td><td>What does the model do, exactly?</td><td>Classify as sales / support / other; draft a reply using our FAQ</td></tr>
+    <tr><td><strong>Human check</strong></td><td>Who approves before anything goes out?</td><td>Owner reviews the draft in email before sending</td></tr>
+    <tr><td><strong>Outputs</strong></td><td>What is the result, and where?</td><td>Row in sheet, draft email, Slack notification</td></tr>
+    <tr><td><strong>Failure</strong></td><td>What if a step fails or the AI is unsure?</td><td>Mark as "needs review" and notify the owner</td></tr>
+    <tr><td><strong>Value</strong></td><td>Time saved per week?</td><td>About 2 hours</td></tr>
+  </tbody>
+</table>
+
+<h2 id="plan-with-ai">Plan it with AI</h2>
+<pre class="prompt">I want to automate this task: [DESCRIBE]. It happens about [NUMBER] times per week. Fill in an automation canvas with: trigger, inputs, steps, AI step (with the exact prompt the model should use), human check, outputs, failure handling and estimated time saved. Then tell me which parts should NOT be automated yet.</pre>
+
+<h2 id="rules-of-thumb">Rules of thumb</h2>
+<ul>
+  <li>Automate the boring middle, keep a human at the start or the end.</li>
+  <li>Make the AI step narrow: classify, extract, summarise or draft. Avoid "decide".</li>
+  <li>Ask the model for structured output (for example JSON with fixed fields) so later steps do not break.</li>
+  <li>Log every run so you can see what happened.</li>
+  <li>Store API keys in the platform's credentials manager, never inside prompts or shared docs.</li>
+</ul>
+
+<h2 id="where-to-build">Where to build it</h2>
+<p>See <a href="/ai-tools.html?category=automation">automation tools</a> in our directory, and the official <a href="https://docs.n8n.io/advanced-ai/" target="_blank" rel="noopener">n8n advanced AI docs</a> if you want an open-source, self-hostable option.</p>

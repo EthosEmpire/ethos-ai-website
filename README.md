@@ -16,9 +16,12 @@ committed so GitHub Pages can serve it as is.
 | Lesson text (one file per published lesson) | `content/lessons/<slug>.html` |
 | Prompt Library | `content/prompts.json` |
 | AI Tools directory | `content/tools.json` |
-| Resources | `content/resources.json` |
+| Resources library (list, categories, types) | `content/resources.json` |
+| Ethos AI guides, cheat sheets and templates | `content/resources/<id>.html` (an item in `resources.json` with no `href`) |
 | AI News articles | `content/news.json` |
 | Legal pages | `content/legal/*.html` |
+
+In lesson and resource fragments, `<pre class="prompt">…</pre>` becomes a prompt box with a Copy button.
 
 To publish a lesson: write `content/lessons/<slug>.html` (start it with the `meta` comment
 holding a description, like `what-is-ai.html`), then set `"status": "published"` on that
@@ -39,8 +42,8 @@ fails if the generated files are out of date or a check fails.
 - `tools/templates.mjs`: page templates (presentation)
 - `tools/build.mjs`: builds every page from `/content`
 - `assets/css/main.css`: design system (glass, dark and light themes, reduced motion)
-- `assets/js/main.js`: theme toggle, Ctrl+K search, lesson progress, copy buttons, neural background
-- `assets/js/home.js`: homepage scroll story and 3D logo camera
+- `assets/js/main.js`: theme toggle, Ctrl+K search, lesson progress, copy buttons, filters (with `?category=…&q=…` in the URL), neural background
+- `assets/js/home.js`: homepage scroll story and 3D logo camera (pinned only on large screens with a mouse; phones get a normal stacked page)
 
 ## Preview locally
 

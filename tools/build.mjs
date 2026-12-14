@@ -30,6 +30,22 @@ function readFragment(p) {
   return { meta: m ? JSON.parse(m[1]) : {}, html: m ? raw.slice(m[0].length) : raw };
 }
 
+/**
+ * Turn `<pre class="prompt">…</pre>` in lesson and resource fragments into a copyable
+ * prompt block. Ids are numbered per page so each copy button finds its own text.
+ */
+function promptify(html, prefix) {
+  let i = 0;
+  return html.replace(/<pre class="prompt">([\s\S]*?)<\/pre>/g, (_, text) => {
+    const id = `${prefix}-prompt-${++i}`;
+    return `<div class="prompt-block" data-prompt>
+  <pre id="${id}">${text}</pre>
+  <button class="copy-btn" type="button" data-copy="#${id}"><span class="copy-btn__icon" aria-hidden="true"></span><span class="copy-btn__label">Copy prompt</span></button>
+</div>`;
+  });
+}
+const wordCount = (html) => html.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
+
 /* ---------- derive lesson data ---------- */
 const WPM = 200;
 const lessons = [];
@@ -40,16 +56,28 @@ for (const level of academy.levels) {
     lesson.published = lesson.status === "published";
     if (lesson.published) {
       const frag = readFragment(`content/lessons/${lesson.slug}.html`);
-      lesson.html = frag.html;
+      lesson.html = promptify(frag.html, "lesson");
       lesson.description = frag.meta.description;
-      const words = frag.html.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
-      lesson.minutes = Math.max(1, Math.round(words / WPM));
+      lesson.minutes = Math.max(1, Math.round(wordCount(frag.html) / WPM));
       lesson.href = `/learn/${lesson.slug}.html`;
     } else {
       lesson.href = `/learn.html#${lesson.slug}`;
     }
     lessons.push(lesson);
   });
+}
+
+/* ---------- derive resource data: own guides live in content/resources/<id>.html ---------- */
+for (const r of resources.items) {
+  r.internal = !r.href;
+  if (r.internal) {
+    const frag = readFragment(`content/resources/${r.id}.html`);
+    r.html = promptify(frag.html, "doc");
+    r.description = frag.meta.description;
+    r.minutes = Math.max(2, Math.round(wordCount(frag.html) / WPM));
+    r.href = `/resources/${r.id}.html`;
+    r.source = site.name;
+  }
 }
 
 const ctx = { site, academy, lessons, prompts: promptsData, tools: toolsData, resources, news };
@@ -63,7 +91,8 @@ add("/learn.html", T.learnPage(ctx), { priority: "0.9" });
 for (const l of lessons.filter((l) => l.published)) add(l.href, T.lessonPage(ctx, l), { priority: "0.8" });
 add("/ai-tools.html", T.toolsPage(ctx), { priority: "0.8" });
 add("/prompts.html", T.promptsPage(ctx), { priority: "0.8" });
-add("/resources.html", T.resourcesPage(ctx), { priority: "0.7" });
+add("/resources.html", T.resourcesPage(ctx), { priority: "0.8" });
+for (const r of resources.items.filter((r) => r.internal)) add(r.href, T.resourceDocPage(ctx, r), { priority: "0.7" });
 add("/news.html", T.newsPage(ctx), { priority: "0.6" });
 add("/about.html", T.aboutPage(ctx), { priority: "0.7" });
 add("/contact.html", T.contactPage(ctx), { priority: "0.5" });
@@ -115,7 +144,7 @@ const index = [
   { t: "Learn AI: the Ethos AI Academy", u: "/learn.html", k: "learning paths levels beginner course lessons", g: "Page" },
   { t: "AI Tools directory", u: "/ai-tools.html", k: "chatgpt claude gemini apps tools", g: "Page" },
   { t: "Prompt Library", u: "/prompts.html", k: "prompts copy templates", g: "Page" },
-  { t: "Resources", u: "/resources.html", k: "guides templates workflows downloads", g: "Page" },
+  { t: "Resources", u: "/resources.html", k: "guides templates workflows cheat sheets checklists free courses docs library", g: "Page" },
   { t: "AI News", u: "/news.html", k: "updates articles news", g: "Page" },
   { t: "About Me", u: "/about.html", k: "founder creator ethos empire mission", g: "Page" },
   { t: "Contact", u: "/contact.html", k: "email contact", g: "Page" },
@@ -127,7 +156,18 @@ const index = [
     g: l.published ? "Lesson" : "Lesson · coming soon",
   })),
   ...promptsData.prompts.map((p) => ({ t: p.title, u: `/prompts.html#${p.id}`, k: `${p.category} ${p.prompt}`.slice(0, 220), g: "Prompt" })),
-  ...toolsData.tools.map((t) => ({ t: t.name, u: `/ai-tools.html#${t.id}`, k: `${t.maker} ${t.category} ${t.summary}`, g: "AI tool" })),
+  ...toolsData.tools.map((t) => ({
+    t: t.name,
+    u: `/ai-tools.html#${t.id}`,
+    k: `${t.maker} ${toolsData.categories.find((c) => c.id === t.category)?.label || ""} ${t.summary} ${(t.bestFor || []).join(" ")}`,
+    g: "AI tool",
+  })),
+  ...resources.items.map((r) => ({
+    t: r.title,
+    u: r.internal ? r.href : `/resources.html#${r.id}`,
+    k: `${r.type} ${r.source || ""} ${r.summary} ${(r.tags || []).join(" ")}`.slice(0, 240),
+    g: `Resource · ${r.type}`,
+  })),
 ];
 writeFileSync(
   join(ROOT, "assets/js/search-index.js"),

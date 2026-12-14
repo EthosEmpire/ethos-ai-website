@@ -1,0 +1,64 @@
+<!--
+  meta: {"description": "An AI glossary in plain English: 40 essential artificial intelligence terms, from model and token to agent, RAG and MCP, each with a short everyday explanation."}
+-->
+<p class="lesson__lede">You do not need a computer science degree to understand AI conversations. These are the words you will meet most often, explained in one or two plain sentences each. Bookmark this page and come back whenever a term trips you up.</p>
+
+<h2 id="the-basics">The basics</h2>
+<dl class="glossary">
+  <dt>Artificial intelligence (AI)</dt><dd>Software that performs tasks we usually connect with human thinking, such as understanding language, recognising images or making predictions.</dd>
+  <dt>Machine learning</dt><dd>A way of building AI where the system learns patterns from many examples instead of following only hand-written rules.</dd>
+  <dt>Model</dt><dd>The trained "brain" of an AI system: a large file of learned numbers that turns an input (your question) into an output (the answer).</dd>
+  <dt>Training</dt><dd>The process of showing a model huge amounts of example data so it can learn patterns. It happens before you ever use the model.</dd>
+  <dt>Neural network</dt><dd>A type of model loosely inspired by the brain, made of layers of simple connected units. Almost all modern AI uses neural networks.</dd>
+  <dt>Deep learning</dt><dd>Machine learning with neural networks that have many layers. "Deep" refers to the number of layers, not to deep understanding.</dd>
+  <dt>Algorithm</dt><dd>A step-by-step set of instructions a computer follows. Training a model and running it both use algorithms.</dd>
+  <dt>Dataset</dt><dd>The collection of examples used to train or test a model, such as text, images or labelled records.</dd>
+</dl>
+
+<h2 id="language-models">Language models and chat assistants</h2>
+<dl class="glossary">
+  <dt>Large language model (LLM)</dt><dd>A model trained on a very large amount of text that can understand and generate language. ChatGPT, Claude and Gemini are built on LLMs.</dd>
+  <dt>Generative AI</dt><dd>AI that creates new content, such as text, images, audio, video or code, rather than only classifying or predicting.</dd>
+  <dt>Chatbot / AI assistant</dt><dd>An app that lets you talk to a model in everyday language and keeps track of the conversation.</dd>
+  <dt>Prompt</dt><dd>Whatever you send to the model: a question, an instruction, pasted text or a file. Better prompts usually mean better answers.</dd>
+  <dt>Prompt engineering</dt><dd>The skill of writing prompts that reliably get useful results, by giving clear instructions, context, examples and a format.</dd>
+  <dt>Token</dt><dd>A small chunk of text, often part of a word, that models read and write. Usage limits and prices are usually counted in tokens.</dd>
+  <dt>Context window</dt><dd>How much text the model can consider at once, including your conversation, files and its own replies. Beyond it, older parts are dropped or summarised.</dd>
+  <dt>System prompt</dt><dd>Background instructions set by the app or developer that shape how the assistant behaves before you type anything.</dd>
+  <dt>Temperature</dt><dd>A setting (mostly in developer tools) that controls randomness. Lower values give steadier answers; higher values give more varied ones.</dd>
+  <dt>Hallucination</dt><dd>When a model states something false or invented, such as a fake quote or source, while sounding confident. Always verify important facts.</dd>
+  <dt>Multimodal</dt><dd>A model that can work with more than one kind of input or output, for example text plus images, audio or video.</dd>
+  <dt>Reasoning model</dt><dd>A model designed to work through a problem in steps before answering. It is often slower but better at maths, logic and planning.</dd>
+</dl>
+
+<h2 id="building-with-ai">Building with AI</h2>
+<dl class="glossary">
+  <dt>API</dt><dd>Application Programming Interface: a way for software to talk to other software. Developers use an AI company's API to add models to their own apps.</dd>
+  <dt>Fine-tuning</dt><dd>Training an existing model a little more on your own examples so it gets better at a specific style or task.</dd>
+  <dt>Embedding</dt><dd>A list of numbers that represents the meaning of a piece of text, so that similar meanings end up close together. Used for search and recommendations.</dd>
+  <dt>Vector database</dt><dd>A database built to store embeddings and quickly find the most similar ones.</dd>
+  <dt>RAG (retrieval-augmented generation)</dt><dd>Looking up relevant documents first and giving them to the model with the question, so answers are grounded in your own sources.</dd>
+  <dt>AI agent</dt><dd>An AI system that can plan and take actions toward a goal, such as searching, using tools, editing files or calling APIs, not just reply with text.</dd>
+  <dt>Tool use / function calling</dt><dd>A model's ability to ask an app to run a specific action (like "check the weather" or "search the database") and then use the result.</dd>
+  <dt>MCP (Model Context Protocol)</dt><dd>An open standard for connecting AI apps to tools and data sources in a consistent way, so one connector can work across many apps.</dd>
+  <dt>Workflow automation</dt><dd>Connecting apps so tasks run automatically. Tools such as n8n, Zapier and Make can include AI steps.</dd>
+  <dt>Open-weight model</dt><dd>A model whose trained weights are published so anyone can download and run it, often locally, under the model's licence.</dd>
+  <dt>Local AI</dt><dd>Running a model on your own computer instead of a company's servers, using tools like Ollama or LM Studio. Your data stays on your device.</dd>
+  <dt>Inference</dt><dd>Using a trained model to produce an answer. Every time you send a prompt, the model runs inference.</dd>
+  <dt>Benchmark</dt><dd>A standard test used to compare models. Useful, but a high score does not guarantee the model suits your task.</dd>
+</dl>
+
+<h2 id="safety-and-trust">Safety, trust and ethics</h2>
+<dl class="glossary">
+  <dt>Bias</dt><dd>Unfair patterns a model picks up from its training data, which can lead to skewed or harmful outputs about certain groups.</dd>
+  <dt>Alignment</dt><dd>Work to make AI systems behave in line with human intentions and values, and to be helpful, honest and harmless.</dd>
+  <dt>Guardrails</dt><dd>Rules and filters that limit what an AI system will do, for example refusing dangerous requests.</dd>
+  <dt>Prompt injection</dt><dd>Hidden or malicious instructions inside content (a web page, email or file) that try to trick an AI into doing something it should not.</dd>
+  <dt>Deepfake</dt><dd>Realistic fake audio, images or video of a real person, made with AI. Treat surprising media with healthy suspicion.</dd>
+  <dt>Human in the loop</dt><dd>A design where a person reviews or approves AI output before it is used, which is essential for important decisions.</dd>
+  <dt>Data retention</dt><dd>How long an AI service keeps your prompts and files, and whether they may be used to improve its models. Check each tool's privacy settings.</dd>
+</dl>
+
+<h2 id="practice">Practice</h2>
+<p>Pick three terms above that were new to you and ask an AI assistant to quiz you on them.</p>
+<pre class="prompt">Quiz me on these AI terms: [TERM 1], [TERM 2], [TERM 3]. Ask one question at a time, wait for my answer, then tell me what I got right, what I missed, and give an everyday example.</pre>
