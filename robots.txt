@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ethosai.dev/sitemap.xml
+Sitemap: https://www.ethosai.dev/sitemap.xml

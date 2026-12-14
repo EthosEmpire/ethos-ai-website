@@ -1,236 +1,223 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#F7F3ED" />
-
-  <link rel="icon" href="favicon.ico" sizes="any" />
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
-  <link rel="manifest" href="site.webmanifest" />
-  <meta name="color-scheme" content="light" />
-
-  <title>Ethos A.I — Responsible AI Use</title>
+  <script>(function(){try{var t=localStorage.getItem("ethos.theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}document.documentElement.classList.add("js");})();</script>
+  <title>Responsible AI Use | Ethos AI</title>
   <meta name="description" content="How Ethos A.I is meant to be used responsibly, and the limits worth knowing." />
-  <link rel="canonical" href="https://ethosai.dev/responsible-ai.html" />
+  <link rel="canonical" href="https://www.ethosai.dev/responsible-ai.html" />
   <meta name="robots" content="index,follow" />
-
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#061317" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Ethos A.I" />
-  <meta property="og:title" content="Ethos A.I — Responsible AI Use" />
-  <meta property="og:description" content="Human control, local ownership, and honest limits." />
-  <meta property="og:url" content="https://ethosai.dev/responsible-ai.html" />
-  <meta property="og:image" content="https://ethosai.dev/images/social/ethos-ai-social.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Ethos A.I — Responsible AI Use" />
-  <meta name="twitter:description" content="Human control, local ownership, and honest limits." />
-  <meta name="twitter:image" content="https://ethosai.dev/images/social/ethos-ai-social.jpg" />
-
-
+  <meta property="og:site_name" content="Ethos AI" />
+  <meta property="og:title" content="Responsible AI Use | Ethos AI" />
+  <meta property="og:description" content="How Ethos A.I is meant to be used responsibly, and the limits worth knowing." />
+  <meta property="og:url" content="https://www.ethosai.dev/responsible-ai.html" />
+  <meta property="og:image" content="https://www.ethosai.dev/images/social/ethos-ai-social.jpg" />
+  <meta property="og:image:width" content="500" />
+  <meta property="og:image:height" content="500" />
+  <meta property="og:image:alt" content="Ethos AI logo: the letters E, A and i in an orange-to-teal gradient" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Responsible AI Use | Ethos AI" />
+  <meta name="twitter:description" content="How Ethos A.I is meant to be used responsibly, and the limits worth knowing." />
+  <meta name="twitter:image" content="https://www.ethosai.dev/images/social/ethos-ai-social.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="/assets/css/main.css" />
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.ethosai.dev/"},{"@type":"ListItem","position":2,"name":"Responsible AI Use","item":"https://www.ethosai.dev/responsible-ai.html"}]}</script>
 </head>
-<body class="page-rai">
-  <a class="skip-link" href="#main">Skip to main content</a>
-
-  <div class="bg" aria-hidden="true">
-    <div class="orb orb--peach"></div><div class="orb orb--teal"></div>
-    <div class="orb orb--gold"></div><div class="orb orb--cyan"></div><div class="grid"></div>
+<body class="page-legal">
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="backdrop" aria-hidden="true">
+  <div class="glow glow--a"></div><div class="glow glow--b"></div><div class="glow glow--c"></div>
+  <canvas class="neural" data-neural></canvas>
+  <div class="grain"></div>
+</div>
+<header class="site-header" data-header>
+  <div class="container nav">
+    <a class="brand" href="/" aria-label="Ethos AI home">
+      <img class="brand__mark" src="/images/brand/ethos-ai-logo-transparent.webp" width="40" height="40" alt="" decoding="async" />
+      <span class="brand__text"><span class="brand__name">ETHOS AI</span><span class="brand__by">by Ethos Empire</span></span>
+    </a>
+    <nav class="nav__links" aria-label="Primary"><ul><li><a href="/">Home</a></li><li><a href="/learn.html">Learn AI</a></li><li><a href="/ai-tools.html">AI Tools</a></li><li><a href="/prompts.html">Prompt Library</a></li><li><a href="/resources.html">Resources</a></li><li><a href="/news.html">AI News</a></li><li><a href="/about.html">About Me</a></li></ul></nav>
+    <div class="nav__actions">
+      <button class="icon-btn search-btn" type="button" data-search-open aria-label="Search the site (Ctrl+K)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="search-btn__label">Search</span><kbd class="kbd" data-kbd>Ctrl K</kbd></button>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch to light theme"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" data-icon="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" data-icon="moon"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg></button>
+      <a class="btn btn--primary btn--sm nav__cta" href="/learn.html">Start Learning</a>
+      <button class="icon-btn nav__menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span class="burger"><span></span><span></span></span></button>
+    </div>
   </div>
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+    <nav aria-label="Mobile"><ul><li><a href="/">Home</a></li><li><a href="/learn.html">Learn AI</a></li><li><a href="/ai-tools.html">AI Tools</a></li><li><a href="/prompts.html">Prompt Library</a></li><li><a href="/resources.html">Resources</a></li><li><a href="/news.html">AI News</a></li><li><a href="/about.html">About Me</a></li></ul></nav>
+    <a class="btn btn--primary" href="/learn.html">Start Learning <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <ul class="social-row social-row--menu"><li><a href="https://www.youtube.com/@EthosA.I" target="_blank" rel="noopener" aria-label="Ethos AI on YouTube (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg></a></li><li><a href="https://x.com/EthosAIo" target="_blank" rel="noopener" aria-label="Ethos AI on X (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 4h4.2l10.8 16h-4.2zM19.5 4l-6.3 7.1M10.8 13 4.5 20"/></svg></a></li><li><a href="https://www.instagram.com/ethos.a.i/" target="_blank" rel="noopener" aria-label="Ethos AI on Instagram (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a></li><li><a href="https://www.threads.com/@ethos.a.i" target="_blank" rel="noopener" aria-label="Ethos AI on Threads (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16.5 11.2c-.3-2.6-2-3.9-4.4-3.9-2.2 0-3.7 1.2-4 2.7"/><path d="M16.6 11.6c-3.7-1-7.1-.2-7.1 2.3 0 1.4 1.3 2.3 2.9 2.2 2.4-.1 3.7-1.8 3.8-4.9.2-3.9-1.6-6.4-5.3-6.4C7.6 4.8 5 7.6 5 12s2.6 7.2 6.9 7.2c3.1 0 5.6-1.4 6.6-4"/></svg></a></li><li><a href="https://www.facebook.com/profile.php?id=61597263942405" target="_blank" rel="noopener" aria-label="Ethos AI on Facebook (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 3.5h-2.2A3.8 3.8 0 0 0 9 7.3V10H6.5v3.5H9V21h3.5v-7.5H15l.5-3.5h-3V7.6c0-.6.4-1 1-1H15z"/></svg></a></li></ul>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<nav class="container crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><span aria-current="page">Responsible AI Use</span></li></ol></nav>
+<div class="legal">
+<section class="p-hero" aria-labelledby="ph-heading">
+  <div class="container p-hero__inner">
+    <div >
+      <span class="p-hero__eyebrow">Trust</span>
+      <h1 id="ph-heading">Responsible <span class="accent">AI Use.</span></h1>
+      <p class="p-hero__lede">Human control, local ownership, and honest limits — in plain language.</p>
+      <p class="legal-last-updated">Effective date: August 2, 2026 &nbsp;·&nbsp; Last updated: August 2, 2026</p>
+      <div class="legal-status">
+        <strong>Operator</strong>
+        This website is operated by <strong>Ethos A.I LLC</strong>, a limited liability company
+        registered in the State of Idaho, United States. References to &ldquo;Ethos A.I,&rdquo;
+        &ldquo;we,&rdquo; &ldquo;us,&rdquo; and &ldquo;our&rdquo; on this pre-launch website
+        refer to Ethos A.I LLC and the Ethos A.I brand.
+      </div>
+    </div>
+  </div>
+</section>
 
-  <header class="site-header" id="site-header">
-    <div class="container nav">
-      <a class="brand" href="index.html" aria-label="Ethos A.I — home">
-        <img src="images/brand/ethos-ai-logo-wordmark.webp" alt="" width="44" height="44" class="brand__mark" decoding="async" />
-        <span class="brand__wordmark">ETHOS<span class="brand__dot"> </span>A.I</span>
-      </a>
-      <nav class="nav__menu" id="nav-menu" aria-label="Primary">
+<section class="section">
+  <div class="container section__inner">
+    <nav class="legal-toc" aria-label="On-this-page navigation">
+      <h2>On this page</h2>
+      <ol>
+        <li><a href="#philosophy">Our Philosophy</a></li>
+        <li><a href="#humans">Human Review Matters</a></li>
+        <li><a href="#high-stakes">High-Stakes Decisions</a></li>
+        <li><a href="#what-it-is">What Ethos A.I Is</a></li>
+        <li><a href="#what-it-isnt">What Ethos A.I Is Not</a></li>
+        <li><a href="#transparency">Transparency</a></li>
+        <li><a href="#design">Design Intentions</a></li>
+      </ol>
+    </nav>
+
+    <div class="legal-body">
+      <section id="philosophy">
+        <h2>1. Our Philosophy</h2>
+        <p>Ethos A.I is being built around a small set of ideas: human control, local ownership, privacy-conscious design, responsible use, transparency, and honest verification of important outputs. This page explains the &ldquo;responsible use&rdquo; part in plain language. It is a companion to the more formal <a href="/terms.html">Terms of Use</a>, <a href="/acceptable-use.html">Acceptable Use Policy</a>, and <a href="/ai-disclaimer.html">AI Disclaimer</a>.</p>
+      </section>
+      <section id="humans">
+        <h2>2. Human Review Matters</h2>
+        <p>AI output can be incorrect, incomplete, outdated, biased, misleading, or inappropriate for a specific situation. That is true for AI generally and it is true for Ethos A.I. The reasonable default is to treat AI-generated content as a helpful starting point that a human then reviews, verifies, edits, and takes responsibility for — especially for anything consequential.</p>
+        <p>Use Ethos A.I to think faster, not to skip thinking.</p>
+      </section>
+      <section id="high-stakes">
+        <h2>3. High-Stakes Decisions</h2>
+        <p>Ethos A.I should not be used as the sole decision-maker for high-stakes decisions, including:</p>
         <ul>
-          <li><a href="index.html" data-nav="home">Home</a></li>
-          <li class="nav__has-menu"><button class="nav__submenu-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="nav-audiences" data-nav-group="audiences">Who It Helps <svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-            <ul class="nav__submenu" id="nav-audiences" role="menu">
-              <li role="none"><a role="menuitem" href="business.html" data-nav="business">Business</a></li>
-              <li role="none"><a role="menuitem" href="students.html" data-nav="students">Students</a></li>
-              <li role="none"><a role="menuitem" href="teachers.html" data-nav="teachers">Teachers</a></li>
-              <li role="none"><a role="menuitem" href="developers.html" data-nav="developers">Developers</a></li>
-              <li role="none"><a role="menuitem" href="everyday.html" data-nav="everyday">Everyday Use</a></li>
-            </ul></li>
-          <li class="nav__has-menu"><button class="nav__submenu-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="nav-product" data-nav-group="product">Product <svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-            <ul class="nav__submenu" id="nav-product" role="menu">
-              <li role="none"><a role="menuitem" href="overview.html" data-nav="overview">Overview</a></li>
-              <li role="none"><a role="menuitem" href="why-local-ai.html" data-nav="why-local-ai">Why Local AI</a></li>
-              <li role="none"><a role="menuitem" href="how-it-works.html" data-nav="how-it-works">How It Works</a></li>
-              <li role="none"><a role="menuitem" href="offline-private.html" data-nav="offline">Offline &amp; Private</a></li>
-              <li role="none"><a role="menuitem" href="coming-soon.html" data-nav="coming-soon">Coming Soon</a></li>
-            </ul></li>
-          <li class="nav__has-menu"><button class="nav__submenu-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="nav-trust" data-nav-group="trust">Trust <svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-            <ul class="nav__submenu" id="nav-trust" role="menu">
-              <li role="none"><a role="menuitem" href="privacy.html" data-nav="privacy">Privacy</a></li>
-              <li role="none"><a role="menuitem" href="faq.html" data-nav="faq">FAQ</a></li>
-              <li role="none"><a role="menuitem" href="contact.html" data-nav="contact">Contact</a></li>
-            </ul></li>
-          <li><a href="about.html" data-nav="about">About</a></li>
+          <li>medical diagnosis or treatment;</li>
+          <li>legal advice;</li>
+          <li>financial or investment decisions;</li>
+          <li>employment decisions;</li>
+          <li>credit decisions;</li>
+          <li>housing decisions;</li>
+          <li>education admissions;</li>
+          <li>insurance eligibility;</li>
+          <li>emergency response;</li>
+          <li>safety-critical systems.</li>
         </ul>
-        <a class="btn btn--primary nav__cta" href="index.html#coming-soon">Get Launch Updates</a>
-      </nav>
-      <button class="nav__toggle" id="nav-toggle" aria-controls="nav-menu" aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button>
+        <p>These decisions require qualified human review and, in many cases, specific regulated safeguards. AI assistance is not a substitute for qualified professional judgment. This does not mean Ethos A.I can never help in these fields — it means the human, and the appropriate qualified process, must remain in charge.</p>
+      </section>
+      <section id="what-it-is">
+        <h2>4. What Ethos A.I Is</h2>
+        <p>Ethos A.I is being designed as an assistant that can help you think, draft, summarize, organize, and search — on hardware you control, using material you have approved. It is intended to make private local AI easier to use.</p>
+      </section>
+      <section id="what-it-isnt">
+        <h2>5. What Ethos A.I Is Not</h2>
+        <p>Ethos A.I is not:</p>
+        <ul>
+          <li>a replacement for licensed professionals or trained specialists;</li>
+          <li>an oracle of guaranteed truth;</li>
+          <li>an autonomous system authorized to take consequential actions without human approval;</li>
+          <li>a substitute for your own judgment;</li>
+          <li>a substitute for the security, privacy, and backup practices you already use.</li>
+        </ul>
+      </section>
+      <section id="transparency">
+        <h2>6. Transparency</h2>
+        <p>We aim to describe Ethos A.I honestly. Development previews may differ from final functionality. Planned features may change before release. When something is speculative or uncertain, we say so. We do not use language like &ldquo;100% private,&rdquo; &ldquo;unhackable,&rdquo; or &ldquo;impossible to access.&rdquo; See the <a href="/ai-disclaimer.html">AI Disclaimer</a> and <a href="/privacy.html">Privacy Policy</a> for the details.</p>
+      </section>
+      <section id="design">
+        <h2>7. Design Intentions</h2>
+        <p>Ethos A.I is being designed around:</p>
+        <ul>
+          <li><strong>Local-first operation</strong> — core supported features are intended to run on the user's hardware;</li>
+          <li><strong>Approved-folder access</strong> — the software is designed to work only with folders the user has explicitly authorized, not to automatically scan the entire computer;</li>
+          <li><strong>User-controlled knowledge</strong> — you decide what is indexed, what is stored, and what is deleted;</li>
+          <li><strong>Documented external services</strong> — if an optional feature involves network connectivity, it should say so and require the user to enable it.</li>
+        </ul>
+        <p>These are design intentions, not guarantees. Final documentation for supported hardware, connected services, and behavior will be published before the software ships.</p>
+      </section>
     </div>
-  </header>
 
-  <main id="main">
-    <div class="container">
-      <nav class="breadcrumb" aria-label="Breadcrumb">
-        <ol class="breadcrumb__list">
-          <li><a href="index.html">Home</a></li>
-          <li>Trust</li>
-          <li><a href="responsible-ai.html" aria-current="page">Responsible AI</a></li>
-        </ol>
-      </nav>
+    <nav class="legal-cross-links" aria-label="Related legal">
+      <a href="/acceptable-use.html">Acceptable Use</a>
+      <a href="/ai-disclaimer.html">AI Disclaimer</a>
+      <a href="/privacy.html">Privacy Policy</a>
+    </nav>
+  </div>
+</section>
+  
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <a class="brand" href="/" aria-label="Ethos AI home">
+        <img class="brand__mark" src="/images/brand/ethos-ai-logo-transparent.webp" width="40" height="40" alt="" loading="lazy" decoding="async" />
+        <span class="brand__text"><span class="brand__name">ETHOS AI</span><span class="brand__by">Powered by Ethos Empire</span></span>
+      </a>
+      <p class="footer__slogan">Learn. Create. Innovate.</p>
+      <p class="footer__mission">Empowering Everyone Through Artificial Intelligence.</p>
+      <ul class="social-row"><li><a href="https://www.youtube.com/@EthosA.I" target="_blank" rel="noopener" aria-label="Ethos AI on YouTube (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg></a></li><li><a href="https://x.com/EthosAIo" target="_blank" rel="noopener" aria-label="Ethos AI on X (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 4h4.2l10.8 16h-4.2zM19.5 4l-6.3 7.1M10.8 13 4.5 20"/></svg></a></li><li><a href="https://www.instagram.com/ethos.a.i/" target="_blank" rel="noopener" aria-label="Ethos AI on Instagram (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a></li><li><a href="https://www.threads.com/@ethos.a.i" target="_blank" rel="noopener" aria-label="Ethos AI on Threads (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16.5 11.2c-.3-2.6-2-3.9-4.4-3.9-2.2 0-3.7 1.2-4 2.7"/><path d="M16.6 11.6c-3.7-1-7.1-.2-7.1 2.3 0 1.4 1.3 2.3 2.9 2.2 2.4-.1 3.7-1.8 3.8-4.9.2-3.9-1.6-6.4-5.3-6.4C7.6 4.8 5 7.6 5 12s2.6 7.2 6.9 7.2c3.1 0 5.6-1.4 6.6-4"/></svg></a></li><li><a href="https://www.facebook.com/profile.php?id=61597263942405" target="_blank" rel="noopener" aria-label="Ethos AI on Facebook (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 3.5h-2.2A3.8 3.8 0 0 0 9 7.3V10H6.5v3.5H9V21h3.5v-7.5H15l.5-3.5h-3V7.6c0-.6.4-1 1-1H15z"/></svg></a></li></ul>
     </div>
-
-    <section class="p-hero" aria-labelledby="ph-heading">
-      <div class="container p-hero__inner">
-        <div class="reveal">
-          <span class="p-hero__eyebrow">Trust</span>
-          <h1 id="ph-heading">Responsible <span class="accent">AI Use.</span></h1>
-          <p class="p-hero__lede">Human control, local ownership, and honest limits — in plain language.</p>
-          <p class="legal-last-updated">Effective date: August 2, 2026 &nbsp;·&nbsp; Last updated: August 2, 2026</p>
-          <div class="legal-status" style="margin-top:24px;">
-            <strong>Operator</strong>
-            This website is operated by <strong>Ethos A.I LLC</strong>, a limited liability company
-            registered in the State of Idaho, United States. References to &ldquo;Ethos A.I,&rdquo;
-            &ldquo;we,&rdquo; &ldquo;us,&rdquo; and &ldquo;our&rdquo; on this pre-launch website
-            refer to Ethos A.I LLC and the Ethos A.I brand.
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container section__inner">
-        <nav class="legal-toc reveal" aria-label="On-this-page navigation">
-          <h2>On this page</h2>
-          <ol>
-            <li><a href="#philosophy">Our Philosophy</a></li>
-            <li><a href="#humans">Human Review Matters</a></li>
-            <li><a href="#high-stakes">High-Stakes Decisions</a></li>
-            <li><a href="#what-it-is">What Ethos A.I Is</a></li>
-            <li><a href="#what-it-isnt">What Ethos A.I Is Not</a></li>
-            <li><a href="#transparency">Transparency</a></li>
-            <li><a href="#design">Design Intentions</a></li>
-          </ol>
-        </nav>
-
-        <div class="legal-body reveal">
-          <section id="philosophy">
-            <h2>1. Our Philosophy</h2>
-            <p>Ethos A.I is being built around a small set of ideas: human control, local ownership, privacy-conscious design, responsible use, transparency, and honest verification of important outputs. This page explains the &ldquo;responsible use&rdquo; part in plain language. It is a companion to the more formal <a href="terms.html">Terms of Use</a>, <a href="acceptable-use.html">Acceptable Use Policy</a>, and <a href="ai-disclaimer.html">AI Disclaimer</a>.</p>
-          </section>
-          <section id="humans">
-            <h2>2. Human Review Matters</h2>
-            <p>AI output can be incorrect, incomplete, outdated, biased, misleading, or inappropriate for a specific situation. That is true for AI generally and it is true for Ethos A.I. The reasonable default is to treat AI-generated content as a helpful starting point that a human then reviews, verifies, edits, and takes responsibility for — especially for anything consequential.</p>
-            <p>Use Ethos A.I to think faster, not to skip thinking.</p>
-          </section>
-          <section id="high-stakes">
-            <h2>3. High-Stakes Decisions</h2>
-            <p>Ethos A.I should not be used as the sole decision-maker for high-stakes decisions, including:</p>
-            <ul>
-              <li>medical diagnosis or treatment;</li>
-              <li>legal advice;</li>
-              <li>financial or investment decisions;</li>
-              <li>employment decisions;</li>
-              <li>credit decisions;</li>
-              <li>housing decisions;</li>
-              <li>education admissions;</li>
-              <li>insurance eligibility;</li>
-              <li>emergency response;</li>
-              <li>safety-critical systems.</li>
-            </ul>
-            <p>These decisions require qualified human review and, in many cases, specific regulated safeguards. AI assistance is not a substitute for qualified professional judgment. This does not mean Ethos A.I can never help in these fields — it means the human, and the appropriate qualified process, must remain in charge.</p>
-          </section>
-          <section id="what-it-is">
-            <h2>4. What Ethos A.I Is</h2>
-            <p>Ethos A.I is being designed as an assistant that can help you think, draft, summarize, organize, and search — on hardware you control, using material you have approved. It is intended to make private local AI easier to use.</p>
-          </section>
-          <section id="what-it-isnt">
-            <h2>5. What Ethos A.I Is Not</h2>
-            <p>Ethos A.I is not:</p>
-            <ul>
-              <li>a replacement for licensed professionals or trained specialists;</li>
-              <li>an oracle of guaranteed truth;</li>
-              <li>an autonomous system authorized to take consequential actions without human approval;</li>
-              <li>a substitute for your own judgment;</li>
-              <li>a substitute for the security, privacy, and backup practices you already use.</li>
-            </ul>
-          </section>
-          <section id="transparency">
-            <h2>6. Transparency</h2>
-            <p>We aim to describe Ethos A.I honestly. Development previews may differ from final functionality. Planned features may change before release. When something is speculative or uncertain, we say so. We do not use language like &ldquo;100% private,&rdquo; &ldquo;unhackable,&rdquo; or &ldquo;impossible to access.&rdquo; See the <a href="ai-disclaimer.html">AI Disclaimer</a> and <a href="privacy.html">Privacy Policy</a> for the details.</p>
-          </section>
-          <section id="design">
-            <h2>7. Design Intentions</h2>
-            <p>Ethos A.I is being designed around:</p>
-            <ul>
-              <li><strong>Local-first operation</strong> — core supported features are intended to run on the user's hardware;</li>
-              <li><strong>Approved-folder access</strong> — the software is designed to work only with folders the user has explicitly authorized, not to automatically scan the entire computer;</li>
-              <li><strong>User-controlled knowledge</strong> — you decide what is indexed, what is stored, and what is deleted;</li>
-              <li><strong>Documented external services</strong> — if an optional feature involves network connectivity, it should say so and require the user to enable it.</li>
-            </ul>
-            <p>These are design intentions, not guarantees. Final documentation for supported hardware, connected services, and behavior will be published before the software ships.</p>
-          </section>
-        </div>
-
-        <nav class="legal-cross-links reveal" aria-label="Related legal">
-          <a href="acceptable-use.html">Acceptable Use</a>
-          <a href="ai-disclaimer.html">AI Disclaimer</a>
-          <a href="privacy.html">Privacy Policy</a>
-        </nav>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer__inner">
-      <div class="footer__brand">
-        <a class="brand" href="index.html" aria-label="Ethos A.I — home">
-          <img src="images/brand/ethos-ai-logo-wordmark.webp" alt="" width="40" height="40" class="brand__mark" decoding="async" />
-          <span class="brand__wordmark">ETHOS<span class="brand__dot"> </span>A.I</span>
-        </a>
-      </div>
-      <nav class="footer__nav" aria-label="Footer">
-        <div><h4>Who It Helps</h4><ul>
-          <li><a href="business.html">Business</a></li><li><a href="students.html">Students</a></li>
-          <li><a href="teachers.html">Teachers</a></li><li><a href="developers.html">Developers</a></li>
-          <li><a href="everyday.html">Everyday Use</a></li>
-        </ul></div>
-        <div><h4>Product</h4><ul>
-          <li><a href="overview.html">Overview</a></li><li><a href="why-local-ai.html">Why Local AI</a></li>
-          <li><a href="how-it-works.html">How It Works</a></li><li><a href="coming-soon.html">Coming Soon</a></li>
-        </ul></div>
-        <div><h4>Trust</h4><ul>
-          <li><a href="privacy.html">Privacy</a></li><li><a href="responsible-ai.html">Responsible AI</a></li>
-          <li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li>
-        </ul></div>
-        <div><h4>Legal</h4><ul>
-          <li><a href="terms.html">Terms of Use</a></li>
-          <li><a href="acceptable-use.html">Acceptable Use</a></li>
-          <li><a href="ai-disclaimer.html">AI Disclaimer</a></li>
-        </ul></div>
-        <div><h4>Company</h4><ul>
-          <li><a href="about.html">About</a></li>
-          <li><span>Ethos A.I LLC</span></li><li><span>United States</span></li>
-        </ul></div>
-      </nav>
+    <nav class="footer__nav" aria-label="Footer">
+      <div><h2 class="footer__h">Academy</h2><ul><li><a href="/learn.html#level-1">Level 1: AI Beginner</a></li><li><a href="/learn.html#level-2">Level 2: AI Practitioner</a></li><li><a href="/learn.html#level-3">Level 3: AI Professional</a></li><li><a href="/learn.html#level-4">Level 4: AI Developer</a></li><li><a href="/learn.html#level-5">Level 5: AI Architect</a></li></ul></div>
+      <div><h2 class="footer__h">Explore</h2><ul>
+        <li><a href="/ai-tools.html">AI Tools</a></li>
+        <li><a href="/prompts.html">Prompt Library</a></li>
+        <li><a href="/resources.html">Resources</a></li>
+        <li><a href="/news.html">AI News</a></li>
+      </ul></div>
+      <div><h2 class="footer__h">Ethos AI</h2><ul>
+        <li><a href="/about.html">About Me</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li><a href="https://www.youtube.com/@EthosA.I" target="_blank" rel="noopener">Video tutorials</a></li>
+      </ul></div>
+      <div><h2 class="footer__h">Legal</h2><ul>
+        <li><a href="/privacy.html">Privacy Policy</a></li>
+        <li><a href="/terms.html">Terms of Use</a></li>
+        <li><a href="/acceptable-use.html">Acceptable Use</a></li>
+        <li><a href="/responsible-ai.html">Responsible AI</a></li>
+        <li><a href="/ai-disclaimer.html">AI Disclaimer</a></li>
+      </ul></div>
+    </nav>
+  </div>
+  <div class="container footer__base">
+    <p>&copy; 2026 Ethos A.I LLC. All rights reserved.</p>
+    <p>Ethos AI &middot; Powered by Ethos Empire</p>
+  </div>
+</footer>
+<dialog class="cmdk" data-search-dialog aria-label="Search Ethos AI">
+  <div class="cmdk__box">
+    <div class="cmdk__bar"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input class="cmdk__input" type="search" placeholder="Search lessons, prompts, tools…" autocomplete="off" spellcheck="false"
+        role="combobox" aria-expanded="true" aria-controls="cmdk-results" aria-autocomplete="list" aria-label="Search" data-search-input />
+      <button class="kbd cmdk__esc" type="button" data-search-close aria-label="Close search">Esc</button>
     </div>
-    <div class="container footer__legal">
-      <p class="disclaimer">Ethos A.I is currently under development. Product capabilities, compatibility, licensing, pricing, and availability may change before release.</p>
-      <p class="copyright">&copy; <span id="year">2026</span> Ethos A.I LLC. All rights reserved.</p>
-    </div>
-  </footer>
-  <script src="script.js" defer></script>
+    <ul class="cmdk__results" id="cmdk-results" role="listbox" data-search-results></ul>
+    <p class="cmdk__foot"><span><kbd class="kbd">↑</kbd><kbd class="kbd">↓</kbd> move</span><span><kbd class="kbd">Enter</kbd> open</span><span><kbd class="kbd">Esc</kbd> close</span></p>
+  </div>
+</dialog>
+<div class="toast" role="status" aria-live="polite" data-toast></div>
+<script src="/assets/js/main.js" defer></script>
+
 </body>
 </html>

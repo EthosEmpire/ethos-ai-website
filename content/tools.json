@@ -1,0 +1,25 @@
+{
+  "categories": ["AI assistants", "Research", "Developer tools", "Automation"],
+  "tools": [
+    { "id": "chatgpt", "name": "ChatGPT", "maker": "OpenAI", "category": "AI assistants", "url": "https://chatgpt.com/",
+      "summary": "A general-purpose AI assistant for conversation, writing, analysis and image work." },
+    { "id": "claude", "name": "Claude", "maker": "Anthropic", "category": "AI assistants", "url": "https://claude.ai/",
+      "summary": "An AI assistant known for long documents, careful writing, analysis and coding help." },
+    { "id": "gemini", "name": "Gemini", "maker": "Google", "category": "AI assistants", "url": "https://gemini.google.com/",
+      "summary": "Google's AI assistant, connected to many Google products and services." },
+    { "id": "copilot", "name": "Microsoft Copilot", "maker": "Microsoft", "category": "AI assistants", "url": "https://copilot.microsoft.com/",
+      "summary": "Microsoft's AI assistant, available on the web and across Windows and Microsoft 365." },
+    { "id": "perplexity", "name": "Perplexity", "maker": "Perplexity", "category": "Research", "url": "https://www.perplexity.ai/",
+      "summary": "An AI answer engine that searches the web and shows the sources it used." },
+    { "id": "notebooklm", "name": "NotebookLM", "maker": "Google", "category": "Research", "url": "https://notebooklm.google.com/",
+      "summary": "A research notebook that answers questions grounded in the documents you upload." },
+    { "id": "claude-code", "name": "Claude Code", "maker": "Anthropic", "category": "Developer tools", "url": "https://www.anthropic.com/claude-code",
+      "summary": "An agentic coding tool that reads, edits and runs code in your projects." },
+    { "id": "codex", "name": "OpenAI Codex", "maker": "OpenAI", "category": "Developer tools", "url": "https://openai.com/codex/",
+      "summary": "OpenAI's AI coding agent for writing, reviewing and fixing code." },
+    { "id": "github-copilot", "name": "GitHub Copilot", "maker": "GitHub", "category": "Developer tools", "url": "https://github.com/features/copilot",
+      "summary": "An AI pair programmer inside code editors and on GitHub." },
+    { "id": "n8n", "name": "n8n", "maker": "n8n", "category": "Automation", "url": "https://n8n.io/",
+      "summary": "A workflow automation platform for connecting apps, APIs and AI models." }
+  ]
+}

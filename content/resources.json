@@ -1,0 +1,28 @@
+{
+  "groups": [
+    { "id": "guides", "title": "Guides", "summary": "Step-by-step walkthroughs you can follow at your own pace.",
+      "items": [
+        { "title": "AI glossary for beginners", "status": "planned" },
+        { "title": "Your first week with an AI assistant", "status": "planned" },
+        { "title": "Safe and private AI checklist", "status": "planned" }
+      ] },
+    { "id": "templates", "title": "Templates", "summary": "Ready-to-use documents and prompt packs.",
+      "items": [
+        { "title": "Starter prompt pack", "status": "live", "href": "/prompts.html" },
+        { "title": "Content planning template", "status": "planned" },
+        { "title": "Small business AI starter kit", "status": "planned" }
+      ] },
+    { "id": "workflows", "title": "Workflows", "summary": "Repeatable AI workflows for real tasks.",
+      "items": [
+        { "title": "Research and fact-check workflow", "status": "planned" },
+        { "title": "Weekly planning with AI", "status": "planned" },
+        { "title": "n8n automation recipes", "status": "planned" }
+      ] },
+    { "id": "learning", "title": "Learning materials", "summary": "Structured lessons and practice.",
+      "items": [
+        { "title": "AI Academy learning paths", "status": "live", "href": "/learn.html" },
+        { "title": "AI tools directory", "status": "live", "href": "/ai-tools.html" },
+        { "title": "Video tutorials", "status": "live", "href": "https://www.youtube.com/@EthosA.I" }
+      ] }
+  ]
+}

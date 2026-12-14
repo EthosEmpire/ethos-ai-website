@@ -1,0 +1,40 @@
+{
+  "categories": ["Learning", "Writing", "Research", "Productivity", "Content", "Business"],
+  "prompts": [
+    {
+      "id": "explain-like-new", "title": "Explain it like I'm new", "category": "Learning", "level": "Beginner", "featured": true,
+      "prompt": "Explain [TOPIC] to me as if I am completely new to it. Use one everyday example, keep it under 150 words, and finish with two questions I could ask next to learn more.",
+      "tip": "Swap the word limit to get a shorter or deeper explanation."
+    },
+    {
+      "id": "clearer-email", "title": "Make my email clearer", "category": "Writing", "level": "Beginner", "featured": true,
+      "prompt": "Rewrite the email below so it is clear, friendly and professional. Keep my meaning, cut anything unnecessary, and put the main request in the first two sentences. Then list the changes you made.\n\nEMAIL:\n[PASTE YOUR EMAIL]",
+      "tip": "Ask for a \"more formal\" or \"more casual\" version if the tone is off."
+    },
+    {
+      "id": "summarize-key-points", "title": "Summarise a document", "category": "Research", "level": "Practitioner", "featured": true,
+      "prompt": "Summarise the text below in 5 bullet points for someone who has two minutes. Then list any numbers, dates or names it mentions so I can check them, and note anything that seems unclear or unsupported.\n\nTEXT:\n[PASTE TEXT]",
+      "tip": "Only paste documents you are allowed to share, and remove private details first."
+    },
+    {
+      "id": "weekly-plan", "title": "Plan my week", "category": "Productivity", "level": "Beginner",
+      "prompt": "Help me plan my week. Here are my tasks, deadlines and fixed commitments: [LIST]. Group the tasks by priority, suggest which day to do each one, leave buffer time, and flag anything that looks unrealistic.",
+      "tip": "Tell it your best focus hours for a better plan."
+    },
+    {
+      "id": "claims-to-verify", "title": "What should I fact-check?", "category": "Research", "level": "Practitioner",
+      "prompt": "Read the answer below and list every factual claim it makes. For each claim, say how I could verify it and what kind of source would be trustworthy. Do not judge whether the claims are true.\n\nANSWER:\n[PASTE AI ANSWER]",
+      "tip": "A simple habit that makes every AI answer more reliable."
+    },
+    {
+      "id": "content-ideas", "title": "Content ideas for my audience", "category": "Content", "level": "Professional",
+      "prompt": "I create content about [NICHE] for [AUDIENCE] on [PLATFORM]. Give me 10 post ideas that teach something useful. For each idea, write a hook under 12 words and the single takeaway the viewer should remember.",
+      "tip": "Ask for the ideas in a table to compare them faster."
+    },
+    {
+      "id": "customer-reply", "title": "Draft a customer reply", "category": "Business", "level": "Professional",
+      "prompt": "Draft a reply to the customer message below. Be warm, take responsibility where it is fair, offer a clear next step, and keep it under 120 words. Do not promise refunds, discounts or dates unless I include them here: [POLICY NOTES].\n\nCUSTOMER MESSAGE:\n[PASTE MESSAGE]",
+      "tip": "Always review before sending; you know your customer best."
+    }
+  ]
+}

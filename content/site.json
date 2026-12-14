@@ -1,0 +1,76 @@
+{
+  "name": "Ethos AI",
+  "wordmark": "ETHOS AI",
+  "poweredBy": "Ethos Empire",
+  "legalName": "Ethos A.I LLC",
+  "origin": "https://www.ethosai.dev",
+  "slogan": "Learn. Create. Innovate.",
+  "mission": "Empowering Everyone Through Artificial Intelligence.",
+  "description": "Ethos AI is an artificial intelligence education platform that teaches beginners, creators, professionals and developers how to understand, use and build with AI.",
+  "email": "info.ethosai@gmail.com",
+  "copyrightYear": 2026,
+  "logo": "/images/brand/ethos-ai-logo-transparent.webp",
+  "socialImage": "/images/social/ethos-ai-social.jpg",
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Learn AI",
+      "href": "/learn.html"
+    },
+    {
+      "label": "AI Tools",
+      "href": "/ai-tools.html"
+    },
+    {
+      "label": "Prompt Library",
+      "href": "/prompts.html"
+    },
+    {
+      "label": "Resources",
+      "href": "/resources.html"
+    },
+    {
+      "label": "AI News",
+      "href": "/news.html"
+    },
+    {
+      "label": "About Me",
+      "href": "/about.html"
+    }
+  ],
+  "socials": [
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "handle": "@EthosA.I",
+      "url": "https://www.youtube.com/@EthosA.I"
+    },
+    {
+      "id": "x",
+      "name": "X",
+      "handle": "@EthosAIo",
+      "url": "https://x.com/EthosAIo"
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "handle": "@ethos.a.i",
+      "url": "https://www.instagram.com/ethos.a.i/"
+    },
+    {
+      "id": "threads",
+      "name": "Threads",
+      "handle": "@ethos.a.i",
+      "url": "https://www.threads.com/@ethos.a.i"
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "handle": "Ethos AI",
+      "url": "https://www.facebook.com/profile.php?id=61597263942405"
+    }
+  ]
+}

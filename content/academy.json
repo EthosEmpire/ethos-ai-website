@@ -1,0 +1,87 @@
+{
+  "levels": [
+    {
+      "id": "level-1", "number": 1, "name": "AI Beginner",
+      "tagline": "Understand what AI is and start using it with confidence.",
+      "for": "Complete beginners and everyday users",
+      "image": "/images/audience/everyday.webp",
+      "lessons": [
+        { "slug": "what-is-ai", "title": "What artificial intelligence is", "status": "published" },
+        { "slug": "how-ai-assistants-work", "title": "How AI assistants work" },
+        { "slug": "start-with-chatgpt", "title": "How to start using ChatGPT" },
+        { "slug": "start-with-claude", "title": "How to start using Claude" },
+        { "slug": "start-with-gemini", "title": "How to start using Gemini" },
+        { "slug": "talking-to-ai", "title": "How to communicate effectively with AI" },
+        { "slug": "ai-limitations", "title": "AI limitations and common mistakes" },
+        { "slug": "privacy-responsible-ai", "title": "Privacy and responsible AI use" }
+      ]
+    },
+    {
+      "id": "level-2", "number": 2, "name": "AI Practitioner",
+      "tagline": "Use AI every day for research, writing and productivity.",
+      "for": "Students, educators and everyday AI users",
+      "image": "/images/audience/students.webp",
+      "lessons": [
+        { "slug": "prompt-engineering", "title": "Prompt engineering" },
+        { "slug": "research-with-ai", "title": "Research with AI" },
+        { "slug": "writing-with-ai", "title": "Writing and communication" },
+        { "slug": "document-analysis", "title": "Document analysis" },
+        { "slug": "personal-productivity", "title": "Personal productivity" },
+        { "slug": "images-and-files", "title": "Working with images and files" },
+        { "slug": "comparing-answers", "title": "Comparing AI-generated answers" },
+        { "slug": "fact-checking-ai", "title": "Fact-checking AI responses" }
+      ]
+    },
+    {
+      "id": "level-3", "number": 3, "name": "AI Professional",
+      "tagline": "Bring AI into your business, marketing and content work.",
+      "for": "Professionals, creators and business owners",
+      "image": "/images/audience/business.webp",
+      "lessons": [
+        { "slug": "ai-for-business", "title": "AI for business" },
+        { "slug": "marketing-social", "title": "Marketing and social media" },
+        { "slug": "content-creation", "title": "Content creation" },
+        { "slug": "ai-images-video", "title": "AI-generated images and videos" },
+        { "slug": "data-analysis", "title": "Data analysis" },
+        { "slug": "business-workflows", "title": "Business workflows" },
+        { "slug": "customer-service", "title": "Customer service" },
+        { "slug": "professional-productivity", "title": "Professional productivity" }
+      ]
+    },
+    {
+      "id": "level-4", "number": 4, "name": "AI Developer",
+      "tagline": "Build websites, apps and automations with AI coding tools.",
+      "for": "Software developers and technical builders",
+      "image": "/images/audience/developers.webp",
+      "lessons": [
+        { "slug": "claude-code", "title": "Claude Code" },
+        { "slug": "openai-codex", "title": "OpenAI Codex" },
+        { "slug": "ai-assisted-programming", "title": "AI-assisted programming" },
+        { "slug": "website-development", "title": "Website development" },
+        { "slug": "application-development", "title": "Application development" },
+        { "slug": "apis", "title": "APIs" },
+        { "slug": "mcp", "title": "MCP (Model Context Protocol)" },
+        { "slug": "n8n-automation", "title": "n8n automation" },
+        { "slug": "spec-driven-development", "title": "Spec-driven development" },
+        { "slug": "github-integration", "title": "GitHub integration" }
+      ]
+    },
+    {
+      "id": "level-5", "number": 5, "name": "AI Architect",
+      "tagline": "Design agents, local models and intelligent systems.",
+      "for": "Advanced builders and AI enthusiasts",
+      "image": "/images/audience/offline-private.webp",
+      "lessons": [
+        { "slug": "ai-agents", "title": "AI agents" },
+        { "slug": "multi-agent-systems", "title": "Multi-agent systems" },
+        { "slug": "local-ai-models", "title": "Local AI models" },
+        { "slug": "personal-ai-servers", "title": "Personal AI servers" },
+        { "slug": "ai-orchestration", "title": "AI orchestration" },
+        { "slug": "shared-ai-memory", "title": "Shared AI memory" },
+        { "slug": "knowledge-systems", "title": "Knowledge systems" },
+        { "slug": "advanced-automation", "title": "Advanced automation" },
+        { "slug": "intelligent-systems", "title": "Intelligent system design" }
+      ]
+    }
+  ]
+}
