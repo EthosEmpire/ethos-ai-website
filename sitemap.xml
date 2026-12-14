@@ -3,9 +3,33 @@
   <url><loc>https://www.ethosai.dev/</loc><priority>1.0</priority></url>
   <url><loc>https://www.ethosai.dev/learn.html</loc><priority>0.9</priority></url>
   <url><loc>https://www.ethosai.dev/learn/what-is-ai.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.ethosai.dev/learn/how-ai-assistants-work.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.ethosai.dev/learn/start-with-chatgpt.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.ethosai.dev/learn/start-with-claude.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.ethosai.dev/learn/start-with-gemini.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.ethosai.dev/learn/talking-to-ai.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.ethosai.dev/learn/ai-limitations.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.ethosai.dev/learn/privacy-responsible-ai.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.ethosai.dev/learn/prompt-engineering.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.ethosai.dev/learn/fact-checking-ai.html</loc><priority>0.8</priority></url>
   <url><loc>https://www.ethosai.dev/ai-tools.html</loc><priority>0.8</priority></url>
   <url><loc>https://www.ethosai.dev/prompts.html</loc><priority>0.8</priority></url>
-  <url><loc>https://www.ethosai.dev/resources.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.ethosai.dev/resources.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.ethosai.dev/resources/ai-glossary.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.ethosai.dev/resources/first-week-with-ai.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.ethosai.dev/resources/choose-an-ai-assistant.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.ethosai.dev/resources/prompt-formula.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.ethosai.dev/resources/image-prompt-cheat-sheet.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.ethosai.dev/resources/fact-check-workflow.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.ethosai.dev/resources/weekly-planning.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.ethosai.dev/resources/meeting-notes-template.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.ethosai.dev/resources/content-planning-template.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.ethosai.dev/resources/small-business-starter-kit.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.ethosai.dev/resources/automation-idea-canvas.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.ethosai.dev/resources/study-with-ai.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.ethosai.dev/resources/ai-for-teachers.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.ethosai.dev/resources/coding-with-ai-checklist.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.ethosai.dev/resources/safe-private-ai-checklist.html</loc><priority>0.7</priority></url>
   <url><loc>https://www.ethosai.dev/news.html</loc><priority>0.6</priority></url>
   <url><loc>https://www.ethosai.dev/about.html</loc><priority>0.7</priority></url>
   <url><loc>https://www.ethosai.dev/contact.html</loc><priority>0.5</priority></url>

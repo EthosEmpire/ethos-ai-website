@@ -2,7 +2,7 @@
  * Ethos AI — homepage scroll story.
  * Pins one cinematic stage and moves through three short scenes as you scroll:
  * hero -> learning journey -> "choose where to begin" portals.
- * Without JS, or with reduced motion, the scenes simply stack as normal sections.
+ * Without JS, with reduced motion, or on touch screens, the scenes simply stack as normal sections.
  */
 (() => {
   "use strict";
@@ -123,9 +123,14 @@
     frame();
   });
 
-  const evaluate = () => setLive(!reduce.matches && window.innerHeight >= 500);
+  /* Pin the story only on large screens with a mouse or trackpad. On phones and
+     tablets the scenes stack as normal sections so touch scrolling stays native
+     and never fights the browser toolbar. */
+  const desktop = window.matchMedia("(min-width: 900px) and (hover: hover) and (pointer: fine)");
+  const evaluate = () => setLive(!reduce.matches && desktop.matches && window.innerHeight >= 600);
   evaluate();
   reduce.addEventListener("change", evaluate);
+  desktop.addEventListener("change", evaluate);
   window.addEventListener("scroll", request, { passive: true });
   let rt;
   window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { evaluate(); }, 120); });

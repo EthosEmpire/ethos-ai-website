@@ -1,86 +1,278 @@
 {
   "levels": [
     {
-      "id": "level-1", "number": 1, "name": "AI Beginner",
+      "id": "level-1",
+      "number": 1,
+      "name": "AI Beginner",
       "tagline": "Understand what AI is and start using it with confidence.",
       "for": "Complete beginners and everyday users",
       "image": "/images/audience/everyday.webp",
       "lessons": [
-        { "slug": "what-is-ai", "title": "What artificial intelligence is", "status": "published" },
-        { "slug": "how-ai-assistants-work", "title": "How AI assistants work" },
-        { "slug": "start-with-chatgpt", "title": "How to start using ChatGPT" },
-        { "slug": "start-with-claude", "title": "How to start using Claude" },
-        { "slug": "start-with-gemini", "title": "How to start using Gemini" },
-        { "slug": "talking-to-ai", "title": "How to communicate effectively with AI" },
-        { "slug": "ai-limitations", "title": "AI limitations and common mistakes" },
-        { "slug": "privacy-responsible-ai", "title": "Privacy and responsible AI use" }
+        {
+          "slug": "what-is-ai",
+          "title": "What artificial intelligence is",
+          "status": "published",
+          "summary": "What AI is, how it learns from examples, and where you already use it."
+        },
+        {
+          "slug": "how-ai-assistants-work",
+          "title": "How AI assistants work",
+          "summary": "Language models, tokens, context and why assistants sometimes get things wrong.",
+          "status": "published"
+        },
+        {
+          "slug": "start-with-chatgpt",
+          "title": "How to start using ChatGPT",
+          "summary": "Set up ChatGPT, learn the main features and change the privacy settings that matter.",
+          "status": "published"
+        },
+        {
+          "slug": "start-with-claude",
+          "title": "How to start using Claude",
+          "summary": "Set up Claude, work with files and projects, and use it for writing and analysis.",
+          "status": "published"
+        },
+        {
+          "slug": "start-with-gemini",
+          "title": "How to start using Gemini",
+          "summary": "Set up Gemini, use it with Google apps, and manage your activity settings.",
+          "status": "published"
+        },
+        {
+          "slug": "talking-to-ai",
+          "title": "How to communicate effectively with AI",
+          "summary": "The conversation habits that turn vague answers into useful ones.",
+          "status": "published"
+        },
+        {
+          "slug": "ai-limitations",
+          "title": "AI limitations and common mistakes",
+          "summary": "Hallucinations, outdated knowledge, bias and the tasks AI should not do alone.",
+          "status": "published"
+        },
+        {
+          "slug": "privacy-responsible-ai",
+          "title": "Privacy and responsible AI use",
+          "summary": "What to never share, how to check settings, and using AI honestly.",
+          "status": "published"
+        }
       ]
     },
     {
-      "id": "level-2", "number": 2, "name": "AI Practitioner",
+      "id": "level-2",
+      "number": 2,
+      "name": "AI Practitioner",
       "tagline": "Use AI every day for research, writing and productivity.",
       "for": "Students, educators and everyday AI users",
       "image": "/images/audience/students.webp",
       "lessons": [
-        { "slug": "prompt-engineering", "title": "Prompt engineering" },
-        { "slug": "research-with-ai", "title": "Research with AI" },
-        { "slug": "writing-with-ai", "title": "Writing and communication" },
-        { "slug": "document-analysis", "title": "Document analysis" },
-        { "slug": "personal-productivity", "title": "Personal productivity" },
-        { "slug": "images-and-files", "title": "Working with images and files" },
-        { "slug": "comparing-answers", "title": "Comparing AI-generated answers" },
-        { "slug": "fact-checking-ai", "title": "Fact-checking AI responses" }
+        {
+          "slug": "prompt-engineering",
+          "title": "Prompt engineering",
+          "summary": "A reliable structure for prompts, plus examples, constraints and iteration.",
+          "status": "published"
+        },
+        {
+          "slug": "research-with-ai",
+          "title": "Research with AI",
+          "summary": "Search-based assistants, source checking and building a research brief."
+        },
+        {
+          "slug": "writing-with-ai",
+          "title": "Writing and communication",
+          "summary": "Drafting, editing and keeping your own voice in emails, posts and reports."
+        },
+        {
+          "slug": "document-analysis",
+          "title": "Document analysis",
+          "summary": "Summarise, compare and question long PDFs, contracts and reports safely."
+        },
+        {
+          "slug": "personal-productivity",
+          "title": "Personal productivity",
+          "summary": "Planning, to-do lists, routines and saving reusable prompts."
+        },
+        {
+          "slug": "images-and-files",
+          "title": "Working with images and files",
+          "summary": "Ask AI about photos, screenshots, spreadsheets and charts."
+        },
+        {
+          "slug": "comparing-answers",
+          "title": "Comparing AI-generated answers",
+          "summary": "Ask two assistants, compare results and pick the stronger answer."
+        },
+        {
+          "slug": "fact-checking-ai",
+          "title": "Fact-checking AI responses",
+          "summary": "A practical method to verify claims, numbers, quotes and sources.",
+          "status": "published"
+        }
       ]
     },
     {
-      "id": "level-3", "number": 3, "name": "AI Professional",
+      "id": "level-3",
+      "number": 3,
+      "name": "AI Professional",
       "tagline": "Bring AI into your business, marketing and content work.",
       "for": "Professionals, creators and business owners",
       "image": "/images/audience/business.webp",
       "lessons": [
-        { "slug": "ai-for-business", "title": "AI for business" },
-        { "slug": "marketing-social", "title": "Marketing and social media" },
-        { "slug": "content-creation", "title": "Content creation" },
-        { "slug": "ai-images-video", "title": "AI-generated images and videos" },
-        { "slug": "data-analysis", "title": "Data analysis" },
-        { "slug": "business-workflows", "title": "Business workflows" },
-        { "slug": "customer-service", "title": "Customer service" },
-        { "slug": "professional-productivity", "title": "Professional productivity" }
+        {
+          "slug": "ai-for-business",
+          "title": "AI for business",
+          "summary": "Where AI saves time in a business and how to start without big risks."
+        },
+        {
+          "slug": "marketing-social",
+          "title": "Marketing and social media",
+          "summary": "Audience research, campaigns and social posts with AI as your assistant."
+        },
+        {
+          "slug": "content-creation",
+          "title": "Content creation",
+          "summary": "Scripts, hooks, repurposing and a sustainable content workflow."
+        },
+        {
+          "slug": "ai-images-video",
+          "title": "AI-generated images and videos",
+          "summary": "Image, video and voice tools, prompting for visuals and responsible use."
+        },
+        {
+          "slug": "data-analysis",
+          "title": "Data analysis",
+          "summary": "Clean, explore and chart data with AI, and check its calculations."
+        },
+        {
+          "slug": "business-workflows",
+          "title": "Business workflows",
+          "summary": "Map a process, find the AI steps, and keep a human check."
+        },
+        {
+          "slug": "customer-service",
+          "title": "Customer service",
+          "summary": "Faster, kinder replies, FAQs and knowledge bases with AI."
+        },
+        {
+          "slug": "professional-productivity",
+          "title": "Professional productivity",
+          "summary": "Meetings, email, documents and reports at work."
+        }
       ]
     },
     {
-      "id": "level-4", "number": 4, "name": "AI Developer",
+      "id": "level-4",
+      "number": 4,
+      "name": "AI Developer",
       "tagline": "Build websites, apps and automations with AI coding tools.",
       "for": "Software developers and technical builders",
       "image": "/images/audience/developers.webp",
       "lessons": [
-        { "slug": "claude-code", "title": "Claude Code" },
-        { "slug": "openai-codex", "title": "OpenAI Codex" },
-        { "slug": "ai-assisted-programming", "title": "AI-assisted programming" },
-        { "slug": "website-development", "title": "Website development" },
-        { "slug": "application-development", "title": "Application development" },
-        { "slug": "apis", "title": "APIs" },
-        { "slug": "mcp", "title": "MCP (Model Context Protocol)" },
-        { "slug": "n8n-automation", "title": "n8n automation" },
-        { "slug": "spec-driven-development", "title": "Spec-driven development" },
-        { "slug": "github-integration", "title": "GitHub integration" }
+        {
+          "slug": "claude-code",
+          "title": "Claude Code",
+          "summary": "Install Claude Code, give it good instructions and review its changes."
+        },
+        {
+          "slug": "openai-codex",
+          "title": "OpenAI Codex",
+          "summary": "Use OpenAI's Codex agent for coding tasks and reviews."
+        },
+        {
+          "slug": "ai-assisted-programming",
+          "title": "AI-assisted programming",
+          "summary": "Pair-programming habits that keep quality high."
+        },
+        {
+          "slug": "website-development",
+          "title": "Website development",
+          "summary": "Plan, build and ship a website with AI coding tools."
+        },
+        {
+          "slug": "application-development",
+          "title": "Application development",
+          "summary": "From spec to working app with AI help."
+        },
+        {
+          "slug": "apis",
+          "title": "APIs",
+          "summary": "Call AI models from your own code, safely and affordably."
+        },
+        {
+          "slug": "mcp",
+          "title": "MCP (Model Context Protocol)",
+          "summary": "Connect AI apps to tools and data with the Model Context Protocol."
+        },
+        {
+          "slug": "n8n-automation",
+          "title": "n8n automation",
+          "summary": "Build AI-powered automations in n8n step by step."
+        },
+        {
+          "slug": "spec-driven-development",
+          "title": "Spec-driven development",
+          "summary": "Write specs first so AI builds exactly what you meant."
+        },
+        {
+          "slug": "github-integration",
+          "title": "GitHub integration",
+          "summary": "Branches, pull requests and reviews with AI agents."
+        }
       ]
     },
     {
-      "id": "level-5", "number": 5, "name": "AI Architect",
+      "id": "level-5",
+      "number": 5,
+      "name": "AI Architect",
       "tagline": "Design agents, local models and intelligent systems.",
       "for": "Advanced builders and AI enthusiasts",
       "image": "/images/audience/offline-private.webp",
       "lessons": [
-        { "slug": "ai-agents", "title": "AI agents" },
-        { "slug": "multi-agent-systems", "title": "Multi-agent systems" },
-        { "slug": "local-ai-models", "title": "Local AI models" },
-        { "slug": "personal-ai-servers", "title": "Personal AI servers" },
-        { "slug": "ai-orchestration", "title": "AI orchestration" },
-        { "slug": "shared-ai-memory", "title": "Shared AI memory" },
-        { "slug": "knowledge-systems", "title": "Knowledge systems" },
-        { "slug": "advanced-automation", "title": "Advanced automation" },
-        { "slug": "intelligent-systems", "title": "Intelligent system design" }
+        {
+          "slug": "ai-agents",
+          "title": "AI agents",
+          "summary": "What agents are, how they use tools, and when to use one."
+        },
+        {
+          "slug": "multi-agent-systems",
+          "title": "Multi-agent systems",
+          "summary": "Coordinating several agents with clear roles."
+        },
+        {
+          "slug": "local-ai-models",
+          "title": "Local AI models",
+          "summary": "Run open models on your own computer for privacy and offline use."
+        },
+        {
+          "slug": "personal-ai-servers",
+          "title": "Personal AI servers",
+          "summary": "Host your own models and tools at home or on a server."
+        },
+        {
+          "slug": "ai-orchestration",
+          "title": "AI orchestration",
+          "summary": "Routing tasks between models, tools and people."
+        },
+        {
+          "slug": "shared-ai-memory",
+          "title": "Shared AI memory",
+          "summary": "Giving AI systems memory and shared context, carefully."
+        },
+        {
+          "slug": "knowledge-systems",
+          "title": "Knowledge systems",
+          "summary": "Organise documents so AI can search and answer from them reliably."
+        },
+        {
+          "slug": "advanced-automation",
+          "title": "Advanced automation",
+          "summary": "Long-running, multi-step automations with monitoring and safeguards."
+        },
+        {
+          "slug": "intelligent-systems",
+          "title": "Intelligent system design",
+          "summary": "Designing complete AI systems that are useful, safe and maintainable."
+        }
       ]
     }
   ]

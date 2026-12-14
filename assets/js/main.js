@@ -147,7 +147,7 @@
       b.closest("[data-lesson-row]")?.classList.toggle("is-done", on);
     });
     $$("[data-lesson-complete]").forEach((b) => b.setAttribute("aria-pressed", String(!!done[b.dataset.lessonComplete])));
-    $$("[data-level]").forEach((lvl) => {
+    $$("[data-level][data-lessons]").forEach((lvl) => {
       const slugs = lvl.dataset.lessons.split(" ");
       const n = slugs.filter((s) => done[s]).length;
       const bar = $("[data-level-bar]", lvl);
@@ -189,35 +189,67 @@
     });
   });
 
-  /* ---------- prompt filter ---------- */
-  const scope = $("[data-filter-scope]");
-  if (scope) {
+  /* ---------- filters (prompts, tools, resources) ----------
+   * Search box + one or more chip groups ([data-filter-key="category"], "type", "level").
+   * Items match on data-<key> and data-search-text. State is kept in the URL (?category=…&q=…)
+   * so filtered views can be shared and survive the back button. */
+  $$("[data-filter-scope]").forEach((scope) => {
     const input = $("[data-filter-input]", scope);
-    const chips = $$("[data-filter-chip]", scope);
+    const groups = $$("[data-filter-key]", scope);
     const items = $$("[data-filter-item]", scope);
+    const sections = $$("[data-filter-section]", scope);
     const count = $("[data-filter-count]", scope);
     const empty = $("[data-filter-empty]", scope);
-    let cat = "all";
-    const apply = () => {
-      const q = input.value.trim().toLowerCase();
+    const noun = scope.dataset.filterNoun || "item";
+    const state = {};
+    const params = new URLSearchParams(location.search);
+    groups.forEach((g) => {
+      const key = g.dataset.filterKey;
+      const wanted = params.get(key);
+      const chip = wanted && $$("[data-filter-chip]", g).find((c) => c.dataset.filterChip === wanted);
+      state[key] = chip ? wanted : "all";
+    });
+    if (input && params.get("q")) input.value = params.get("q");
+
+    const syncUrl = () => {
+      const p = new URLSearchParams(location.search);
+      groups.forEach((g) => { const k = g.dataset.filterKey; state[k] === "all" ? p.delete(k) : p.set(k, state[k]); });
+      const q = input?.value.trim();
+      q ? p.set("q", q) : p.delete("q");
+      const qs = p.toString();
+      history.replaceState(history.state, "", location.pathname + (qs ? `?${qs}` : "") + location.hash);
+    };
+    const apply = (fromUser) => {
+      const q = (input?.value || "").trim().toLowerCase();
+      const words = q.split(/\s+/).filter(Boolean);
       let n = 0;
       items.forEach((it) => {
-        const show = (cat === "all" || it.dataset.category === cat) && (!q || it.dataset.searchText.includes(q));
+        const show =
+          groups.every((g) => { const k = g.dataset.filterKey; return state[k] === "all" || it.dataset[k] === state[k]; }) &&
+          words.every((w) => it.dataset.searchText.includes(w));
         it.hidden = !show;
         if (show) n++;
       });
-      count.textContent = `${n} prompt${n === 1 ? "" : "s"}`;
-      empty.hidden = n > 0;
+      sections.forEach((sec) => { sec.hidden = !$$("[data-filter-item]", sec).some((it) => !it.hidden); });
+      groups.forEach((g) => $$("[data-filter-chip]", g).forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.filterChip === state[g.dataset.filterKey]))));
+      if (count) count.textContent = `${n} ${noun}${n === 1 ? "" : "s"}`;
+      if (empty) empty.hidden = n > 0;
+      if (fromUser) syncUrl();
     };
-    input.addEventListener("input", apply);
-    chips.forEach((c) =>
-      c.addEventListener("click", () => {
-        cat = c.dataset.filterChip;
-        chips.forEach((x) => x.setAttribute("aria-pressed", String(x === c)));
-        apply();
+    let t;
+    input?.addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => apply(true), 120); });
+    groups.forEach((g) =>
+      g.addEventListener("click", (e) => {
+        const c = e.target.closest("[data-filter-chip]");
+        if (!c) return;
+        state[g.dataset.filterKey] = c.dataset.filterChip;
+        apply(true);
+        /* keep the tapped chip visible in a sideways-scrolling row */
+        c.scrollIntoView({ block: "nearest", inline: "nearest", behavior: reduceMotion.matches ? "auto" : "smooth" });
       })
     );
-  }
+    if (groups.some((g) => state[g.dataset.filterKey] !== "all") || input?.value) apply(false);
+  });
 
   /* ---------- lesson table of contents highlight ---------- */
   const tocLinks = $$(".toc a");
@@ -416,12 +448,30 @@
         ctx.beginPath(); ctx.arc(a.x, ay, a.r, 0, Math.PI * 2); ctx.fill();
       }
     }
-    function loop() { draw(); raf = requestAnimationFrame(loop); }
+    /* Phones and tablets: draw at ~30 fps and pause while the finger is scrolling,
+       so the page itself always gets the frame budget. */
+    const touch = window.matchMedia("(hover: none), (pointer: coarse)").matches;
+    const FRAME = touch ? 1000 / 30 : 0;
+    let last = 0, scrolling = false, st;
+    if (touch) {
+      window.addEventListener("scroll", () => { scrolling = true; clearTimeout(st); st = setTimeout(() => { scrolling = false; }, 160); }, { passive: true });
+    }
+    function loop(t = 0) {
+      raf = requestAnimationFrame(loop);
+      if (scrolling || t - last < FRAME) return;
+      last = t;
+      draw();
+    }
     function start() { cancelAnimationFrame(raf); if (reduceMotion.matches) draw(); else if (visible) loop(); }
     resize();
     start();
-    let rt;
-    window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { resize(); start(); }, 150); });
+    let rt, lastW = window.innerWidth;
+    window.addEventListener("resize", () => {
+      /* Mobile browsers fire resize when the address bar slides in or out (height only). Ignore those. */
+      if (touch && window.innerWidth === lastW) return;
+      lastW = window.innerWidth;
+      clearTimeout(rt); rt = setTimeout(() => { resize(); start(); }, 150);
+    });
     window.addEventListener("pointermove", (e) => { mouse.x = e.clientX; mouse.y = e.clientY; }, { passive: true });
     document.addEventListener("visibilitychange", () => { visible = !document.hidden; visible ? start() : cancelAnimationFrame(raf); });
     reduceMotion.addEventListener("change", start);

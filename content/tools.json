@@ -1,25 +1,680 @@
 {
-  "categories": ["AI assistants", "Research", "Developer tools", "Automation"],
+  "categories": [
+    {
+      "id": "assistants",
+      "label": "AI assistants",
+      "summary": "General-purpose chat assistants for writing, questions, analysis and everyday help."
+    },
+    {
+      "id": "research",
+      "label": "Research & learning",
+      "summary": "Tools that search, cite sources or answer from your own documents."
+    },
+    {
+      "id": "productivity",
+      "label": "Writing & productivity",
+      "summary": "AI inside the tools you already use for writing, notes, meetings and slides."
+    },
+    {
+      "id": "images",
+      "label": "Images & design",
+      "summary": "Generate and edit images, graphics and brand visuals."
+    },
+    {
+      "id": "video",
+      "label": "Video & audio",
+      "summary": "Create, edit and voice video, podcasts and music."
+    },
+    {
+      "id": "developers",
+      "label": "Developer tools",
+      "summary": "AI coding assistants and agents for software developers."
+    },
+    {
+      "id": "builders",
+      "label": "App & website builders",
+      "summary": "Describe an app or site in plain words and get a working first version."
+    },
+    {
+      "id": "automation",
+      "label": "Automation",
+      "summary": "Connect apps and add AI steps to repeatable workflows."
+    },
+    {
+      "id": "local",
+      "label": "Local & open models",
+      "summary": "Run open models on your own computer, or explore them online."
+    }
+  ],
   "tools": [
-    { "id": "chatgpt", "name": "ChatGPT", "maker": "OpenAI", "category": "AI assistants", "url": "https://chatgpt.com/",
-      "summary": "A general-purpose AI assistant for conversation, writing, analysis and image work." },
-    { "id": "claude", "name": "Claude", "maker": "Anthropic", "category": "AI assistants", "url": "https://claude.ai/",
-      "summary": "An AI assistant known for long documents, careful writing, analysis and coding help." },
-    { "id": "gemini", "name": "Gemini", "maker": "Google", "category": "AI assistants", "url": "https://gemini.google.com/",
-      "summary": "Google's AI assistant, connected to many Google products and services." },
-    { "id": "copilot", "name": "Microsoft Copilot", "maker": "Microsoft", "category": "AI assistants", "url": "https://copilot.microsoft.com/",
-      "summary": "Microsoft's AI assistant, available on the web and across Windows and Microsoft 365." },
-    { "id": "perplexity", "name": "Perplexity", "maker": "Perplexity", "category": "Research", "url": "https://www.perplexity.ai/",
-      "summary": "An AI answer engine that searches the web and shows the sources it used." },
-    { "id": "notebooklm", "name": "NotebookLM", "maker": "Google", "category": "Research", "url": "https://notebooklm.google.com/",
-      "summary": "A research notebook that answers questions grounded in the documents you upload." },
-    { "id": "claude-code", "name": "Claude Code", "maker": "Anthropic", "category": "Developer tools", "url": "https://www.anthropic.com/claude-code",
-      "summary": "An agentic coding tool that reads, edits and runs code in your projects." },
-    { "id": "codex", "name": "OpenAI Codex", "maker": "OpenAI", "category": "Developer tools", "url": "https://openai.com/codex/",
-      "summary": "OpenAI's AI coding agent for writing, reviewing and fixing code." },
-    { "id": "github-copilot", "name": "GitHub Copilot", "maker": "GitHub", "category": "Developer tools", "url": "https://github.com/features/copilot",
-      "summary": "An AI pair programmer inside code editors and on GitHub." },
-    { "id": "n8n", "name": "n8n", "maker": "n8n", "category": "Automation", "url": "https://n8n.io/",
-      "summary": "A workflow automation platform for connecting apps, APIs and AI models." }
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "maker": "OpenAI",
+      "category": "assistants",
+      "url": "https://chatgpt.com/",
+      "summary": "A general-purpose AI assistant for conversation, writing, analysis, images, voice and web search.",
+      "bestFor": [
+        "Everyday questions",
+        "Writing",
+        "Images",
+        "Voice chat"
+      ],
+      "pricing": "Free plan available",
+      "tip": "Use Projects or custom instructions so it remembers your context.",
+      "guide": {
+        "href": "/learn/start-with-chatgpt.html",
+        "label": "Start with ChatGPT"
+      }
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "maker": "Anthropic",
+      "category": "assistants",
+      "url": "https://claude.ai/",
+      "summary": "An AI assistant known for long documents, careful writing, analysis and coding help.",
+      "bestFor": [
+        "Long documents",
+        "Writing",
+        "Analysis",
+        "Coding"
+      ],
+      "pricing": "Free plan available",
+      "tip": "Upload a PDF and ask for a summary plus the exact quotes it relied on.",
+      "guide": {
+        "href": "/learn/start-with-claude.html",
+        "label": "Start with Claude"
+      }
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "maker": "Google",
+      "category": "assistants",
+      "url": "https://gemini.google.com/",
+      "summary": "Google's AI assistant, connected to many Google products such as Gmail, Docs and Drive.",
+      "bestFor": [
+        "Google Workspace",
+        "Research",
+        "Images",
+        "Android"
+      ],
+      "pricing": "Free plan available",
+      "tip": "If you use Gmail and Docs, try asking it about your own files (with your permission settings).",
+      "guide": {
+        "href": "/learn/start-with-gemini.html",
+        "label": "Start with Gemini"
+      }
+    },
+    {
+      "id": "copilot",
+      "name": "Microsoft Copilot",
+      "maker": "Microsoft",
+      "category": "assistants",
+      "url": "https://copilot.microsoft.com/",
+      "summary": "Microsoft's AI assistant on the web, in Windows, Edge and across Microsoft 365.",
+      "bestFor": [
+        "Windows users",
+        "Microsoft 365",
+        "Web answers"
+      ],
+      "pricing": "Free plan available"
+    },
+    {
+      "id": "meta-ai",
+      "name": "Meta AI",
+      "maker": "Meta",
+      "category": "assistants",
+      "url": "https://www.meta.ai/",
+      "summary": "Meta's assistant, available on the web and inside apps such as WhatsApp, Instagram and Messenger.",
+      "bestFor": [
+        "Quick answers in chat apps",
+        "Casual use"
+      ],
+      "pricing": "Free plan available"
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "maker": "xAI",
+      "category": "assistants",
+      "url": "https://grok.com/",
+      "summary": "xAI's assistant, available on the web, in apps and inside X.",
+      "bestFor": [
+        "X users",
+        "Current conversations"
+      ],
+      "pricing": "Free plan available"
+    },
+    {
+      "id": "le-chat",
+      "name": "Le Chat",
+      "maker": "Mistral AI",
+      "category": "assistants",
+      "url": "https://chat.mistral.ai/",
+      "summary": "The chat assistant from Mistral AI, a European AI company that also publishes open-weight models.",
+      "bestFor": [
+        "European provider",
+        "Fast answers"
+      ],
+      "pricing": "Free plan available"
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "maker": "DeepSeek",
+      "category": "assistants",
+      "url": "https://chat.deepseek.com/",
+      "summary": "A chat assistant from DeepSeek, a company also known for releasing open-weight models.",
+      "bestFor": [
+        "Maths and reasoning",
+        "Open-model fans"
+      ],
+      "pricing": "Free plan available",
+      "tip": "Review the provider's privacy policy and where data is stored before sharing anything sensitive."
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "maker": "Perplexity",
+      "category": "research",
+      "url": "https://www.perplexity.ai/",
+      "summary": "An AI answer engine that searches the web and shows the sources it used.",
+      "bestFor": [
+        "Quick research",
+        "Cited answers",
+        "Current topics"
+      ],
+      "pricing": "Free plan available",
+      "tip": "Open the cited sources before you rely on an answer.",
+      "guide": {
+        "href": "/resources/fact-check-workflow.html",
+        "label": "Fact-check workflow"
+      }
+    },
+    {
+      "id": "notebooklm",
+      "name": "NotebookLM",
+      "maker": "Google",
+      "category": "research",
+      "url": "https://notebooklm.google.com/",
+      "summary": "A research notebook that answers questions grounded in the documents you upload, with citations to your sources.",
+      "bestFor": [
+        "Studying",
+        "Working with your own documents",
+        "Audio overviews"
+      ],
+      "pricing": "Free plan available",
+      "tip": "Upload course notes or reports and ask it to create a study guide."
+    },
+    {
+      "id": "elicit",
+      "name": "Elicit",
+      "maker": "Elicit",
+      "category": "research",
+      "url": "https://elicit.com/",
+      "summary": "An AI research assistant focused on finding and summarising academic papers.",
+      "bestFor": [
+        "Literature reviews",
+        "Academic research"
+      ],
+      "pricing": "Free tier or trial; paid plans"
+    },
+    {
+      "id": "consensus",
+      "name": "Consensus",
+      "maker": "Consensus",
+      "category": "research",
+      "url": "https://consensus.app/",
+      "summary": "An AI search engine that answers questions using findings from peer-reviewed research.",
+      "bestFor": [
+        "Evidence-based questions",
+        "Students and researchers"
+      ],
+      "pricing": "Free tier or trial; paid plans"
+    },
+    {
+      "id": "grammarly",
+      "name": "Grammarly",
+      "maker": "Grammarly",
+      "category": "productivity",
+      "url": "https://www.grammarly.com/",
+      "summary": "A writing assistant that checks grammar, clarity and tone and offers AI rewriting, across apps and browsers.",
+      "bestFor": [
+        "Everyday writing",
+        "Non-native speakers",
+        "Email"
+      ],
+      "pricing": "Free tier or trial; paid plans"
+    },
+    {
+      "id": "notion-ai",
+      "name": "Notion AI",
+      "maker": "Notion",
+      "category": "productivity",
+      "url": "https://www.notion.com/product/ai",
+      "summary": "AI built into the Notion workspace for drafting, summarising and searching your notes and docs.",
+      "bestFor": [
+        "Notes and wikis",
+        "Team docs"
+      ],
+      "pricing": "Paid plans"
+    },
+    {
+      "id": "otter",
+      "name": "Otter.ai",
+      "maker": "Otter.ai",
+      "category": "productivity",
+      "url": "https://otter.ai/",
+      "summary": "Meeting transcription and AI summaries for calls on Zoom, Google Meet and Microsoft Teams.",
+      "bestFor": [
+        "Meeting notes",
+        "Interviews",
+        "Lectures"
+      ],
+      "pricing": "Free tier or trial; paid plans",
+      "tip": "Always tell participants when a meeting is being recorded or transcribed."
+    },
+    {
+      "id": "gamma",
+      "name": "Gamma",
+      "maker": "Gamma",
+      "category": "productivity",
+      "url": "https://gamma.app/",
+      "summary": "Creates presentations, documents and simple web pages from a prompt or outline.",
+      "bestFor": [
+        "Slide decks",
+        "Quick one-pagers"
+      ],
+      "pricing": "Free tier or trial; paid plans"
+    },
+    {
+      "id": "midjourney",
+      "name": "Midjourney",
+      "maker": "Midjourney",
+      "category": "images",
+      "url": "https://www.midjourney.com/",
+      "summary": "An AI image generator known for highly artistic, stylised images.",
+      "bestFor": [
+        "Concept art",
+        "Stylised visuals"
+      ],
+      "pricing": "Paid plans",
+      "guide": {
+        "href": "/resources/image-prompt-cheat-sheet.html",
+        "label": "Image prompt cheat sheet"
+      }
+    },
+    {
+      "id": "firefly",
+      "name": "Adobe Firefly",
+      "maker": "Adobe",
+      "category": "images",
+      "url": "https://firefly.adobe.com/",
+      "summary": "Adobe's generative AI for images and design, also built into apps like Photoshop and Express.",
+      "bestFor": [
+        "Designers",
+        "Adobe users",
+        "Editing photos"
+      ],
+      "pricing": "Free tier or trial; paid plans"
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "maker": "Canva",
+      "category": "images",
+      "url": "https://www.canva.com/",
+      "summary": "A design platform with AI features for images, text, presentations and social media graphics.",
+      "bestFor": [
+        "Social graphics",
+        "Presentations",
+        "Beginners"
+      ],
+      "pricing": "Free plan available"
+    },
+    {
+      "id": "ideogram",
+      "name": "Ideogram",
+      "maker": "Ideogram",
+      "category": "images",
+      "url": "https://ideogram.ai/",
+      "summary": "An AI image generator known for handling text inside images, such as posters and logos.",
+      "bestFor": [
+        "Posters",
+        "Text in images"
+      ],
+      "pricing": "Free tier or trial; paid plans"
+    },
+    {
+      "id": "runway",
+      "name": "Runway",
+      "maker": "Runway",
+      "category": "video",
+      "url": "https://runwayml.com/",
+      "summary": "AI tools for generating and editing video, used by creators and filmmakers.",
+      "bestFor": [
+        "Generated video clips",
+        "Creative editing"
+      ],
+      "pricing": "Free tier or trial; paid plans"
+    },
+    {
+      "id": "descript",
+      "name": "Descript",
+      "maker": "Descript",
+      "category": "video",
+      "url": "https://www.descript.com/",
+      "summary": "Edit video and podcasts by editing the transcript, with AI tools for cleanup and captions.",
+      "bestFor": [
+        "Podcasts",
+        "Talking-head videos",
+        "Captions"
+      ],
+      "pricing": "Free tier or trial; paid plans"
+    },
+    {
+      "id": "capcut",
+      "name": "CapCut",
+      "maker": "ByteDance",
+      "category": "video",
+      "url": "https://www.capcut.com/",
+      "summary": "A video editor for phone, desktop and web with AI features such as auto-captions.",
+      "bestFor": [
+        "Short-form video",
+        "Captions",
+        "Mobile editing"
+      ],
+      "pricing": "Free plan available"
+    },
+    {
+      "id": "synthesia",
+      "name": "Synthesia",
+      "maker": "Synthesia",
+      "category": "video",
+      "url": "https://www.synthesia.io/",
+      "summary": "Creates presenter-style videos with AI avatars and voices from a script.",
+      "bestFor": [
+        "Training videos",
+        "Multilingual explainers"
+      ],
+      "pricing": "Free tier or trial; paid plans"
+    },
+    {
+      "id": "heygen",
+      "name": "HeyGen",
+      "maker": "HeyGen",
+      "category": "video",
+      "url": "https://www.heygen.com/",
+      "summary": "AI avatar videos and video translation with lip-sync.",
+      "bestFor": [
+        "Avatar videos",
+        "Translating videos"
+      ],
+      "pricing": "Free tier or trial; paid plans",
+      "tip": "Only create avatars or voice clones of people who have given consent."
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "maker": "ElevenLabs",
+      "category": "video",
+      "url": "https://elevenlabs.io/",
+      "summary": "AI voice generation, voiceovers, dubbing and sound effects.",
+      "bestFor": [
+        "Voiceovers",
+        "Audiobooks",
+        "Dubbing"
+      ],
+      "pricing": "Free tier or trial; paid plans",
+      "tip": "Only clone voices you have permission to use."
+    },
+    {
+      "id": "suno",
+      "name": "Suno",
+      "maker": "Suno",
+      "category": "video",
+      "url": "https://suno.com/",
+      "summary": "Generates songs with vocals and instruments from a text description.",
+      "bestFor": [
+        "Music ideas",
+        "Jingles",
+        "Fun"
+      ],
+      "pricing": "Free tier or trial; paid plans",
+      "tip": "Check the terms for commercial use before publishing music."
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "maker": "Anthropic",
+      "category": "developers",
+      "url": "https://www.anthropic.com/claude-code",
+      "summary": "An agentic coding tool that reads, edits and runs code in your projects from the terminal, IDE, desktop or web.",
+      "bestFor": [
+        "Multi-file changes",
+        "Refactoring",
+        "Agentic coding"
+      ],
+      "pricing": "Paid plans",
+      "tip": "Start in a git branch and review every diff.",
+      "guide": {
+        "href": "/resources/coding-with-ai-checklist.html",
+        "label": "AI code review checklist"
+      }
+    },
+    {
+      "id": "codex",
+      "name": "OpenAI Codex",
+      "maker": "OpenAI",
+      "category": "developers",
+      "url": "https://openai.com/codex/",
+      "summary": "OpenAI's AI coding agent for writing, reviewing and fixing code, in the app, editor or command line.",
+      "bestFor": [
+        "Coding tasks",
+        "Code review",
+        "ChatGPT users"
+      ],
+      "pricing": "Paid plans",
+      "guide": {
+        "href": "/resources/coding-with-ai-checklist.html",
+        "label": "AI code review checklist"
+      }
+    },
+    {
+      "id": "github-copilot",
+      "name": "GitHub Copilot",
+      "maker": "GitHub",
+      "category": "developers",
+      "url": "https://github.com/features/copilot",
+      "summary": "An AI pair programmer inside code editors and on GitHub, with chat and agent features.",
+      "bestFor": [
+        "Autocomplete",
+        "In-editor chat",
+        "GitHub workflows"
+      ],
+      "pricing": "Free plan available"
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "maker": "Anysphere",
+      "category": "developers",
+      "url": "https://cursor.com/",
+      "summary": "An AI-first code editor with chat, autocomplete and agent features.",
+      "bestFor": [
+        "AI-native editing",
+        "Codebase chat"
+      ],
+      "pricing": "Free plan available"
+    },
+    {
+      "id": "ai-studio",
+      "name": "Google AI Studio",
+      "maker": "Google",
+      "category": "developers",
+      "url": "https://aistudio.google.com/",
+      "summary": "A web workspace for trying Gemini models, testing prompts and getting an API key.",
+      "bestFor": [
+        "Prototyping prompts",
+        "Gemini API"
+      ],
+      "pricing": "Free plan available"
+    },
+    {
+      "id": "lovable",
+      "name": "Lovable",
+      "maker": "Lovable",
+      "category": "builders",
+      "url": "https://lovable.dev/",
+      "summary": "Builds full web apps from a chat description, with editing and deployment.",
+      "bestFor": [
+        "MVPs",
+        "Non-developers",
+        "Prototypes"
+      ],
+      "pricing": "Free tier or trial; paid plans"
+    },
+    {
+      "id": "bolt",
+      "name": "Bolt",
+      "maker": "StackBlitz",
+      "category": "builders",
+      "url": "https://bolt.new/",
+      "summary": "An in-browser AI app builder that writes, runs and deploys web apps from prompts.",
+      "bestFor": [
+        "Quick prototypes",
+        "Web apps"
+      ],
+      "pricing": "Free tier or trial; paid plans"
+    },
+    {
+      "id": "v0",
+      "name": "v0",
+      "maker": "Vercel",
+      "category": "builders",
+      "url": "https://v0.app/",
+      "summary": "Vercel's AI builder for websites, apps and user interfaces from prompts.",
+      "bestFor": [
+        "UI design",
+        "Landing pages",
+        "React apps"
+      ],
+      "pricing": "Free tier or trial; paid plans"
+    },
+    {
+      "id": "replit",
+      "name": "Replit",
+      "maker": "Replit",
+      "category": "builders",
+      "url": "https://replit.com/",
+      "summary": "An online coding platform with an AI agent that builds and deploys apps.",
+      "bestFor": [
+        "Learning to code",
+        "Hosted apps"
+      ],
+      "pricing": "Free tier or trial; paid plans"
+    },
+    {
+      "id": "n8n",
+      "name": "n8n",
+      "maker": "n8n",
+      "category": "automation",
+      "url": "https://n8n.io/",
+      "summary": "A workflow automation platform for connecting apps, APIs and AI models, available as a cloud service or self-hosted.",
+      "bestFor": [
+        "Technical automations",
+        "AI agents",
+        "Self-hosting"
+      ],
+      "pricing": "Free to self-host; paid cloud",
+      "tip": "Plan your workflow on paper first.",
+      "guide": {
+        "href": "/resources/automation-idea-canvas.html",
+        "label": "Automation idea canvas"
+      }
+    },
+    {
+      "id": "zapier",
+      "name": "Zapier",
+      "maker": "Zapier",
+      "category": "automation",
+      "url": "https://zapier.com/",
+      "summary": "No-code automation that connects thousands of apps, with AI steps and agents.",
+      "bestFor": [
+        "No-code automations",
+        "Connecting SaaS apps"
+      ],
+      "pricing": "Free tier or trial; paid plans"
+    },
+    {
+      "id": "make",
+      "name": "Make",
+      "maker": "Make",
+      "category": "automation",
+      "url": "https://www.make.com/",
+      "summary": "A visual automation platform for building multi-step workflows between apps.",
+      "bestFor": [
+        "Visual workflows",
+        "Complex scenarios"
+      ],
+      "pricing": "Free tier or trial; paid plans"
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "maker": "Ollama",
+      "category": "local",
+      "url": "https://ollama.com/",
+      "summary": "Download and run open models on your own computer from the command line or a simple app.",
+      "bestFor": [
+        "Private local AI",
+        "Developers",
+        "Offline use"
+      ],
+      "pricing": "Free to download",
+      "tip": "Smaller models run on ordinary laptops; larger ones need more memory."
+    },
+    {
+      "id": "lm-studio",
+      "name": "LM Studio",
+      "maker": "LM Studio",
+      "category": "local",
+      "url": "https://lmstudio.ai/",
+      "summary": "A desktop app to discover, download and chat with open models locally.",
+      "bestFor": [
+        "Beginners to local AI",
+        "Offline chat"
+      ],
+      "pricing": "Free to download"
+    },
+    {
+      "id": "jan",
+      "name": "Jan",
+      "maker": "Jan",
+      "category": "local",
+      "url": "https://jan.ai/",
+      "summary": "An open-source desktop app for chatting with AI models that run on your own computer.",
+      "bestFor": [
+        "Open source",
+        "Offline chat"
+      ],
+      "pricing": "Free and open source"
+    },
+    {
+      "id": "hugging-face",
+      "name": "Hugging Face",
+      "maker": "Hugging Face",
+      "category": "local",
+      "url": "https://huggingface.co/",
+      "summary": "The largest hub for open models, datasets and demo apps, plus free courses.",
+      "bestFor": [
+        "Finding open models",
+        "Trying demos",
+        "Learning"
+      ],
+      "pricing": "Free plan available"
+    }
   ]
 }

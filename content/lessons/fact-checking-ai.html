@@ -1,0 +1,57 @@
+<!--
+  meta: {"description": "How to fact-check AI responses: identify checkable claims, verify statistics, quotes and citations, use primary sources, spot red flags, and use AI itself to help you verify."}
+-->
+<p class="lesson__lede">AI is now part of how people research, write and decide. The people who stand out are the ones whose AI-assisted work is reliable. Fact-checking is the skill that makes that possible, and it is quicker than you think.</p>
+
+<h2 id="what-to-check">Decide what needs checking</h2>
+<p>You do not need to verify every sentence. Focus on claims that are <strong>specific</strong> (numbers, names, dates, quotes), <strong>important</strong> (you will act on them or publish them) or <strong>surprising</strong>.</p>
+<pre class="prompt">List every specific factual claim in the text below (numbers, names, dates, quotes, citations). Mark each as high, medium or low importance for someone who will publish this. Do not say whether they are true.
+
+TEXT:
+"""
+[PASTE]
+"""</pre>
+
+<h2 id="by-claim-type">How to check each kind of claim</h2>
+<table>
+  <thead><tr><th>Claim</th><th>Best check</th></tr></thead>
+  <tbody>
+    <tr><td>Statistic</td><td>Find the original report or dataset. Confirm the year, the population measured and the unit.</td></tr>
+    <tr><td>Quote</td><td>Search the exact words in quotation marks; find the original speech, interview or document.</td></tr>
+    <tr><td>Citation or study</td><td>Search the title. Confirm it exists, the authors and year match, and the finding is described fairly.</td></tr>
+    <tr><td>Product, price or policy</td><td>Check the official website or help page; these change often.</td></tr>
+    <tr><td>News event</td><td>Look for several reputable outlets reporting it, and check dates.</td></tr>
+    <tr><td>Image or video</td><td>Use a reverse image search and look for the original source and context.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="primary-sources">Prefer primary sources</h2>
+<p>A primary source is the original: the government statistics office, the company's own announcement, the published study. Secondary sources (articles about the study) are useful for context, but errors creep in with each retelling, and AI summaries are one more retelling.</p>
+
+<h2 id="red-flags">Red flags</h2>
+<ul>
+  <li>Oddly precise numbers with no source.</li>
+  <li>Links that are broken or lead somewhere unrelated.</li>
+  <li>References you cannot find at all.</li>
+  <li>The answer changes when you ask again in a new chat.</li>
+  <li>Claims about the last few weeks from a tool without search.</li>
+</ul>
+
+<h2 id="use-ai-to-check">Use AI to help you check (carefully)</h2>
+<p>A search-enabled assistant can find sources faster than you, but you still open and read them. A second assistant can also act as a sceptical reviewer:</p>
+<pre class="prompt">Act as a sceptical fact-checker. For each claim below, tell me whether you can find a reliable source, give the link, and quote the sentence that supports or contradicts it. If you cannot find support, say so clearly.
+
+CLAIMS:
+[PASTE]</pre>
+
+<h2 id="practice">Practice</h2>
+<p>Ask an assistant for "five surprising statistics about [TOPIC]". Try to verify each one with a primary source. Count how many hold up exactly as stated.</p>
+
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul class="lesson__takeaways">
+  <li>Check what is specific, important or surprising.</li>
+  <li>Go to primary sources whenever possible.</li>
+  <li>Never publish a citation or quote you have not found yourself.</li>
+  <li>AI can speed up checking, but you open the sources.</li>
+</ul>
+<p>For a repeatable process, see the <a href="/resources/fact-check-workflow.html">Research and fact-check workflow</a>.</p>

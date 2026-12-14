@@ -1,0 +1,32 @@
+<!--
+  meta: {"description": "A review checklist for AI-written code from Claude Code, Codex, GitHub Copilot or Cursor: correctness, tests, security, secrets, dependencies, performance and readability."}
+-->
+<p class="lesson__lede">AI coding tools can write a lot of code quickly. You are still the one who ships it. Run through this checklist before you accept a change.</p>
+
+<h2 id="before-you-ask">Before you ask</h2>
+<ul class="check-list">
+  <li>Describe the goal, constraints and acceptance criteria, not just "fix it".</li>
+  <li>Point the tool at the relevant files and existing patterns in your codebase.</li>
+  <li>Work on a branch, with a clean git state, so you can review the diff and roll back.</li>
+  <li>Keep secrets out of the context: use environment variables, never paste API keys into prompts.</li>
+</ul>
+
+<h2 id="review-the-change">Review the change</h2>
+<ul class="check-list">
+  <li><strong>Read the whole diff.</strong> Do you understand every line? If not, ask the tool to explain it.</li>
+  <li><strong>Correctness:</strong> does it handle empty input, errors, edge cases and time zones?</li>
+  <li><strong>Tests:</strong> are there tests, do they test real behaviour, and do they pass? Watch for tests changed just to pass.</li>
+  <li><strong>Security:</strong> input validation, SQL and command injection, authentication and authorisation checks, safe file paths.</li>
+  <li><strong>Secrets:</strong> no keys, tokens or passwords committed. Check config and example files.</li>
+  <li><strong>Dependencies:</strong> any new package actually exists, is maintained, and is needed. Beware of invented or look-alike package names.</li>
+  <li><strong>Scope:</strong> did it change unrelated files or delete code it should not have?</li>
+  <li><strong>Performance:</strong> no unnecessary loops over large data, N+1 queries or blocking calls.</li>
+  <li><strong>Readability:</strong> names, comments and structure match the rest of the project.</li>
+  <li><strong>Licences:</strong> large copied snippets may carry licence obligations.</li>
+</ul>
+
+<h2 id="review-prompt">Ask for a self-review</h2>
+<pre class="prompt">Review the change you just made as a strict senior engineer. List: bugs or edge cases, security issues, missing tests, anything that changed behaviour outside the task, and anything you are unsure about. Do not fix anything yet.</pre>
+
+<h2 id="agents">Extra care with agents</h2>
+<p>Agentic tools such as Claude Code and Codex can run commands and edit many files. Review permission prompts, avoid running them with broader access than needed, and be careful with content from the web or issues, which can contain prompt injection.</p>

@@ -1,0 +1,68 @@
+<!--
+  meta: {"description": "Prompt engineering for everyday users: a reliable five-part prompt structure, examples, delimiters, step-by-step tasks, output formats, and how to iterate and save reusable prompts."}
+-->
+<p class="lesson__lede">Prompt engineering simply means writing instructions that reliably get good results. In Level 1 you learned the conversation habits. Here you will learn a structure and a few techniques that work across ChatGPT, Claude, Gemini and others.</p>
+
+<h2 id="structure">A reliable structure</h2>
+<table>
+  <thead><tr><th>Part</th><th>Purpose</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Role</strong></td><td>Sets expertise and perspective ("You are an experienced editor").</td></tr>
+    <tr><td><strong>Task</strong></td><td>One clear instruction, starting with a verb.</td></tr>
+    <tr><td><strong>Context</strong></td><td>Audience, goal, background, what you already have.</td></tr>
+    <tr><td><strong>Format</strong></td><td>Shape of the output: table, bullets, email, JSON, word count.</td></tr>
+    <tr><td><strong>Constraints</strong></td><td>Tone, things to avoid, sources to use or not use.</td></tr>
+  </tbody>
+</table>
+<pre class="prompt">You are [ROLE].
+Task: [VERB + WHAT].
+Context: [AUDIENCE, GOAL, BACKGROUND].
+Format: [STRUCTURE AND LENGTH].
+Constraints: [TONE, AVOID, SOURCES].
+Ask me up to three questions if anything important is missing.</pre>
+
+<h2 id="examples">Show, don't just tell</h2>
+<p>One or two examples of what you want (sometimes called "few-shot" prompting) are often more effective than paragraphs of description.</p>
+<pre class="prompt">Write product taglines in the same style as these examples:
+- "Coffee that wakes up before you do."
+- "Shoes that remember every step."
+Now write 5 taglines for: [PRODUCT].</pre>
+
+<h2 id="delimiters">Separate instructions from content</h2>
+<p>When you paste text, mark clearly where it starts and ends. This helps the model tell your instructions apart from the material, and reduces the chance that instructions hidden in the content are followed.</p>
+<pre class="prompt">Summarise the article between the triple quotes in 3 bullet points for a busy manager.
+"""
+[PASTE ARTICLE]
+"""</pre>
+
+<h2 id="step-by-step">Ask for steps on complex tasks</h2>
+<p>For reasoning, planning or analysis, ask the model to work through the problem before giving its final answer, or split the task into a chain of prompts where each output feeds the next.</p>
+<ol>
+  <li>"List the key factors for [DECISION]."</li>
+  <li>"Score each option against those factors in a table."</li>
+  <li>"Based on the table, recommend one option and explain the trade-offs."</li>
+</ol>
+
+<h2 id="format">Control the output format</h2>
+<ul>
+  <li>"Answer in a table with columns X, Y, Z."</li>
+  <li>"Start with a one-sentence answer, then details."</li>
+  <li>"Return only valid JSON with the keys: name, date, amount."</li>
+  <li>"Use headings and keep each section under 80 words."</li>
+</ul>
+
+<h2 id="iterate">Iterate and save</h2>
+<p>When a prompt works well, save it with the brackets for the parts that change. Over time you build a personal prompt library, the single biggest productivity boost most people get from AI. Start with the <a href="/prompts.html">Ethos AI Prompt Library</a>.</p>
+
+<h2 id="practice">Practice</h2>
+<pre class="prompt">Here is a prompt I use: [PASTE]. Improve it using role, task, context, format and constraints. Explain each change, then give me the final version with [BRACKETS] for the parts I should fill in each time.</pre>
+
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul class="lesson__takeaways">
+  <li>Role, task, context, format and constraints cover most needs.</li>
+  <li>Examples beat long descriptions.</li>
+  <li>Use delimiters to separate instructions from pasted content.</li>
+  <li>Break complex work into steps or a chain of prompts.</li>
+  <li>Save prompts that work and reuse them.</li>
+</ul>
+<p>Keep the one-page version handy: <a href="/resources/prompt-formula.html">The prompt formula cheat sheet</a>.</p>

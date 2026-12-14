@@ -260,10 +260,30 @@ export function logo3d(site, { layers = 14, size = "" } = {}) {
 </div>`;
 }
 
+/* ---------- filter bar (search + chip groups), used by tools, prompts and resources ---------- */
+function filterBar({ id, placeholder, groups }) {
+  return `<div class="filters glass" role="search">
+    <label class="sr-only" for="${id}">${esc(placeholder)}</label>
+    <div class="filters__search">${icon.search}<input id="${id}" type="search" placeholder="${esc(placeholder)}" autocomplete="off" data-filter-input /></div>
+    ${groups
+      .map(
+        (g) => `<div class="filters__chips" role="group" aria-label="${esc(g.label)}" data-filter-key="${g.key}">
+      <button class="chip chip--btn" type="button" aria-pressed="true" data-filter-chip="all">${esc(g.allLabel || "All")}${g.total != null ? ` <span class="chip__n">${g.total}</span>` : ""}</button>
+      ${g.options
+        .map((o) => `<button class="chip chip--btn" type="button" aria-pressed="false" data-filter-chip="${esc(o.value)}">${esc(o.label)}${o.n != null ? ` <span class="chip__n">${o.n}</span>` : ""}</button>`)
+        .join("")}
+    </div>`
+      )
+      .join("\n    ")}
+  </div>`;
+}
+const filterStatus = (n, noun) => `<p class="filters__count" aria-live="polite" data-filter-count>${n} ${noun}${n === 1 ? "" : "s"}</p>`;
+const countBy = (arr, key) => arr.reduce((m, x) => ((m[x[key]] = (m[x[key]] || 0) + 1), m), {});
+
 function promptCard(p, { headingLevel = 3 } = {}) {
   const h = `h${headingLevel}`;
-  return `<article class="prompt-card glass" id="${p.id}" data-category="${esc(p.category)}" data-filter-item data-search-text="${esc(
-    `${p.title} ${p.category} ${p.prompt}`.toLowerCase()
+  return `<article class="prompt-card glass" id="${p.id}" data-category="${esc(p.category)}" data-level="${esc(p.level)}" data-filter-item data-search-text="${esc(
+    `${p.title} ${p.category} ${p.level} ${p.prompt} ${p.tip || ""}`.toLowerCase()
   )}">
   <header class="prompt-card__head"><span class="chip">${esc(p.category)}</span><span class="prompt-card__level">${esc(p.level)}</span></header>
   <${h} class="prompt-card__title">${esc(p.title)}</${h}>
@@ -359,6 +379,16 @@ export function homePage(ctx) {
   </div>
 </section>
 
+<section class="band band--tight container" aria-labelledby="inside-heading" data-reveal>
+  <h2 class="sr-only" id="inside-heading">What's inside Ethos AI</h2>
+  <ul class="inside">
+    <li><a class="inside__item glass" href="/learn.html"><strong>${ctx.lessons.length}</strong><span>lessons in ${academy.levels.length} levels</span><em>${ctx.lessons.filter((l) => l.published).length} free to read now</em></a></li>
+    <li><a class="inside__item glass" href="/prompts.html"><strong>${prompts.prompts.length}</strong><span>copy-ready prompts</span><em>${prompts.categories.length} categories</em></a></li>
+    <li><a class="inside__item glass" href="/ai-tools.html"><strong>${ctx.tools.tools.length}</strong><span>AI tools explained</span><em>${ctx.tools.categories.length} categories</em></a></li>
+    <li><a class="inside__item glass" href="/resources.html"><strong>${ctx.resources.items.length}</strong><span>free resources</span><em>guides, templates, courses</em></a></li>
+  </ul>
+</section>
+
 <section class="band container" aria-labelledby="try-heading" data-reveal>
   <div class="band__head">
     <div>
@@ -426,13 +456,13 @@ export function learnPage(ctx) {
           x.published
             ? `<li class="lesson-row is-live" id="${x.slug}" data-lesson-row="${x.slug}">
           <span class="lesson-row__n">${i + 1}</span>
-          <a class="lesson-row__title" href="${x.href}">${esc(x.title)}</a>
+          <span class="lesson-row__text"><a class="lesson-row__title" href="${x.href}">${esc(x.title)}</a>${x.summary ? `<span class="lesson-row__sum">${esc(x.summary)}</span>` : ""}</span>
           <span class="lesson-row__meta">${icon.clock} ${x.minutes} min</span>
           <button class="tick" type="button" data-lesson-toggle="${x.slug}" aria-pressed="false" aria-label="Mark “${esc(x.title)}” as complete">${icon.check}</button>
         </li>`
             : `<li class="lesson-row" id="${x.slug}">
           <span class="lesson-row__n">${i + 1}</span>
-          <span class="lesson-row__title">${esc(x.title)}</span>
+          <span class="lesson-row__text"><span class="lesson-row__title">${esc(x.title)}</span>${x.summary ? `<span class="lesson-row__sum">${esc(x.summary)}</span>` : ""}</span>
           <span class="badge">Coming soon</span>
         </li>`
         )
@@ -445,7 +475,7 @@ export function learnPage(ctx) {
   const body = `${pageHero({
     eyebrow: "The Ethos AI Academy",
     title: `Learn AI step by step, <span class="grad-text">at your own pace.</span>`,
-    lede: `Five learning paths take you from your very first question to designing your own AI systems. Start at Level 1, or jump to the level that fits you. Your progress is saved in this browser.`,
+    lede: `Five learning paths take you from your very first question to designing your own AI systems. Every lesson is free, written in plain English, and ends with a practice prompt. Start at Level 1, or jump to the level that fits you. Your progress is saved in this browser.`,
     actions: `<a class="btn btn--primary" href="/learn/what-is-ai.html">Start the first lesson ${icon.arrow}</a><a class="btn btn--glass" href="#level-4">I'm a developer</a>`,
   })}
 <div class="container"><div class="learn-summary glass" data-reveal>
@@ -553,20 +583,27 @@ ${lesson.html}
 /* ====================================================================== */
 export function toolsPage(ctx) {
   const { tools } = ctx;
+  const n = countBy(tools.tools, "category");
   const groups = tools.categories
     .map((cat) => {
-      const list = tools.tools.filter((t) => t.category === cat);
-      return `<section class="tool-group" aria-labelledby="cat-${slug(cat)}" data-reveal>
-  <h2 class="section-title" id="cat-${slug(cat)}">${esc(cat)}</h2>
+      const list = tools.tools.filter((t) => t.category === cat.id);
+      return `<section class="tool-group" id="cat-${cat.id}" aria-labelledby="cat-${cat.id}-t" data-filter-section>
+  <div class="tool-group__head"><h2 class="section-title" id="cat-${cat.id}-t">${esc(cat.label)}</h2><p>${esc(cat.summary)}</p></div>
   <ul class="tool-grid">
     ${list
       .map(
-        (t) => `<li class="tool-card glass tilt" id="${t.id}" data-tilt>
-      <span class="tool-card__mono" aria-hidden="true">${esc(t.name.replace(/^(Microsoft|OpenAI|GitHub) /, "").slice(0, 2))}</span>
+        (t) => `<li class="tool-card glass tilt" id="${t.id}" data-tilt data-filter-item data-category="${cat.id}" data-search-text="${esc(
+          `${t.name} ${t.maker} ${cat.label} ${t.summary} ${(t.bestFor || []).join(" ")}`.toLowerCase()
+        )}">
+      <div class="tool-card__top"><span class="tool-card__mono" aria-hidden="true">${esc(t.name.replace(/^(Microsoft|OpenAI|GitHub|Google|Adobe|Meta) /, "").slice(0, 2))}</span><span class="tool-card__price">${esc(t.pricing)}</span></div>
       <h3 class="tool-card__name">${esc(t.name)}</h3>
       <p class="tool-card__maker">by ${esc(t.maker)}</p>
       <p class="tool-card__summary">${esc(t.summary)}</p>
-      <div class="tool-card__foot"><span class="badge">Guide coming soon</span><a class="link-arrow" href="${t.url}" target="_blank" rel="noopener">Official site ${icon.external}<span class="sr-only"> for ${esc(t.name)} (opens in a new tab)</span></a></div>
+      ${t.bestFor?.length ? `<p class="tool-card__best"><span>Best for</span>${t.bestFor.map((b) => `<span class="tag">${esc(b)}</span>`).join("")}</p>` : ""}
+      ${t.tip ? `<p class="tool-card__tip">${icon.spark}<span>${esc(t.tip)}</span></p>` : ""}
+      <div class="tool-card__foot">${
+        t.guide ? `<a class="link-arrow link-arrow--sm" href="${t.guide.href}">${esc(t.guide.label)} ${icon.arrow}</a>` : `<span></span>`
+      }<a class="link-arrow link-arrow--sm" href="${t.url}" target="_blank" rel="noopener">Official site ${icon.external}<span class="sr-only"> for ${esc(t.name)} (opens in a new tab)</span></a></div>
     </li>`
       )
       .join("\n    ")}
@@ -577,19 +614,35 @@ export function toolsPage(ctx) {
   const body = `${pageHero({
     eyebrow: "AI Tools",
     title: `The AI tools <span class="grad-text">worth knowing.</span>`,
-    lede: "A curated directory of the major AI platforms, what each one is for, and where to find it. In-depth Ethos AI guides for each tool are on the way.",
+    lede: `${tools.tools.length} AI tools in ${tools.categories.length} categories: what each one is for, who it suits best, and a tip to get started. Search, or filter by what you want to do.`,
   })}
-<div class="container">
-${groups}
-<p class="fineprint">Ethos AI is independent and is not affiliated with or endorsed by the companies listed. Product names and trademarks belong to their owners. Features and plans change often, so check each official site for current details.</p>
+<div class="container" data-filter-scope data-filter-noun="tool">
+  ${filterBar({
+    id: "tool-filter",
+    placeholder: "Search tools, e.g. video, notes, coding…",
+    groups: [{ key: "category", label: "Category", total: tools.tools.length, options: tools.categories.map((c) => ({ value: c.id, label: c.label, n: n[c.id] || 0 })) }],
+  })}
+  ${filterStatus(tools.tools.length, "tool")}
+  ${groups}
+  <p class="empty" data-filter-empty hidden>No tools match that search. Try a broader word like “video” or “writing”.</p>
+  <p class="fineprint">Ethos AI is independent and is not affiliated with or endorsed by the companies listed. Product names and trademarks belong to their owners. Pricing notes are general; features, plans and prices change often, so check each official site for current details.</p>
 </div>`;
   return layout(ctx, {
     path: "/ai-tools.html",
-    title: "AI Tools Directory: ChatGPT, Claude, Gemini and more",
-    description: "A curated directory of major AI tools, including AI assistants, research tools, AI coding tools and automation platforms, with what each one is best for.",
+    title: "AI Tools Directory: 40+ AI Tools Explained",
+    description: "A curated directory of 40+ AI tools: assistants, research, writing, images, video, coding, app builders, automation and local AI, with what each one is best for.",
     body,
     bodyClass: "page-tools",
     crumbs: crumbsFor({ name: "AI Tools", href: "/ai-tools.html" }),
+    jsonld: [
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        name: "Ethos AI tools directory",
+        numberOfItems: tools.tools.length,
+        itemListElement: tools.tools.map((t, i) => ({ "@type": "ListItem", position: i + 1, name: t.name, url: `${ctx.site.origin}/ai-tools.html#${t.id}` })),
+      },
+    ],
   });
 }
 
@@ -598,30 +651,35 @@ ${groups}
 /* ====================================================================== */
 export function promptsPage(ctx) {
   const { prompts } = ctx;
+  const n = countBy(prompts.prompts, "category");
+  const levels = [...new Set(prompts.prompts.map((p) => p.level))];
+  const nl = countBy(prompts.prompts, "level");
   const body = `${pageHero({
     eyebrow: "Prompt Library",
     title: `Ready-to-use prompts. <span class="grad-text">Copy, paste, go.</span>`,
-    lede: "Practical prompts for learning, writing, research, productivity and business. Replace the words in [BRACKETS] with your own details. The library grows with every new lesson.",
+    lede: `${prompts.prompts.length} free prompts for learning, writing, research, productivity, content, marketing, business, careers, coding, images, teaching and everyday life. Replace the words in [BRACKETS] with your own details.`,
+    actions: `<a class="btn btn--glass" href="/resources/prompt-formula.html">Learn the prompt formula ${icon.arrow}</a>`,
   })}
-<div class="container" data-filter-scope>
-  <div class="filters glass" role="search">
-    <label class="sr-only" for="prompt-filter">Filter prompts</label>
-    <div class="filters__search">${icon.search}<input id="prompt-filter" type="search" placeholder="Filter prompts…" data-filter-input /></div>
-    <div class="filters__chips" role="group" aria-label="Category">
-      <button class="chip chip--btn" type="button" aria-pressed="true" data-filter-chip="all">All</button>
-      ${prompts.categories.map((c) => `<button class="chip chip--btn" type="button" aria-pressed="false" data-filter-chip="${esc(c)}">${esc(c)}</button>`).join("")}
-    </div>
-  </div>
-  <p class="filters__count" aria-live="polite" data-filter-count>${prompts.prompts.length} prompts</p>
+<div class="container" data-filter-scope data-filter-noun="prompt">
+  ${filterBar({
+    id: "prompt-filter",
+    placeholder: "Search prompts, e.g. email, resume, quiz…",
+    groups: [
+      { key: "category", label: "Category", total: prompts.prompts.length, options: prompts.categories.map((c) => ({ value: c, label: c, n: n[c] || 0 })) },
+      { key: "level", label: "Level", allLabel: "Any level", options: levels.map((l) => ({ value: l, label: l, n: nl[l] })) },
+    ],
+  })}
+  ${filterStatus(prompts.prompts.length, "prompt")}
   <div class="prompt-grid">
     ${prompts.prompts.map((p) => promptCard(p, { headingLevel: 2 })).join("\n    ")}
   </div>
   <p class="empty" data-filter-empty hidden>No prompts match that search yet.</p>
+  <p class="fineprint">Prompts work in ChatGPT, Claude, Gemini, Copilot and most other assistants. Never paste passwords or private personal information, and check important facts in every answer.</p>
 </div>`;
   return layout(ctx, {
     path: "/prompts.html",
-    title: "Free AI Prompt Library: Copy-Ready Prompts",
-    description: "Free, copy-ready AI prompts for ChatGPT, Claude and Gemini: learning, writing, research, productivity, content creation and business.",
+    title: "Free AI Prompt Library: 60+ Copy-Ready Prompts",
+    description: "60+ free, copy-ready AI prompts for ChatGPT, Claude and Gemini: learning, writing, research, productivity, content, marketing, business, careers, coding, images and teaching.",
     body,
     bodyClass: "page-prompts",
     crumbs: crumbsFor({ name: "Prompt Library", href: "/prompts.html" }),
@@ -631,40 +689,151 @@ export function promptsPage(ctx) {
 /* ====================================================================== */
 /* RESOURCES                                                              */
 /* ====================================================================== */
+const typeIcon = (type) =>
+  ({ "Free course": icon.book, "Official docs": icon.folder, "Video series": icon.youtube, Template: icon.grid, Checklist: icon.check, Workflow: icon.spark, "Cheat sheet": icon.chat })[type] || icon.book;
+
+function resourceCard(r, cats, { headingLevel = 3 } = {}) {
+  const h = `h${headingLevel}`;
+  const ext = !r.internal;
+  const cat = cats.find((c) => c.id === r.category);
+  return `<article class="res-card glass" id="${r.id}" data-filter-item data-category="${r.category}" data-type="${esc(r.type)}" data-search-text="${esc(
+    `${r.title} ${r.summary} ${r.type} ${cat?.label || ""} ${r.source || "Ethos AI"} ${(r.tags || []).join(" ")}`.toLowerCase()
+  )}">
+  <header class="res-card__head">
+    <span class="res-card__type">${typeIcon(r.type)}${esc(r.type)}</span>
+    <span class="res-card__badges">${r.isNew ? `<span class="pill pill--new">New</span>` : ""}<span class="pill">Free</span></span>
+  </header>
+  <${h} class="res-card__title"><a href="${r.href}"${ext ? ' target="_blank" rel="noopener"' : ""}>${esc(r.title)}${ext ? `<span class="sr-only"> (opens in a new tab)</span>` : ""}</a></${h}>
+  <p class="res-card__sum">${esc(r.summary)}</p>
+  ${r.tags?.length ? `<p class="res-card__tags">${r.tags.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</p>` : ""}
+  <footer class="res-card__foot">
+    <span class="res-card__meta">${r.internal ? `${icon.clock} ${r.minutes} min` : esc(r.source)}${r.level ? ` &middot; ${esc(r.level)}` : ""}</span>
+    <span class="res-card__cta" aria-hidden="true">${r.internal ? (r.type === "Template" ? "Use template" : r.type === "Checklist" ? "Open checklist" : "Read guide") : "Open"} ${ext ? icon.external : icon.arrow}</span>
+  </footer>
+</article>`;
+}
+
 export function resourcesPage(ctx) {
   const { resources } = ctx;
+  const items = resources.items;
+  const own = items.filter((r) => r.internal).length;
+  const n = countBy(items, "category");
+  const nt = countBy(items, "type");
+  const featured = items.filter((r) => r.featured);
   const body = `${pageHero({
-    eyebrow: "Resources",
-    title: `Guides, templates <span class="grad-text">and workflows.</span>`,
-    lede: "Free learning materials to help you put AI to work. Items marked “coming soon” are being prepared now.",
-    art: `<div class="page-hero__art" aria-hidden="true"><img src="/images/audience/teachers.webp" alt="" width="1254" height="1254" decoding="async" /></div>`,
+    eyebrow: "Resource library",
+    title: `Free AI guides, templates <span class="grad-text">and learning links.</span>`,
+    lede: `${items.length} hand-picked resources: ${own} original Ethos AI guides, cheat sheets and templates, plus the best free courses and official documentation from the companies building AI. Everything here is free.`,
+    actions: `<a class="btn btn--primary" href="#library">Browse the library ${icon.arrow}</a><a class="btn btn--glass" href="/prompts.html">Prompt Library</a>`,
   })}
-<div class="container res-grid">
-${resources.groups
-  .map(
-    (g) => `<section class="res glass" id="${g.id}" aria-labelledby="${g.id}-t" data-reveal>
-  <h2 class="res__title" id="${g.id}-t">${esc(g.title)}</h2>
-  <p class="res__sum">${esc(g.summary)}</p>
-  <ul class="res__list">
-    ${g.items
-      .map((it) =>
-        it.status === "live"
-          ? `<li><a href="${it.href}"${it.href.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>${esc(it.title)} ${icon.arrow}</a></li>`
-          : `<li><span>${esc(it.title)}</span><span class="badge">Coming soon</span></li>`
-      )
-      .join("\n    ")}
+<div class="container">
+  <ul class="res-points" data-reveal>
+    <li class="glass"><span>${icon.book}</span><strong>Practical guides</strong><p>Step-by-step, plain English, with prompts you can copy.</p></li>
+    <li class="glass"><span>${icon.grid}</span><strong>Templates and checklists</strong><p>Ready to reuse for planning, content, meetings and safety.</p></li>
+    <li class="glass"><span>${icon.spark}</span><strong>Free and updated</strong><p>No sign-up. Links point to official, free sources.</p></li>
   </ul>
-</section>`
-  )
-  .join("\n")}
-</div>`;
+</div>
+<section class="container band band--tight" aria-labelledby="start-here">
+  <div class="band__head"><div><p class="eyebrow">Start here</p><h2 class="band__title" id="start-here">New to AI? Read these first.</h2></div></div>
+  <div class="res-grid res-grid--featured">
+    ${featured.map((r) => resourceCard({ ...r, id: `${r.id}-f` }, resources.categories)).join("\n    ")}
+  </div>
+</section>
+<section class="container" id="library" aria-labelledby="library-t" data-filter-scope data-filter-noun="resource">
+  <h2 class="section-title" id="library-t">The full library</h2>
+  ${filterBar({
+    id: "res-filter",
+    placeholder: "Search resources, e.g. Claude, images, teachers…",
+    groups: [
+      { key: "category", label: "Topic", total: items.length, options: resources.categories.map((c) => ({ value: c.id, label: c.label, n: n[c.id] || 0 })) },
+      { key: "type", label: "Type", allLabel: "All types", options: resources.types.filter((t) => nt[t]).map((t) => ({ value: t, label: t, n: nt[t] })) },
+    ],
+  })}
+  ${filterStatus(items.length, "resource")}
+  <div class="res-grid">
+    ${items.map((r) => resourceCard(r, resources.categories, { headingLevel: 3 })).join("\n    ")}
+  </div>
+  <p class="empty" data-filter-empty hidden>Nothing matches that search yet. Try another word, or <a href="/contact.html">suggest a resource</a>.</p>
+  <p class="fineprint">External resources are run by their own organisations. Ethos AI is not affiliated with them. Course content, availability and certificate pricing can change; check each site for details.</p>
+</section>`;
   return layout(ctx, {
     path: "/resources.html",
-    title: "Free AI Resources: Guides, Templates and Workflows",
-    description: "Free AI learning resources from Ethos AI: beginner guides, prompt packs, templates and repeatable AI workflows.",
+    title: "Free AI Resources: Guides, Cheat Sheets, Templates and Courses",
+    description: "A free AI resource library: original guides, cheat sheets, templates and checklists, plus the best free AI courses and official docs for ChatGPT, Claude, Gemini and more.",
     body,
     bodyClass: "page-resources",
     crumbs: crumbsFor({ name: "Resources", href: "/resources.html" }),
+    jsonld: [
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        name: "Ethos AI resource library",
+        numberOfItems: items.length,
+        itemListElement: items.map((r, i) => ({ "@type": "ListItem", position: i + 1, name: r.title, url: r.internal ? ctx.site.origin + r.href : r.href })),
+      },
+    ],
+  });
+}
+
+export function resourceDocPage(ctx, doc) {
+  const { site, resources } = ctx;
+  const cat = resources.categories.find((c) => c.id === doc.category);
+  const toc = [...doc.html.matchAll(/<h2 id="([^"]+)">(.*?)<\/h2>/g)].map((m) => ({ id: m[1], text: m[2] }));
+  const related = resources.items.filter((r) => r.id !== doc.id && (r.category === doc.category || r.featured)).slice(0, 3);
+  const body = `<article class="container lesson lesson--doc">
+  <header class="lesson__head">
+    <p class="eyebrow">${esc(doc.type)} &middot; ${esc(cat?.label || "")}</p>
+    <h1 class="lesson__title" data-split>${esc(doc.title)}</h1>
+    <ul class="lesson__meta">
+      <li>${icon.clock} ${doc.minutes} min read</li>
+      <li><span class="chip">${esc(doc.level)}</span></li>
+      <li><span class="pill">Free</span></li>
+    </ul>
+  </header>
+  <div class="lesson__layout">
+    <aside class="lesson__aside">
+      <nav class="toc glass" aria-label="On this page"><p class="toc__h">On this page</p><ol>${toc.map((t) => `<li><a href="#${t.id}">${t.text}</a></li>`).join("")}</ol></nav>
+    </aside>
+    <div class="lesson__body prose glass">
+${doc.html}
+      <footer class="lesson__foot">
+        <a class="btn btn--glass" href="/resources.html#library">${icon.folder} All resources</a>
+        <a class="link-arrow" href="/prompts.html">Browse the Prompt Library ${icon.arrow}</a>
+      </footer>
+    </div>
+  </div>
+</article>
+${
+  related.length
+    ? `<section class="container band band--tight" aria-labelledby="related-t">
+  <h2 class="band__title" id="related-t">Keep going</h2>
+  <div class="res-grid">${related.map((r) => resourceCard({ ...r, id: `rel-${r.id}` }, resources.categories)).join("")}</div>
+</section>`
+    : ""
+}`;
+  return layout(ctx, {
+    path: doc.href,
+    title: `${doc.title} | Free AI ${doc.type}`,
+    description: doc.description,
+    ogType: "article",
+    body,
+    bodyClass: "page-lesson page-doc",
+    crumbs: crumbsFor({ name: "Resources", href: "/resources.html" }, { name: doc.title, href: doc.href }),
+    jsonld: [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        name: doc.title,
+        description: doc.description,
+        url: site.origin + doc.href,
+        inLanguage: "en",
+        learningResourceType: doc.type,
+        educationalLevel: doc.level,
+        timeRequired: `PT${doc.minutes}M`,
+        isAccessibleForFree: true,
+        provider: { "@type": "EducationalOrganization", name: site.name, url: site.origin + "/" },
+      },
+    ],
   });
 }
 

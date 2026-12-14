@@ -1,0 +1,49 @@
+<!--
+  meta: {"description": "A five-step research and fact-check workflow for AI: frame the question, gather sources, extract claims, verify each claim and document what you checked before you use the answer."}
+-->
+<p class="lesson__lede">AI is a brilliant research assistant and an unreliable source. This workflow lets you get the speed of AI without publishing its mistakes. Use it for anything you will share, submit or act on.</p>
+
+<h2 id="step-1">Step 1: Frame the question</h2>
+<p>Ask the assistant to help you sharpen the question before answering it. A precise question leads to checkable answers.</p>
+<pre class="prompt">I want to research: [TOPIC]. Before answering, help me turn this into 3 to 5 specific questions that can be answered with evidence. Note which ones depend on recent information.</pre>
+
+<h2 id="step-2">Step 2: Gather sources, not just answers</h2>
+<p>Use a tool that searches the web and shows its sources (for example Perplexity, or the search feature in ChatGPT, Gemini, Claude or Copilot), or upload trusted documents to a tool like NotebookLM. Open the sources yourself; a link existing does not mean it says what the summary claims.</p>
+<ul>
+  <li>Prefer primary sources: official sites, original studies, government data, company announcements.</li>
+  <li>Check the date. AI tools may mix old and new information.</li>
+</ul>
+
+<h2 id="step-3">Step 3: Extract the claims</h2>
+<pre class="prompt">List every factual claim in the text below as a numbered list. For each one, say what kind of source would confirm it (official statistics, original study, company page, news report). Do not judge whether the claims are true.
+
+TEXT:
+[PASTE AI ANSWER OR DRAFT]</pre>
+
+<h2 id="step-4">Step 4: Verify the ones that matter</h2>
+<table>
+  <thead><tr><th>Claim type</th><th>How to verify</th></tr></thead>
+  <tbody>
+    <tr><td>Numbers and statistics</td><td>Find the original dataset or report. Check the year, the unit and what exactly was measured.</td></tr>
+    <tr><td>Quotes</td><td>Search the exact phrase. Find it in the original interview, speech or document.</td></tr>
+    <tr><td>Studies and citations</td><td>Search the title. Confirm the authors, year and journal exist and the finding matches.</td></tr>
+    <tr><td>Prices, features, policies</td><td>Go to the official site; these change often.</td></tr>
+    <tr><td>Health, legal, money</td><td>Use official bodies and a qualified professional. AI is a starting point only.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="step-5">Step 5: Document and disclose</h2>
+<ul>
+  <li>Keep a short list of the sources you checked next to your draft.</li>
+  <li>Remove or soften anything you could not verify.</li>
+  <li>Follow your school, employer or publisher's rules on disclosing AI use.</li>
+</ul>
+
+<h2 id="red-flags">Red flags</h2>
+<ul>
+  <li>Very precise numbers with no source.</li>
+  <li>Citations you cannot find with a search.</li>
+  <li>Quotes that sound too perfect.</li>
+  <li>Claims about events in the last few weeks.</li>
+  <li>An answer that changes when you ask the same question again.</li>
+</ul>
