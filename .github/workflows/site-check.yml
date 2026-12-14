@@ -1,0 +1,38 @@
+name: Site check
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Rebuild pages from /content
+        run: node tools/build.mjs
+
+      - name: Generated pages are up to date
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "::error::Generated files are out of date. Run 'node tools/build.mjs' and commit the result."
+            git status --porcelain
+            git --no-pager diff --stat
+            exit 1
+          fi
+
+      - name: Check links, anchors and SEO basics
+        run: node tools/check.mjs
+
+      - name: Check JavaScript syntax
+        run: for f in assets/js/*.js tools/*.mjs; do node --check "$f"; done

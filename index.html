@@ -1,911 +1,248 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#F7F3ED" />
-
-  <link rel="icon" href="favicon.ico" sizes="any" />
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
-  <link rel="manifest" href="site.webmanifest" />
-  <meta name="color-scheme" content="light" />
-
-  <title>Ethos A.I — Private Local AI on Hardware You Control</title>
-  <meta name="description" content="Ethos A.I is a local artificial-intelligence platform in development, designed to run on compatible user-owned hardware with greater privacy, local control, and a planned one-time purchase model." />
-  <link rel="canonical" href="https://ethosai.dev/" />
+  <script>(function(){try{var t=localStorage.getItem("ethos.theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}document.documentElement.classList.add("js");})();</script>
+  <title>Ethos AI: Learn AI, from beginner to builder | Learn. Create. Innovate.</title>
+  <meta name="description" content="Learn how to use artificial intelligence with practical tutorials, AI tool guides, free copy-ready prompts and step-by-step learning paths from beginner to advanced." />
+  <link rel="canonical" href="https://www.ethosai.dev/" />
   <meta name="robots" content="index,follow" />
-  <meta name="author" content="Ethos A.I" />
-  <meta name="keywords" content="Local AI, Private AI, Offline AI, Self-hosted AI, Personal AI server, On-device AI, Home AI server, Local artificial intelligence, Private AI assistant, Ethos A.I" />
-
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#061317" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Ethos A.I" />
-  <meta property="og:title" content="Ethos A.I — Private Local AI on Hardware You Control" />
-  <meta property="og:description" content="A local artificial-intelligence platform in development, designed to run on hardware you own. Your AI. Your hardware. Your privacy." />
-  <meta property="og:url" content="https://ethosai.dev/" />
-  <meta property="og:image" content="https://ethosai.dev/images/social/ethos-ai-social.jpg" />
+  <meta property="og:site_name" content="Ethos AI" />
+  <meta property="og:title" content="Ethos AI: Learn AI, from beginner to builder | Learn. Create. Innovate." />
+  <meta property="og:description" content="Learn how to use artificial intelligence with practical tutorials, AI tool guides, free copy-ready prompts and step-by-step learning paths from beginner to advanced." />
+  <meta property="og:url" content="https://www.ethosai.dev/" />
+  <meta property="og:image" content="https://www.ethosai.dev/images/social/ethos-ai-social.jpg" />
   <meta property="og:image:width" content="500" />
   <meta property="og:image:height" content="500" />
-  <meta property="og:image:alt" content="Ethos A.I logo — the letters E, A and i combined in an orange-to-teal gradient" />
-
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Ethos A.I — Private Local AI on Hardware You Control" />
-  <meta name="twitter:description" content="A local artificial-intelligence platform in development, designed to run on hardware you own." />
-  <meta name="twitter:image" content="https://ethosai.dev/images/social/ethos-ai-social.jpg" />
-
-
+  <meta property="og:image:alt" content="Ethos AI logo: the letters E, A and i in an orange-to-teal gradient" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Ethos AI: Learn AI, from beginner to builder | Learn. Create. Innovate." />
+  <meta name="twitter:description" content="Learn how to use artificial intelligence with practical tutorials, AI tool guides, free copy-ready prompts and step-by-step learning paths from beginner to advanced." />
+  <meta name="twitter:image" content="https://www.ethosai.dev/images/social/ethos-ai-social.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" as="image" href="images/brand/ethos-ai-logo-wordmark.webp" />
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
-  <link rel="stylesheet" href="styles.css" />
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Ethos A.I",
-    "legalName": "Ethos A.I LLC",
-    "url": "https://ethosai.dev/",
-    "logo": "https://ethosai.dev/images/social/ethos-ai-social.jpg",
-    "description": "Ethos A.I is a local artificial-intelligence platform in development, designed to run on user-owned hardware with a planned one-time purchase model.",
-    "email": "info.ethosai@gmail.com",
-    "address": {
-      "@type": "PostalAddress",
-      "addressRegion": "ID",
-      "addressCountry": "US"
-    }
-  }
-  </script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="/assets/css/main.css" />
+  <link rel="preload" as="image" href="/images/brand/ethos-ai-logo-transparent.webp" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Ethos AI","legalName":"Ethos A.I LLC","url":"https://www.ethosai.dev/","logo":"https://www.ethosai.dev/images/social/ethos-ai-social.jpg","slogan":"Learn. Create. Innovate.","description":"Ethos AI is an artificial intelligence education platform that teaches beginners, creators, professionals and developers how to understand, use and build with AI.","email":"info.ethosai@gmail.com","sameAs":["https://www.youtube.com/@EthosA.I","https://x.com/EthosAIo","https://www.instagram.com/ethos.a.i/","https://www.threads.com/@ethos.a.i","https://www.facebook.com/profile.php?id=61597263942405"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Ethos AI","url":"https://www.ethosai.dev/","inLanguage":"en"}</script>
 </head>
 <body class="page-home">
-  <a class="skip-link" href="#main">Skip to main content</a>
-
-  <div class="bg" aria-hidden="true">
-    <div class="orb orb--peach"></div>
-    <div class="orb orb--teal"></div>
-    <div class="orb orb--gold"></div>
-    <div class="orb orb--cyan"></div>
-    <div class="sparks">
-      <span></span><span></span><span></span><span></span>
-      <span></span><span></span><span></span><span></span>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="backdrop" aria-hidden="true">
+  <div class="glow glow--a"></div><div class="glow glow--b"></div><div class="glow glow--c"></div>
+  <canvas class="neural" data-neural></canvas>
+  <div class="grain"></div>
+</div>
+<header class="site-header" data-header>
+  <div class="container nav">
+    <a class="brand" href="/" aria-label="Ethos AI home">
+      <img class="brand__mark" src="/images/brand/ethos-ai-logo-transparent.webp" width="40" height="40" alt="" decoding="async" />
+      <span class="brand__text"><span class="brand__name">ETHOS AI</span><span class="brand__by">by Ethos Empire</span></span>
+    </a>
+    <nav class="nav__links" aria-label="Primary"><ul><li><a href="/" aria-current="page">Home</a></li><li><a href="/learn.html">Learn AI</a></li><li><a href="/ai-tools.html">AI Tools</a></li><li><a href="/prompts.html">Prompt Library</a></li><li><a href="/resources.html">Resources</a></li><li><a href="/news.html">AI News</a></li><li><a href="/about.html">About Me</a></li></ul></nav>
+    <div class="nav__actions">
+      <button class="icon-btn search-btn" type="button" data-search-open aria-label="Search the site (Ctrl+K)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="search-btn__label">Search</span><kbd class="kbd" data-kbd>Ctrl K</kbd></button>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch to light theme"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" data-icon="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" data-icon="moon"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg></button>
+      <a class="btn btn--primary btn--sm nav__cta" href="/learn.html">Start Learning</a>
+      <button class="icon-btn nav__menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span class="burger"><span></span><span></span></span></button>
     </div>
-    <div class="grid"></div>
   </div>
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+    <nav aria-label="Mobile"><ul><li><a href="/" aria-current="page">Home</a></li><li><a href="/learn.html">Learn AI</a></li><li><a href="/ai-tools.html">AI Tools</a></li><li><a href="/prompts.html">Prompt Library</a></li><li><a href="/resources.html">Resources</a></li><li><a href="/news.html">AI News</a></li><li><a href="/about.html">About Me</a></li></ul></nav>
+    <a class="btn btn--primary" href="/learn.html">Start Learning <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <ul class="social-row social-row--menu"><li><a href="https://www.youtube.com/@EthosA.I" target="_blank" rel="noopener" aria-label="Ethos AI on YouTube (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg></a></li><li><a href="https://x.com/EthosAIo" target="_blank" rel="noopener" aria-label="Ethos AI on X (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 4h4.2l10.8 16h-4.2zM19.5 4l-6.3 7.1M10.8 13 4.5 20"/></svg></a></li><li><a href="https://www.instagram.com/ethos.a.i/" target="_blank" rel="noopener" aria-label="Ethos AI on Instagram (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a></li><li><a href="https://www.threads.com/@ethos.a.i" target="_blank" rel="noopener" aria-label="Ethos AI on Threads (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16.5 11.2c-.3-2.6-2-3.9-4.4-3.9-2.2 0-3.7 1.2-4 2.7"/><path d="M16.6 11.6c-3.7-1-7.1-.2-7.1 2.3 0 1.4 1.3 2.3 2.9 2.2 2.4-.1 3.7-1.8 3.8-4.9.2-3.9-1.6-6.4-5.3-6.4C7.6 4.8 5 7.6 5 12s2.6 7.2 6.9 7.2c3.1 0 5.6-1.4 6.6-4"/></svg></a></li><li><a href="https://www.facebook.com/profile.php?id=61597263942405" target="_blank" rel="noopener" aria-label="Ethos AI on Facebook (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 3.5h-2.2A3.8 3.8 0 0 0 9 7.3V10H6.5v3.5H9V21h3.5v-7.5H15l.5-3.5h-3V7.6c0-.6.4-1 1-1H15z"/></svg></a></li></ul>
+  </div>
+</header>
+<main id="main" tabindex="-1">
 
-  <header class="site-header" id="site-header">
-    <div class="container nav">
-      <a class="brand" href="index.html" aria-label="Ethos A.I — home">
-        <img src="images/brand/ethos-ai-logo-wordmark.webp" alt="" width="44" height="44" class="brand__mark" decoding="async" />
-        <span class="brand__wordmark">ETHOS<span class="brand__dot"> </span>A.I</span>
+<section class="story" data-story aria-label="Introduction">
+  <div class="story__stage" data-story-stage>
+    <div class="story__logo" data-story-logo><div class="logo3d " data-logo3d aria-hidden="true">
+  <div class="logo3d__float">
+    <div class="logo3d__body" data-logo3d-body>
+      <span class="logo3d__halo"></span>
+      <img class="logo3d__layer" src="/images/brand/ethos-ai-logo-transparent.webp" alt="" width="500" height="500" decoding="async" style="--z:-1.6px;--b:0.62" /><img class="logo3d__layer" src="/images/brand/ethos-ai-logo-transparent.webp" alt="" width="500" height="500" decoding="async" style="--z:-3.2px;--b:0.59" /><img class="logo3d__layer" src="/images/brand/ethos-ai-logo-transparent.webp" alt="" width="500" height="500" decoding="async" style="--z:-4.800000000000001px;--b:0.56" /><img class="logo3d__layer" src="/images/brand/ethos-ai-logo-transparent.webp" alt="" width="500" height="500" decoding="async" style="--z:-6.4px;--b:0.53" /><img class="logo3d__layer" src="/images/brand/ethos-ai-logo-transparent.webp" alt="" width="500" height="500" decoding="async" style="--z:-8px;--b:0.50" /><img class="logo3d__layer" src="/images/brand/ethos-ai-logo-transparent.webp" alt="" width="500" height="500" decoding="async" style="--z:-9.600000000000001px;--b:0.47" /><img class="logo3d__layer" src="/images/brand/ethos-ai-logo-transparent.webp" alt="" width="500" height="500" decoding="async" style="--z:-11.200000000000001px;--b:0.44" /><img class="logo3d__layer" src="/images/brand/ethos-ai-logo-transparent.webp" alt="" width="500" height="500" decoding="async" style="--z:-12.8px;--b:0.41" /><img class="logo3d__layer" src="/images/brand/ethos-ai-logo-transparent.webp" alt="" width="500" height="500" decoding="async" style="--z:-14.4px;--b:0.38" /><img class="logo3d__layer" src="/images/brand/ethos-ai-logo-transparent.webp" alt="" width="500" height="500" decoding="async" style="--z:-16px;--b:0.35" /><img class="logo3d__layer" src="/images/brand/ethos-ai-logo-transparent.webp" alt="" width="500" height="500" decoding="async" style="--z:-17.6px;--b:0.32" /><img class="logo3d__layer" src="/images/brand/ethos-ai-logo-transparent.webp" alt="" width="500" height="500" decoding="async" style="--z:-19.200000000000003px;--b:0.29" /><img class="logo3d__layer" src="/images/brand/ethos-ai-logo-transparent.webp" alt="" width="500" height="500" decoding="async" style="--z:-20.8px;--b:0.26" /><img class="logo3d__layer" src="/images/brand/ethos-ai-logo-transparent.webp" alt="" width="500" height="500" decoding="async" style="--z:-22.400000000000002px;--b:0.23" />
+      <img class="logo3d__face" src="/images/brand/ethos-ai-logo-transparent.webp" alt="" width="500" height="500" decoding="async" fetchpriority="high" />
+      <span class="logo3d__shine"></span>
+    </div>
+    <span class="logo3d__ring logo3d__ring--a"></span>
+    <span class="logo3d__ring logo3d__ring--b"></span>
+    <span class="logo3d__orb logo3d__orb--a"></span>
+    <span class="logo3d__orb logo3d__orb--b"></span>
+    <span class="logo3d__orb logo3d__orb--c"></span>
+  </div>
+</div></div>
+
+    <div class="scene scene--hero" data-scene="0">
+      <p class="eyebrow eyebrow--glow"><span class="pulse-dot" aria-hidden="true"></span>Ethos AI Academy<span class="hide-sm"> &middot; Powered by Ethos Empire</span></p>
+      <h1 class="hero__title" data-split>Master AI. <span class="grad-text">Build Your Future.</span></h1>
+      <p class="hero__lede">Learn how to use artificial intelligence through practical tutorials, powerful tools, ready-to-use prompts, and step-by-step educational resources.</p>
+      <div class="actions">
+        <a class="btn btn--primary btn--lg" href="/learn.html">Start Learning AI <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--glass btn--lg" href="/prompts.html">Explore Free Prompts</a>
+      </div>
+      <p class="hero__slogan" aria-label="Learn. Create. Innovate."><span>Learn.</span><span>Create.</span><span>Innovate.</span></p>
+    </div>
+
+    <div class="scene scene--journey" data-scene="1">
+      <p class="eyebrow">Your AI learning journey</p>
+      <h2 class="scene__title">From your first question <span class="grad-text">to your own AI systems.</span></h2>
+      <ol class="journey" data-journey>
+        <li class="journey__step" style="--n:1">
+          <a href="/learn.html#level-1"><span class="journey__num">01</span><span class="journey__name">AI Beginner</span><span class="journey__tag">Understand what AI is and start using it with confidence.</span></a>
+        </li><li class="journey__step" style="--n:2">
+          <a href="/learn.html#level-2"><span class="journey__num">02</span><span class="journey__name">AI Practitioner</span><span class="journey__tag">Use AI every day for research, writing and productivity.</span></a>
+        </li><li class="journey__step" style="--n:3">
+          <a href="/learn.html#level-3"><span class="journey__num">03</span><span class="journey__name">AI Professional</span><span class="journey__tag">Bring AI into your business, marketing and content work.</span></a>
+        </li><li class="journey__step" style="--n:4">
+          <a href="/learn.html#level-4"><span class="journey__num">04</span><span class="journey__name">AI Developer</span><span class="journey__tag">Build websites, apps and automations with AI coding tools.</span></a>
+        </li><li class="journey__step" style="--n:5">
+          <a href="/learn.html#level-5"><span class="journey__num">05</span><span class="journey__name">AI Architect</span><span class="journey__tag">Design agents, local models and intelligent systems.</span></a>
+        </li>
+      </ol>
+    </div>
+
+    <div class="scene scene--portals" data-scene="2">
+      <p class="eyebrow">Choose where to begin</p>
+      <h2 class="scene__title">Everything has its own place. <span class="grad-text">Pick one.</span></h2>
+      <ul class="portals">
+        <li style="--i:0"><a class="portal glass" href="/learn.html"><span class="portal__icon"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20"/></svg></span><span class="portal__label">Learn AI</span><span class="portal__text">Five levels, beginner to architect</span><span class="portal__arrow"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li style="--i:1"><a class="portal glass" href="/ai-tools.html"><span class="portal__icon"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg></span><span class="portal__label">AI Tools</span><span class="portal__text">The platforms worth knowing</span><span class="portal__arrow"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li style="--i:2"><a class="portal glass" href="/prompts.html"><span class="portal__icon"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></span><span class="portal__label">Prompt Library</span><span class="portal__text">Copy, paste, get results</span><span class="portal__arrow"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li style="--i:3"><a class="portal glass" href="/resources.html"><span class="portal__icon"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span><span class="portal__label">Resources</span><span class="portal__text">Guides, templates, workflows</span><span class="portal__arrow"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li style="--i:4"><a class="portal glass" href="/news.html"><span class="portal__icon"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg></span><span class="portal__label">AI News</span><span class="portal__text">What changed and why it matters</span><span class="portal__arrow"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li style="--i:5"><a class="portal glass" href="/about.html"><span class="portal__icon"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span class="portal__label">About Me</span><span class="portal__text">The creator behind Ethos AI</span><span class="portal__arrow"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+      </ul>
+    </div>
+
+    <div class="story__rail" aria-hidden="true"><span data-rail="0"></span><span data-rail="1"></span><span data-rail="2"></span></div>
+    <div class="story__hint" aria-hidden="true" data-story-hint><span class="story__mouse"></span>Scroll</div>
+  </div>
+</section>
+
+<section class="band container" aria-labelledby="try-heading" data-reveal>
+  <div class="band__head">
+    <div>
+      <p class="eyebrow">Try it right now</p>
+      <h2 id="try-heading" class="band__title">Free prompts you can copy in one click.</h2>
+    </div>
+    <a class="link-arrow" href="/prompts.html">Open the Prompt Library <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+  <div class="prompt-grid prompt-grid--home">
+    <article class="prompt-card glass" id="explain-like-new" data-category="Learning" data-filter-item data-search-text="explain it like i&#39;m new learning explain [topic] to me as if i am completely new to it. use one everyday example, keep it under 150 words, and finish with two questions i could ask next to learn more.">
+  <header class="prompt-card__head"><span class="chip">Learning</span><span class="prompt-card__level">Beginner</span></header>
+  <h3 class="prompt-card__title">Explain it like I&#39;m new</h3>
+  <pre class="prompt-card__text" id="prompt-explain-like-new">Explain [TOPIC] to me as if I am completely new to it. Use one everyday example, keep it under 150 words, and finish with two questions I could ask next to learn more.</pre>
+  <p class="prompt-card__tip">Swap the word limit to get a shorter or deeper explanation.</p>
+  <button class="copy-btn" type="button" data-copy="#prompt-explain-like-new"><span class="copy-btn__icon" aria-hidden="true"></span><span class="copy-btn__label">Copy prompt</span></button>
+</article>
+<article class="prompt-card glass" id="clearer-email" data-category="Writing" data-filter-item data-search-text="make my email clearer writing rewrite the email below so it is clear, friendly and professional. keep my meaning, cut anything unnecessary, and put the main request in the first two sentences. then list the changes you made.
+
+email:
+[paste your email]">
+  <header class="prompt-card__head"><span class="chip">Writing</span><span class="prompt-card__level">Beginner</span></header>
+  <h3 class="prompt-card__title">Make my email clearer</h3>
+  <pre class="prompt-card__text" id="prompt-clearer-email">Rewrite the email below so it is clear, friendly and professional. Keep my meaning, cut anything unnecessary, and put the main request in the first two sentences. Then list the changes you made.
+
+EMAIL:
+[PASTE YOUR EMAIL]</pre>
+  <p class="prompt-card__tip">Ask for a &quot;more formal&quot; or &quot;more casual&quot; version if the tone is off.</p>
+  <button class="copy-btn" type="button" data-copy="#prompt-clearer-email"><span class="copy-btn__icon" aria-hidden="true"></span><span class="copy-btn__label">Copy prompt</span></button>
+</article>
+<article class="prompt-card glass" id="summarize-key-points" data-category="Research" data-filter-item data-search-text="summarise a document research summarise the text below in 5 bullet points for someone who has two minutes. then list any numbers, dates or names it mentions so i can check them, and note anything that seems unclear or unsupported.
+
+text:
+[paste text]">
+  <header class="prompt-card__head"><span class="chip">Research</span><span class="prompt-card__level">Practitioner</span></header>
+  <h3 class="prompt-card__title">Summarise a document</h3>
+  <pre class="prompt-card__text" id="prompt-summarize-key-points">Summarise the text below in 5 bullet points for someone who has two minutes. Then list any numbers, dates or names it mentions so I can check them, and note anything that seems unclear or unsupported.
+
+TEXT:
+[PASTE TEXT]</pre>
+  <p class="prompt-card__tip">Only paste documents you are allowed to share, and remove private details first.</p>
+  <button class="copy-btn" type="button" data-copy="#prompt-summarize-key-points"><span class="copy-btn__icon" aria-hidden="true"></span><span class="copy-btn__label">Copy prompt</span></button>
+</article>
+  </div>
+</section>
+
+<section class="band container" aria-labelledby="community-heading" data-reveal>
+  <div class="community glass glass--strong">
+    <div class="community__text">
+      <p class="eyebrow">Join the community</p>
+      <h2 id="community-heading" class="band__title">Learn with us every week.</h2>
+      <p>Video tutorials, quick tips and new lessons as they are released. Follow along on your favourite platform or get free AI tips by email.</p>
+      <ul class="social-row social-row--big"><li><a href="https://www.youtube.com/@EthosA.I" target="_blank" rel="noopener" aria-label="Ethos AI on YouTube (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg></a></li><li><a href="https://x.com/EthosAIo" target="_blank" rel="noopener" aria-label="Ethos AI on X (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 4h4.2l10.8 16h-4.2zM19.5 4l-6.3 7.1M10.8 13 4.5 20"/></svg></a></li><li><a href="https://www.instagram.com/ethos.a.i/" target="_blank" rel="noopener" aria-label="Ethos AI on Instagram (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a></li><li><a href="https://www.threads.com/@ethos.a.i" target="_blank" rel="noopener" aria-label="Ethos AI on Threads (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16.5 11.2c-.3-2.6-2-3.9-4.4-3.9-2.2 0-3.7 1.2-4 2.7"/><path d="M16.6 11.6c-3.7-1-7.1-.2-7.1 2.3 0 1.4 1.3 2.3 2.9 2.2 2.4-.1 3.7-1.8 3.8-4.9.2-3.9-1.6-6.4-5.3-6.4C7.6 4.8 5 7.6 5 12s2.6 7.2 6.9 7.2c3.1 0 5.6-1.4 6.6-4"/></svg></a></li><li><a href="https://www.facebook.com/profile.php?id=61597263942405" target="_blank" rel="noopener" aria-label="Ethos AI on Facebook (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 3.5h-2.2A3.8 3.8 0 0 0 9 7.3V10H6.5v3.5H9V21h3.5v-7.5H15l.5-3.5h-3V7.6c0-.6.4-1 1-1H15z"/></svg></a></li></ul>
+    </div>
+    <div class="community__form">
+      <form class="tips-form" data-tips-form novalidate aria-describedby="home-tips-note">
+  <label class="sr-only" for="home-tips-email">Email address</label>
+  <div class="tips-form__row">
+    <input id="home-tips-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com" />
+    <button class="btn btn--primary" type="submit">Get free AI tips</button>
+  </div>
+  <p class="tips-form__note" id="home-tips-note">One useful AI tip at a time. No spam, unsubscribe anytime.</p>
+  <p class="tips-form__status" role="status" aria-live="polite" data-tips-status></p>
+</form>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <a class="brand" href="/" aria-label="Ethos AI home">
+        <img class="brand__mark" src="/images/brand/ethos-ai-logo-transparent.webp" width="40" height="40" alt="" loading="lazy" decoding="async" />
+        <span class="brand__text"><span class="brand__name">ETHOS AI</span><span class="brand__by">Powered by Ethos Empire</span></span>
       </a>
-
-      <nav class="nav__menu" id="nav-menu" aria-label="Primary">
-        <ul>
-          <li><a href="index.html" data-nav="home">Home</a></li>
-
-          <li class="nav__has-menu">
-            <button class="nav__submenu-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="nav-audiences" data-nav-group="audiences">
-              Who It Helps
-              <svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-            <ul class="nav__submenu" id="nav-audiences" role="menu">
-              <li role="none"><a role="menuitem" href="business.html" data-nav="business">Business</a></li>
-              <li role="none"><a role="menuitem" href="students.html" data-nav="students">Students</a></li>
-              <li role="none"><a role="menuitem" href="teachers.html" data-nav="teachers">Teachers</a></li>
-              <li role="none"><a role="menuitem" href="developers.html" data-nav="developers">Developers</a></li>
-              <li role="none"><a role="menuitem" href="everyday.html" data-nav="everyday">Everyday Use</a></li>
-            </ul>
-          </li>
-
-          <li class="nav__has-menu">
-            <button class="nav__submenu-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="nav-product" data-nav-group="product">
-              Product
-              <svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-            <ul class="nav__submenu" id="nav-product" role="menu">
-              <li role="none"><a role="menuitem" href="overview.html" data-nav="overview">Overview</a></li>
-              <li role="none"><a role="menuitem" href="why-local-ai.html" data-nav="why-local-ai">Why Local AI</a></li>
-              <li role="none"><a role="menuitem" href="how-it-works.html" data-nav="how-it-works">How It Works</a></li>
-              <li role="none"><a role="menuitem" href="offline-private.html" data-nav="offline">Offline &amp; Private</a></li>
-              <li role="none"><a role="menuitem" href="coming-soon.html" data-nav="coming-soon">Coming Soon</a></li>
-            </ul>
-          </li>
-
-          <li class="nav__has-menu">
-            <button class="nav__submenu-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="nav-trust" data-nav-group="trust">
-              Trust
-              <svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-            <ul class="nav__submenu" id="nav-trust" role="menu">
-              <li role="none"><a role="menuitem" href="privacy.html" data-nav="privacy">Privacy</a></li>
-              <li role="none"><a role="menuitem" href="faq.html" data-nav="faq">FAQ</a></li>
-              <li role="none"><a role="menuitem" href="contact.html" data-nav="contact">Contact</a></li>
-            </ul>
-          </li>
-
-          <li><a href="about.html" data-nav="about">About</a></li>
-        </ul>
-        <a class="btn btn--primary nav__cta" href="index.html#coming-soon">Get Launch Updates</a>
-      </nav>
-
-      <button class="nav__toggle" id="nav-toggle" aria-controls="nav-menu" aria-expanded="false" aria-label="Open menu">
-        <span></span><span></span><span></span>
-      </button>
+      <p class="footer__slogan">Learn. Create. Innovate.</p>
+      <p class="footer__mission">Empowering Everyone Through Artificial Intelligence.</p>
+      <ul class="social-row"><li><a href="https://www.youtube.com/@EthosA.I" target="_blank" rel="noopener" aria-label="Ethos AI on YouTube (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg></a></li><li><a href="https://x.com/EthosAIo" target="_blank" rel="noopener" aria-label="Ethos AI on X (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 4h4.2l10.8 16h-4.2zM19.5 4l-6.3 7.1M10.8 13 4.5 20"/></svg></a></li><li><a href="https://www.instagram.com/ethos.a.i/" target="_blank" rel="noopener" aria-label="Ethos AI on Instagram (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a></li><li><a href="https://www.threads.com/@ethos.a.i" target="_blank" rel="noopener" aria-label="Ethos AI on Threads (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16.5 11.2c-.3-2.6-2-3.9-4.4-3.9-2.2 0-3.7 1.2-4 2.7"/><path d="M16.6 11.6c-3.7-1-7.1-.2-7.1 2.3 0 1.4 1.3 2.3 2.9 2.2 2.4-.1 3.7-1.8 3.8-4.9.2-3.9-1.6-6.4-5.3-6.4C7.6 4.8 5 7.6 5 12s2.6 7.2 6.9 7.2c3.1 0 5.6-1.4 6.6-4"/></svg></a></li><li><a href="https://www.facebook.com/profile.php?id=61597263942405" target="_blank" rel="noopener" aria-label="Ethos AI on Facebook (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 3.5h-2.2A3.8 3.8 0 0 0 9 7.3V10H6.5v3.5H9V21h3.5v-7.5H15l.5-3.5h-3V7.6c0-.6.4-1 1-1H15z"/></svg></a></li></ul>
     </div>
-  </header>
-
-  <main id="main">
-    <section class="hero" id="top" aria-labelledby="hero-heading">
-      <div class="container hero__inner">
-        <div class="hero__lockup reveal" aria-label="Ethos A.I">
-          <div class="hero__lockup-logo">
-            <span class="hero__lockup-halo" aria-hidden="true"></span>
-            <span class="hero__lockup-glow" aria-hidden="true"></span>
-            <span class="hero__lockup-spark" aria-hidden="true"></span>
-            <span class="hero__lockup-spark hero__lockup-spark--b" aria-hidden="true"></span>
-            <img
-              src="images/brand/ethos-ai-logo-transparent.webp"
-              alt="Ethos A.I logo — the letters E, A and i combined in an orange-to-teal gradient"
-              width="500"
-              height="500"
-              class="hero__lockup-img"
-              decoding="async"
-              fetchpriority="high"
-            />
-          </div>
-          <div class="hero__lockup-word" aria-hidden="true">
-            <span class="hero__lockup-word-a">ETHOS</span><span class="hero__lockup-word-sep"> </span><span class="hero__lockup-word-b">A.I</span>
-          </div>
-        </div>
-
-        <div class="hero__soon reveal" role="presentation">
-          <span class="hero__soon-rule" aria-hidden="true"></span>
-          <span class="hero__soon-badge" aria-label="Coming soon">
-            <span class="hero__soon-dot" aria-hidden="true"></span>
-            <span class="hero__soon-text">COMING SOON</span>
-            <span class="hero__soon-shimmer" aria-hidden="true"></span>
-          </span>
-          <span class="hero__soon-rule" aria-hidden="true"></span>
-        </div>
-
-        <div class="hero__copy reveal">
-          <h1 id="hero-heading" class="hero__title">
-            Your AI.<br />
-            Your Hardware.<br />
-            <span class="grad-text">Your Privacy.</span>
-          </h1>
-          <p class="hero__lede">
-            Ethos A.I is being developed as a private local intelligence system that can run
-            on hardware you control — without requiring a permanent monthly AI subscription.
-          </p>
-          <div class="hero__actions">
-            <a class="btn btn--primary" href="#overview">Explore the Vision</a>
-            <a class="btn btn--ghost" href="#coming-soon">Get Launch Updates</a>
-          </div>
-          <p class="hero__support">
-            Designed for compatible computers, laptops, workstations, and private servers.
-          </p>
-          <p class="hero__note">
-            Ethos A.I is currently in development. Features and availability are subject to change.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="who" aria-labelledby="who-heading">
-      <div class="container section__inner">
-        <div class="section__head reveal">
-          <span class="eyebrow">Who It Helps</span>
-          <h2 id="who-heading">Who is Ethos A.I for?</h2>
-          <p class="lede">
-            Ethos A.I is being designed for people who want a private, local AI they own —
-            not a subscription they rent. Explore how it can help across different everyday roles.
-          </p>
-        </div>
-
-        <ul class="aud-grid" role="list">
-          <li>
-            <a class="aud aud--business reveal" href="business.html" aria-label="Ethos A.I for Business — learn more">
-              <div class="aud__art" aria-hidden="true">
-                <img src="images/audience/business.webp" alt="Business — desktop scene showing documents, folders, and small user icons in soft blues on a warm white background." width="500" height="500" loading="lazy" decoding="async" class="aud__img" />
-              </div>
-              <span class="aud__eyebrow">Business</span>
-              <h3>A private assistant for your team</h3>
-              <p>Draft, summarize, organize, and search internal knowledge — locally, without sending files to a public cloud.</p>
-              <span class="aud__more">Learn more</span>
-            </a>
-          </li>
-
-          <li>
-            <a class="aud aud--students reveal" href="students.html" aria-label="Ethos A.I for Students — learn more">
-              <div class="aud__art" aria-hidden="true">
-                <img src="images/audience/students.webp" alt="Students — a laptop with class notes and small learning icons." width="500" height="500" loading="lazy" decoding="async" class="aud__img" />
-              </div>
-              <span class="aud__eyebrow">Students</span>
-              <h3>A study partner that works offline</h3>
-              <p>Explain tough topics, summarize notes, make flashcards, and review essays — with your material staying on your own device.</p>
-              <span class="aud__more">Learn more</span>
-            </a>
-          </li>
-
-          <li>
-            <a class="aud aud--teachers reveal" href="teachers.html" aria-label="Ethos A.I for Teachers — learn more">
-              <div class="aud__art" aria-hidden="true">
-                <img src="images/audience/teachers.webp" alt="Teachers — a whiteboard with lesson-plan cards, rubrics, and educational icons." width="500" height="500" loading="lazy" decoding="async" class="aud__img" />
-              </div>
-              <span class="aud__eyebrow">Teachers</span>
-              <h3>Lesson planning without giving up privacy</h3>
-              <p>Draft outlines, quizzes, and activities. Organize approved teaching material on hardware you and your school control.</p>
-              <span class="aud__more">Learn more</span>
-            </a>
-          </li>
-
-          <li>
-            <a class="aud aud--developers reveal" href="developers.html" aria-label="Ethos A.I for Developers — learn more">
-              <div class="aud__art" aria-hidden="true">
-                <img src="images/audience/developers.webp" alt="Developers — an editor window with code, folders, and a local server, in cyan tones." width="500" height="500" loading="lazy" decoding="async" class="aud__img" />
-              </div>
-              <span class="aud__eyebrow">Developers</span>
-              <h3>Local coding help that respects your repo</h3>
-              <p>Explain code, draft functions, plan features, and review layouts — with your source staying on your workstation.</p>
-              <span class="aud__more">Learn more</span>
-            </a>
-          </li>
-
-          <li>
-            <a class="aud aud--everyday reveal" href="everyday.html" aria-label="Ethos A.I for Everyday Use — learn more">
-              <div class="aud__art" aria-hidden="true">
-                <img src="images/audience/everyday.webp" alt="Everyday — a home workspace with a calendar, notes, and a friendly checklist." width="500" height="500" loading="lazy" decoding="async" class="aud__img" />
-              </div>
-              <span class="aud__eyebrow">Everyday</span>
-              <h3>A calm helper for daily life</h3>
-              <p>Write messages, plan projects, brainstorm ideas, and organize household notes — without another monthly subscription.</p>
-              <span class="aud__more">Learn more</span>
-            </a>
-          </li>
-
-          <li>
-            <a class="aud aud--offline reveal" href="offline-private.html" aria-label="Offline and Private AI — learn more">
-              <div class="aud__art" aria-hidden="true">
-                <img src="images/audience/offline-private.webp" alt="Offline & Private — a shielded local device with a subtle offline symbol." width="500" height="500" loading="lazy" decoding="async" class="aud__img" />
-              </div>
-              <span class="aud__eyebrow">Offline &amp; Private</span>
-              <h3>Local by design, quiet by default</h3>
-              <p>Explore the ideas behind local operation: privacy, 24/7 availability, and reduced dependence on continuous internet.</p>
-              <span class="aud__more">Learn more</span>
-            </a>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section" id="overview" aria-labelledby="overview-heading">
-      <div class="container section__inner">
-        <div class="section__head reveal">
-          <span class="eyebrow">Overview</span>
-          <h2 id="overview-heading">What is Ethos A.I?</h2>
-          <p class="lede">
-            Ethos A.I is a local artificial-intelligence platform being built to give
-            individuals and businesses greater ownership of their digital intelligence.
-            Instead of relying entirely on a remote cloud service, the goal is to let
-            compatible AI models, memory, knowledge, and tools operate directly on a
-            computer or server controlled by the user.
-          </p>
-        </div>
-
-        <ol class="flow reveal" aria-label="How Ethos A.I connects the user to their own system">
-          <li class="flow__step">
-            <span class="flow__num" aria-hidden="true">1</span>
-            <span class="flow__label">You</span>
-          </li>
-          <li class="flow__arrow" aria-hidden="true"></li>
-          <li class="flow__step">
-            <span class="flow__num" aria-hidden="true">2</span>
-            <span class="flow__label">Your own computer or server</span>
-          </li>
-          <li class="flow__arrow" aria-hidden="true"></li>
-          <li class="flow__step flow__step--accent">
-            <span class="flow__num" aria-hidden="true">3</span>
-            <span class="flow__label">Ethos A.I</span>
-          </li>
-          <li class="flow__arrow" aria-hidden="true"></li>
-          <li class="flow__step">
-            <span class="flow__num" aria-hidden="true">4</span>
-            <span class="flow__label">Private local models, memory, files, and tools</span>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="section section--tint" id="why" aria-labelledby="why-heading">
-      <div class="container section__inner">
-        <div class="section__head reveal">
-          <span class="eyebrow">Why Local AI</span>
-          <h2 id="why-heading">Built around ownership, not rental.</h2>
-          <p class="lede">
-            Local AI is designed to put the intelligence closer to the person using it.
-            Here are the ideas guiding the Ethos A.I project.
-          </p>
-        </div>
-
-        <ul class="cards" role="list">
-          <li class="card reveal">
-            <div class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 4.5-3.5 8.5-8 9-4.5-.5-8-4.5-8-9V7l8-4z"/></svg>
-            </div>
-            <h3>Private by Design</h3>
-            <p>Keep sensitive conversations, files, and knowledge closer to the hardware you control.</p>
-          </li>
-
-          <li class="card reveal">
-            <div class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/><path d="M9 16v4M15 16v4"/></svg>
-            </div>
-            <h3>Designed for Local Operation</h3>
-            <p>Use compatible local AI features without depending on a continuous cloud connection.</p>
-          </li>
-
-          <li class="card reveal">
-            <div class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h10"/><circle cx="18" cy="17" r="2"/></svg>
-            </div>
-            <h3>No Permanent AI Subscription</h3>
-            <p>The planned core model is a one-time software purchase rather than an endless monthly AI fee.</p>
-          </li>
-
-          <li class="card reveal">
-            <div class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-            </div>
-            <h3>Available on Your Schedule</h3>
-            <p>Host Ethos A.I on a compatible computer or server that can remain available throughout the day.</p>
-          </li>
-
-          <li class="card reveal">
-            <div class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6 6 .9-4.5 4.2 1.1 6.4L12 16.9 6.4 19.5 7.5 13.1 3 8.9 9 8z"/></svg>
-            </div>
-            <h3>Built Around Ownership</h3>
-            <p>Control your hardware, your storage, your models, and how your AI is used.</p>
-          </li>
-        </ul>
-
-        <p class="disclaimer reveal">
-          Hardware requirements, supported models, optional online features, and final pricing
-          will be announced before launch.
-        </p>
-      </div>
-    </section>
-
-    <section class="section" id="compare" aria-labelledby="compare-heading">
-      <div class="container section__inner">
-        <div class="section__head reveal">
-          <span class="eyebrow">The Ethos Difference</span>
-          <h2 id="compare-heading">Own your AI <span class="grad-text">instead of renting access.</span></h2>
-          <p class="lede">
-            A simple look at two different approaches to AI — recurring cloud access
-            versus software designed to run on hardware you control.
-          </p>
-        </div>
-
-        <div class="compare">
-          <span class="compare__glow compare__glow--left" aria-hidden="true"></span>
-          <span class="compare__glow compare__glow--right" aria-hidden="true"></span>
-
-          <article class="compare__col compare__col--cloud reveal" aria-labelledby="compare-cloud-title">
-            <header class="compare__head">
-              <span class="compare__icon compare__icon--cloud" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 0-8 6 6 0 0 0-11.6-1.5A4.5 4.5 0 0 0 7 18z"/><path d="M14 4v-.01M14 8v-.01"/></svg>
-              </span>
-              <span class="compare__tag">Cloud Subscription Approach</span>
-              <h3 id="compare-cloud-title">Continuous Rental</h3>
-            </header>
-            <ul>
-              <li>Recurring monthly payment</li>
-              <li>Data processed on external infrastructure</li>
-              <li>Requires continued account access</li>
-              <li>Internet-dependent for primary operation</li>
-              <li>Provider controls platform changes</li>
-            </ul>
-          </article>
-
-          <div class="compare__vs reveal reveal--scale" aria-hidden="true">
-            <span>VS</span>
-          </div>
-
-          <article class="compare__col compare__col--local reveal" aria-labelledby="compare-local-title">
-            <header class="compare__head">
-              <span class="compare__icon compare__icon--local" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 4.5-3.5 8.5-8 9-4.5-.5-8-4.5-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
-              </span>
-              <span class="compare__tag compare__tag--accent">Planned Ethos A.I Model</span>
-              <h3 id="compare-local-title">Local Ownership</h3>
-            </header>
-            <ul>
-              <li>Intended one-time software purchase</li>
-              <li>Runs on compatible user-owned hardware</li>
-              <li>Local data control</li>
-              <li>Core local use designed to work offline</li>
-              <li>Primary ongoing local expense is hardware electricity</li>
-            </ul>
-          </article>
-        </div>
-
-        <p class="compare__summary reveal" aria-hidden="true">
-          <span>Rent Access</span>
-          <span class="compare__summary-dot">•</span>
-          <span class="compare__summary-vs">VS</span>
-          <span class="compare__summary-dot">•</span>
-          <span>Own Your AI</span>
-        </p>
-
-        <p class="disclaimer reveal">
-          This is a conceptual comparison. Final Ethos A.I licensing, supported hardware,
-          optional services, and pricing have not yet been announced.
-        </p>
-      </div>
-    </section>
-
-    <section class="section section--tint" id="privacy" aria-labelledby="privacy-heading">
-      <div class="container section__inner">
-        <div class="section__head reveal">
-          <span class="eyebrow">Privacy</span>
-          <h2 id="privacy-heading">Privacy starts with where your AI runs.</h2>
-          <p class="lede">
-            When artificial intelligence runs locally, personal conversations and files do not
-            need to leave the user's system for every request. Ethos A.I is being designed
-            around local storage, user control, clear permissions, and privacy-conscious operation.
-          </p>
-        </div>
-
-        <ul class="pill-grid" role="list">
-          <li class="pill reveal">Local-first processing</li>
-          <li class="pill reveal">User-controlled storage</li>
-          <li class="pill reveal">Clear access boundaries</li>
-          <li class="pill reveal">Private memory</li>
-          <li class="pill reveal">Optional internet connectivity</li>
-          <li class="pill reveal">No advertising-based business model planned</li>
-        </ul>
-
-        <p class="disclaimer reveal">
-          These are design intentions, not absolute guarantees. Ethos A.I is being built
-          to reduce exposure of private information and to provide greater control over
-          how AI is used on hardware you own.
-        </p>
-      </div>
-    </section>
-
-    <section class="section" id="how" aria-labelledby="how-heading">
-      <div class="container section__inner">
-        <div class="section__head reveal">
-          <span class="eyebrow">How It Works</span>
-          <h2 id="how-heading">Three steps, from setup to daily use.</h2>
-        </div>
-
-        <ol class="steps" role="list">
-          <li class="step reveal">
-            <span class="step__num">01</span>
-            <h3>Install</h3>
-            <p>Set up Ethos A.I on compatible hardware.</p>
-          </li>
-          <li class="step reveal">
-            <span class="step__num">02</span>
-            <h3>Configure</h3>
-            <p>Choose approved models, storage, tools, and privacy settings.</p>
-          </li>
-          <li class="step reveal">
-            <span class="step__num">03</span>
-            <h3>Use Locally</h3>
-            <p>Interact with your AI through a private interface running on your own system.</p>
-          </li>
-        </ol>
-
-        <p class="disclaimer reveal">
-          Detailed requirements and installation options will be published closer to launch.
-        </p>
-      </div>
-    </section>
-
-    <section class="section section--tint" id="capabilities" aria-labelledby="capabilities-heading">
-      <div class="container section__inner">
-        <div class="section__head reveal">
-          <span class="eyebrow">Development Preview</span>
-          <h2 id="capabilities-heading">Built as one AI with specialized capabilities.</h2>
-          <p class="lede">
-            Ethos A.I is being designed as one coherent local system that can call
-            specialized capabilities when needed.
-          </p>
-        </div>
-
-        <div class="hub reveal" aria-hidden="true">
-          <span class="hub__aura" aria-hidden="true"></span>
-          <span class="hub__ring-orbit hub__ring-orbit--a" aria-hidden="true"></span>
-          <span class="hub__ring-orbit hub__ring-orbit--b" aria-hidden="true"></span>
-
-          <svg class="hub__lines" viewBox="0 0 640 640" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-            <defs>
-              <linearGradient id="hubLineGrad" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#F16744"/>
-                <stop offset="100%" stop-color="#0193A5"/>
-              </linearGradient>
-            </defs>
-            <g class="hub__lines-group">
-              <line class="hub__line" x1="320" y1="320" x2="500" y2="320"/>
-              <line class="hub__line" x1="320" y1="320" x2="447" y2="447"/>
-              <line class="hub__line" x1="320" y1="320" x2="320" y2="500"/>
-              <line class="hub__line" x1="320" y1="320" x2="193" y2="447"/>
-              <line class="hub__line" x1="320" y1="320" x2="140" y2="320"/>
-              <line class="hub__line" x1="320" y1="320" x2="193" y2="193"/>
-              <line class="hub__line" x1="320" y1="320" x2="320" y2="140"/>
-              <line class="hub__line" x1="320" y1="320" x2="447" y2="193"/>
-            </g>
-          </svg>
-
-          <div class="hub__center">
-            <span class="hub__center-halo" aria-hidden="true"></span>
-            <span class="hub__center-pulse" aria-hidden="true"></span>
-            <img src="images/brand/ethos-ai-logo-transparent.webp" alt="" width="220" height="220" class="hub__center-img" />
-          </div>
-
-          <ul class="hub__ring">
-            <li class="hub__node">
-              <span class="hub__node-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-4 4z"/></svg></span>
-              <span class="hub__node-label">Conversation</span>
-              <span class="hub__node-sub">General interaction</span>
-            </li>
-            <li class="hub__node">
-              <span class="hub__node-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></span>
-              <span class="hub__node-label">Coding</span>
-              <span class="hub__node-sub">Local coding assistance</span>
-            </li>
-            <li class="hub__node">
-              <span class="hub__node-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l3 3v15H6z"/><path d="M9 12h6M9 16h4"/></svg></span>
-              <span class="hub__node-label">Documents</span>
-              <span class="hub__node-sub">Local document knowledge</span>
-            </li>
-            <li class="hub__node">
-              <span class="hub__node-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="16" height="12" rx="2"/><path d="M8 6v12M12 6v12M16 6v12"/></svg></span>
-              <span class="hub__node-label">Memory</span>
-              <span class="hub__node-sub">User-approved memory</span>
-            </li>
-            <li class="hub__node">
-              <span class="hub__node-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
-              <span class="hub__node-label">Vision</span>
-              <span class="hub__node-sub">Image understanding</span>
-            </li>
-            <li class="hub__node">
-              <span class="hub__node-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></span>
-              <span class="hub__node-label">Search</span>
-              <span class="hub__node-sub">Private search</span>
-            </li>
-            <li class="hub__node">
-              <span class="hub__node-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L4 14h7l-1 7 9-11h-7z"/></svg></span>
-              <span class="hub__node-label">Automation</span>
-              <span class="hub__node-sub">Workflow assistance</span>
-            </li>
-            <li class="hub__node">
-              <span class="hub__node-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 11l7.6-4M8.2 13l7.6 4"/></svg></span>
-              <span class="hub__node-label">Research</span>
-              <span class="hub__node-sub">Controlled research</span>
-            </li>
-          </ul>
-        </div>
-
-        <p class="hub__caption reveal">Ethos coordinates the right capability for the task.</p>
-
-        <ul class="chip-grid" role="list">
-          <li class="chip reveal">General conversation</li>
-          <li class="chip reveal">Coding assistance</li>
-          <li class="chip reveal">Local document knowledge</li>
-          <li class="chip reveal">Persistent user-approved memory</li>
-          <li class="chip reveal">Image understanding</li>
-          <li class="chip reveal">Private search</li>
-          <li class="chip reveal">Automation</li>
-          <li class="chip reveal">Optional controlled internet research</li>
-          <li class="chip reveal">Additional specialist departments over time</li>
-        </ul>
-
-        <p class="disclaimer reveal">Planned capabilities — final launch features may differ.</p>
-      </div>
-    </section>
-
-    <section class="section" id="hardware" aria-labelledby="hardware-heading">
-      <div class="container section__inner">
-        <div class="section__head reveal">
-          <span class="eyebrow">Hardware</span>
-          <h2 id="hardware-heading">Designed for hardware you control.</h2>
-          <p class="lede">
-            Ethos A.I is intended to run on a range of user-owned devices. Actual performance
-            will depend on the components in the system and the size of the models selected.
-          </p>
-        </div>
-
-        <ul class="hw-grid" role="list">
-          <li class="hw reveal">
-            <div class="hw__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="11" rx="2"/><path d="M2 20h20"/></svg>
-            </div>
-            <h3>Laptop</h3>
-            <p>Compatible portable systems for on-the-go local use.</p>
-          </li>
-          <li class="hw reveal">
-            <div class="hw__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
-            </div>
-            <h3>Desktop</h3>
-            <p>Everyday desktop computers with the right specs.</p>
-          </li>
-          <li class="hw reveal">
-            <div class="hw__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
-            </div>
-            <h3>Workstation</h3>
-            <p>Higher-performance systems for larger models and heavier tasks.</p>
-          </li>
-          <li class="hw reveal">
-            <div class="hw__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="5" rx="1"/><rect x="3" y="11" width="18" height="5" rx="1"/><path d="M7 6.5h.01M7 13.5h.01"/></svg>
-            </div>
-            <h3>Home Server</h3>
-            <p>A quiet always-available system in the home.</p>
-          </li>
-          <li class="hw reveal">
-            <div class="hw__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-6h6v6"/></svg>
-            </div>
-            <h3>Small Business Server</h3>
-            <p>Shared local intelligence for small teams and offices.</p>
-          </li>
-        </ul>
-
-        <div class="hw-factors reveal">
-          <span class="eyebrow eyebrow--muted">Performance depends on</span>
-          <ul class="tag-row" role="list">
-            <li>Processor</li>
-            <li>RAM</li>
-            <li>GPU or shared memory</li>
-            <li>Storage</li>
-            <li>Chosen model size</li>
-            <li>Cooling</li>
-            <li>Electricity use</li>
-          </ul>
-        </div>
-
-        <p class="disclaimer reveal">
-          Final supported hardware specifications will be released before launch.
-        </p>
-      </div>
-    </section>
-
-    <section class="section section--cta" id="coming-soon" aria-labelledby="coming-soon-heading">
-      <div class="container section__inner">
-        <div class="cta reveal">
-          <span class="badge badge--onDark">
-            <span class="badge__dot" aria-hidden="true"></span>
-            IN DEVELOPMENT
-          </span>
-          <h2 id="coming-soon-heading">Ethos A.I is coming soon.</h2>
-          <p class="lede">
-            We are building Ethos A.I carefully, with a focus on privacy, local ownership,
-            reliability, and responsible control. Enter your email to receive Ethos A.I
-            launch and development updates. Public availability, hardware requirements,
-            licensing, and early-access details will be announced when the platform is
-            ready.
-          </p>
-
-          <form class="signup" id="signup-form" novalidate>
-            <div class="signup__row">
-              <div class="field">
-                <label for="signup-name">First name <span class="field__hint">(optional)</span></label>
-                <input id="signup-name" name="first_name" type="text" autocomplete="given-name" placeholder="Your first name" />
-              </div>
-              <div class="field">
-                <label for="signup-email">Email</label>
-                <input id="signup-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com" aria-describedby="signup-email-error" />
-                <p class="field__error" id="signup-email-error" hidden></p>
-              </div>
-            </div>
-
-            <div class="field field--check">
-              <label>
-                <input id="signup-consent" name="consent" type="checkbox" required />
-                <span>I agree to receive launch updates about Ethos A.I and I have read the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Use</a>. I can unsubscribe at any time.</span>
-              </label>
-            </div>
-
-            <div class="signup__actions">
-              <button class="btn btn--primary" type="submit" id="signup-submit">
-                <span class="btn__label">Notify Me</span>
-                <span class="btn__spinner" aria-hidden="true"></span>
-              </button>
-              <p class="signup__privacy">
-                We use your email only to send launch updates. No sharing, no ads.
-              </p>
-            </div>
-
-            <p class="signup__status" id="signup-status" role="status" aria-live="polite"></p>
-          </form>
-
-          <p class="disclaimer disclaimer--onDark">
-            The signup form is a development placeholder — no backend is connected yet.
-            To be notified directly, email
-            <a href="mailto:info.ethosai@gmail.com">info.ethosai@gmail.com</a>.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="faq" aria-labelledby="faq-heading">
-      <div class="container section__inner">
-        <div class="section__head reveal">
-          <span class="eyebrow">FAQ</span>
-          <h2 id="faq-heading">Common questions.</h2>
-        </div>
-
-        <div class="faq reveal">
-          <details class="faq__item">
-            <summary>What is local AI?</summary>
-            <div class="faq__body">
-              <p>Local AI runs on hardware the user owns or controls — such as a personal
-              computer or home server — instead of running entirely on a remote cloud service.
-              Depending on setup, this can keep more of the processing and data on the user's system.</p>
-            </div>
-          </details>
-
-          <details class="faq__item">
-            <summary>Will Ethos A.I require a monthly subscription?</summary>
-            <div class="faq__body">
-              <p>The intended commercial model for the core local software is a one-time purchase
-              rather than a permanent monthly AI subscription. Optional services, updates, or
-              add-ons in the future may have their own terms, and final licensing will be announced before launch.</p>
-            </div>
-          </details>
-
-          <details class="faq__item">
-            <summary>Can it work without the internet?</summary>
-            <div class="faq__body">
-              <p>Core local capabilities are intended to work without a continuous internet
-              connection after installation. Downloads, updates, optional internet research,
-              and certain integrations may still require connectivity.</p>
-            </div>
-          </details>
-
-          <details class="faq__item">
-            <summary>Can I run it on a laptop?</summary>
-            <div class="faq__body">
-              <p>Ethos A.I is being designed to support a range of hardware, including compatible
-              laptops. Performance will depend on the laptop's processor, memory, graphics,
-              storage, and the size of the chosen models. Supported configurations will be documented
-              before launch.</p>
-            </div>
-          </details>
-
-          <details class="faq__item">
-            <summary>Will my information remain private?</summary>
-            <div class="faq__body">
-              <p>Ethos A.I is being designed around local processing and user-controlled storage,
-              which can reduce the need to send private information to outside services. No system
-              can guarantee absolute security, so final documentation will include security and
-              backup guidance.</p>
-            </div>
-          </details>
-
-          <details class="faq__item">
-            <summary>Does the computer need to stay on?</summary>
-            <div class="faq__body">
-              <p>For continuous availability, the host system generally needs to be running.
-              Many users choose to leave a desktop or a small home server on so their AI
-              is available throughout the day.</p>
-            </div>
-          </details>
-
-          <details class="faq__item">
-            <summary>How much electricity will it use?</summary>
-            <div class="faq__body">
-              <p>Electricity use depends on the hardware, how much it is used, and the size of the
-              models being run. A laptop used occasionally will use very little; a workstation running
-              large models around the clock will use more. Detailed guidance will be provided at launch.</p>
-            </div>
-          </details>
-
-          <details class="faq__item">
-            <summary>Is Ethos A.I available now?</summary>
-            <div class="faq__body">
-              <p>No. Ethos A.I is currently in development. Availability, hardware requirements, and
-              early-access details will be announced when the platform is ready.</p>
-            </div>
-          </details>
-
-          <details class="faq__item">
-            <summary>What hardware will I need?</summary>
-            <div class="faq__body">
-              <p>Supported hardware and minimum specifications are still being finalized. Official
-              recommendations will be published before launch so users can plan accordingly.</p>
-            </div>
-          </details>
-
-          <details class="faq__item">
-            <summary>Will online research be optional?</summary>
-            <div class="faq__body">
-              <p>Yes. Any online research capability is intended to be an optional, user-controlled
-              feature — not a requirement for the core local experience.</p>
-            </div>
-          </details>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer__inner">
-      <div class="footer__brand">
-        <a class="brand" href="index.html" aria-label="Ethos A.I — home">
-          <img src="images/brand/ethos-ai-logo-wordmark.webp" alt="" width="40" height="40" class="brand__mark" decoding="async" />
-          <span class="brand__wordmark">ETHOS<span class="brand__dot"> </span>A.I</span>
-        </a>
-      </div>
-
-      <nav class="footer__nav" aria-label="Footer">
-        <div>
-          <h4>Who It Helps</h4>
-          <ul>
-            <li><a href="business.html">Business</a></li>
-            <li><a href="students.html">Students</a></li>
-            <li><a href="teachers.html">Teachers</a></li>
-            <li><a href="developers.html">Developers</a></li>
-            <li><a href="everyday.html">Everyday Use</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Product</h4>
-          <ul>
-            <li><a href="overview.html">Overview</a></li>
-            <li><a href="why-local-ai.html">Why Local AI</a></li>
-            <li><a href="how-it-works.html">How It Works</a></li>
-            <li><a href="coming-soon.html">Coming Soon</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Trust</h4>
-          <ul>
-            <li><a href="privacy.html">Privacy</a></li>
-            <li><a href="responsible-ai.html">Responsible AI</a></li>
-            <li><a href="faq.html">FAQ</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Legal</h4>
-          <ul>
-            <li><a href="terms.html">Terms of Use</a></li>
-            <li><a href="acceptable-use.html">Acceptable Use</a></li>
-            <li><a href="ai-disclaimer.html">AI Disclaimer</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Company</h4>
-          <ul>
-            <li><a href="about.html">About</a></li>
-            <li><span>Ethos A.I LLC</span></li><li><span>United States</span></li>
-          </ul>
-        </div>
-      </nav>
+    <nav class="footer__nav" aria-label="Footer">
+      <div><h2 class="footer__h">Academy</h2><ul><li><a href="/learn.html#level-1">Level 1: AI Beginner</a></li><li><a href="/learn.html#level-2">Level 2: AI Practitioner</a></li><li><a href="/learn.html#level-3">Level 3: AI Professional</a></li><li><a href="/learn.html#level-4">Level 4: AI Developer</a></li><li><a href="/learn.html#level-5">Level 5: AI Architect</a></li></ul></div>
+      <div><h2 class="footer__h">Explore</h2><ul>
+        <li><a href="/ai-tools.html">AI Tools</a></li>
+        <li><a href="/prompts.html">Prompt Library</a></li>
+        <li><a href="/resources.html">Resources</a></li>
+        <li><a href="/news.html">AI News</a></li>
+      </ul></div>
+      <div><h2 class="footer__h">Ethos AI</h2><ul>
+        <li><a href="/about.html">About Me</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li><a href="https://www.youtube.com/@EthosA.I" target="_blank" rel="noopener">Video tutorials</a></li>
+      </ul></div>
+      <div><h2 class="footer__h">Legal</h2><ul>
+        <li><a href="/privacy.html">Privacy Policy</a></li>
+        <li><a href="/terms.html">Terms of Use</a></li>
+        <li><a href="/acceptable-use.html">Acceptable Use</a></li>
+        <li><a href="/responsible-ai.html">Responsible AI</a></li>
+        <li><a href="/ai-disclaimer.html">AI Disclaimer</a></li>
+      </ul></div>
+    </nav>
+  </div>
+  <div class="container footer__base">
+    <p>&copy; 2026 Ethos A.I LLC. All rights reserved.</p>
+    <p>Ethos AI &middot; Powered by Ethos Empire</p>
+  </div>
+</footer>
+<dialog class="cmdk" data-search-dialog aria-label="Search Ethos AI">
+  <div class="cmdk__box">
+    <div class="cmdk__bar"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input class="cmdk__input" type="search" placeholder="Search lessons, prompts, tools…" autocomplete="off" spellcheck="false"
+        role="combobox" aria-expanded="true" aria-controls="cmdk-results" aria-autocomplete="list" aria-label="Search" data-search-input />
+      <button class="kbd cmdk__esc" type="button" data-search-close aria-label="Close search">Esc</button>
     </div>
-
-    <div class="container footer__legal">
-      <p class="disclaimer">
-        Ethos A.I is currently under development. Product capabilities, compatibility,
-        licensing, pricing, and availability may change before release.
-      </p>
-      <p class="copyright">
-        &copy; <span id="year">2026</span> Ethos A.I LLC. All rights reserved.
-      </p>
-    </div>
-  </footer>
-
-  <script src="script.js" defer></script>
+    <ul class="cmdk__results" id="cmdk-results" role="listbox" data-search-results></ul>
+    <p class="cmdk__foot"><span><kbd class="kbd">↑</kbd><kbd class="kbd">↓</kbd> move</span><span><kbd class="kbd">Enter</kbd> open</span><span><kbd class="kbd">Esc</kbd> close</span></p>
+  </div>
+</dialog>
+<div class="toast" role="status" aria-live="polite" data-toast></div>
+<script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/home.js" defer></script>
 </body>
 </html>
